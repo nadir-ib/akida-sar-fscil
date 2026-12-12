@@ -1,0 +1,416 @@
+{
+ "dry": false,
+ "partition_seed": 20281201,
+ "groups": [
+  [
+   "Hawtai_EV160B",
+   "Great_Wall_poer",
+   "MAXUS_V80",
+   "Chang'an_CS75_Plus",
+   "Buick_GL8"
+  ],
+  [
+   "Chery_Arrizo 5",
+   "Chevrolet_Blazer_1998",
+   "SHACMAN_DeLong_X3000",
+   "Wuling_Rongguang_V",
+   "SHACMAN_DeLong_M3000"
+  ],
+  [
+   "Hyundai_HLF25_II",
+   "Dongfeng_Tianjin_KR230",
+   "Great_Wall_Voleex_C50",
+   "Lincoln_MKC",
+   "Huanghai_N1"
+  ],
+  [
+   "Changlin_8228-5",
+   "Hongqi_h5",
+   "Dongfeng_EQ6608LTV",
+   "Chang'an_Starlight_4500",
+   "Foton_BJ1045V9JB5-54"
+  ],
+  [
+   "Dongfeng_Forthing_Lingzhi",
+   "Hongqi_CA7180A3E",
+   "Jeep_Patriot",
+   "Dongfeng_Duolika",
+   "JAC_Junling"
+  ],
+  [
+   "Changfeng_Cheetah_CFA6473C",
+   "Yangzi_YZK6590XCA",
+   "Lveco_Proud_2009",
+   "WAW_Aochi_Hongrui",
+   "Chery_qq3"
+  ],
+  [
+   "CNHTC_HOWO",
+   "Yutong_ZK6120HY1",
+   "Mitsubishi_Outlander_2003",
+   "SDLG_ZL40F",
+   "FAW_J6P"
+  ],
+  [
+   "Buick_Excelle_GT",
+   "JINBEI_SY5033XJH",
+   "Dongfeng_Tianjin_DFH2200B",
+   "WAW_Aochi_1800",
+   "FAW_Jiabao_T51"
+  ]
+ ],
+ "v7_groups": [
+  [
+   "SDLG_ZL40F",
+   "Wuling_Rongguang_V",
+   "Jeep_Patriot",
+   "Dongfeng_Duolika",
+   "SHACMAN_DeLong_X3000"
+  ],
+  [
+   "Lveco_Proud_2009",
+   "Huanghai_N1",
+   "Buick_Excelle_GT",
+   "MAXUS_V80",
+   "Hongqi_CA7180A3E"
+  ],
+  [
+   "Yutong_ZK6120HY1",
+   "Great_Wall_Voleex_C50",
+   "Chery_Arrizo 5",
+   "CNHTC_HOWO",
+   "Dongfeng_Forthing_Lingzhi"
+  ],
+  [
+   "Changlin_8228-5",
+   "FAW_J6P",
+   "Buick_GL8",
+   "Dongfeng_Tianjin_DFH2200B",
+   "Chang'an_Starlight_4500"
+  ],
+  [
+   "Dongfeng_EQ6608LTV",
+   "JINBEI_SY5033XJH",
+   "Yangzi_YZK6590XCA",
+   "Great_Wall_poer",
+   "WAW_Aochi_Hongrui"
+  ],
+  [
+   "Mitsubishi_Outlander_2003",
+   "Hyundai_HLF25_II",
+   "Hawtai_EV160B",
+   "WAW_Aochi_1800",
+   "Dongfeng_Tianjin_KR230"
+  ],
+  [
+   "Chery_qq3",
+   "SHACMAN_DeLong_M3000",
+   "Changfeng_Cheetah_CFA6473C",
+   "Chevrolet_Blazer_1998",
+   "JAC_Junling"
+  ],
+  [
+   "Chang'an_CS75_Plus",
+   "FAW_Jiabao_T51",
+   "Foton_BJ1045V9JB5-54",
+   "Hongqi_h5",
+   "Lincoln_MKC"
+  ]
+ ],
+ "max_shared_with_any_v7_group": [
+  1,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  1
+ ],
+ "pairs_co_grouped_in_v7": 9,
+ "seed_base": 20280,
+ "ft_seeds": {
+  "0": {
+   "0": 1000,
+   "1": 1001
+  },
+  "1": {
+   "0": 1010,
+   "1": 1011
+  },
+  "2": {
+   "0": 1020,
+   "1": 1021
+  },
+  "3": {
+   "0": 1030,
+   "1": 1031
+  },
+  "4": {
+   "0": 1040,
+   "1": 1041
+  },
+  "5": {
+   "0": 1050,
+   "1": 1051
+  },
+  "6": {
+   "0": 1060,
+   "1": 1061
+  },
+  "7": {
+   "0": 1070,
+   "1": 1071
+  }
+ },
+ "class_draw_seed": [
+  2028,
+  7
+ ],
+ "test_counts": {
+  "Buick_Excelle_GT": {
+   "eligible": 126,
+   "chosen": 126
+  },
+  "Buick_GL8": {
+   "eligible": 215,
+   "chosen": 176
+  },
+  "CNHTC_HOWO": {
+   "eligible": 175,
+   "chosen": 175
+  },
+  "Chang'an_CS75_Plus": {
+   "eligible": 463,
+   "chosen": 176
+  },
+  "Chang'an_Starlight_4500": {
+   "eligible": 272,
+   "chosen": 176
+  },
+  "Changfeng_Cheetah_CFA6473C": {
+   "eligible": 15,
+   "chosen": 15
+  },
+  "Changlin_8228-5": {
+   "eligible": 176,
+   "chosen": 176
+  },
+  "Chery_Arrizo 5": {
+   "eligible": 176,
+   "chosen": 176
+  },
+  "Chery_qq3": {
+   "eligible": 210,
+   "chosen": 176
+  },
+  "Chevrolet_Blazer_1998": {
+   "eligible": 44,
+   "chosen": 44
+  },
+  "Dongfeng_Duolika": {
+   "eligible": 131,
+   "chosen": 131
+  },
+  "Dongfeng_EQ6608LTV": {
+   "eligible": 458,
+   "chosen": 176
+  },
+  "Dongfeng_Forthing_Lingzhi": {
+   "eligible": 352,
+   "chosen": 176
+  },
+  "Dongfeng_Tianjin_DFH2200B": {
+   "eligible": 175,
+   "chosen": 175
+  },
+  "Dongfeng_Tianjin_KR230": {
+   "eligible": 175,
+   "chosen": 175
+  },
+  "FAW_J6P": {
+   "eligible": 175,
+   "chosen": 175
+  },
+  "FAW_Jiabao_T51": {
+   "eligible": 152,
+   "chosen": 152
+  },
+  "Foton_BJ1045V9JB5-54": {
+   "eligible": 203,
+   "chosen": 176
+  },
+  "Great_Wall_Voleex_C50": {
+   "eligible": 415,
+   "chosen": 176
+  },
+  "Great_Wall_poer": {
+   "eligible": 367,
+   "chosen": 176
+  },
+  "Hawtai_EV160B": {
+   "eligible": 368,
+   "chosen": 176
+  },
+  "Hongqi_CA7180A3E": {
+   "eligible": 209,
+   "chosen": 176
+  },
+  "Hongqi_h5": {
+   "eligible": 175,
+   "chosen": 175
+  },
+  "Huanghai_N1": {
+   "eligible": 148,
+   "chosen": 148
+  },
+  "Hyundai_HLF25_II": {
+   "eligible": 168,
+   "chosen": 168
+  },
+  "JAC_Junling": {
+   "eligible": 251,
+   "chosen": 176
+  },
+  "JINBEI_SY5033XJH": {
+   "eligible": 331,
+   "chosen": 176
+  },
+  "Jeep_Patriot": {
+   "eligible": 176,
+   "chosen": 176
+  },
+  "Lincoln_MKC": {
+   "eligible": 135,
+   "chosen": 135
+  },
+  "Lveco_Proud_2009": {
+   "eligible": 366,
+   "chosen": 176
+  },
+  "MAXUS_V80": {
+   "eligible": 164,
+   "chosen": 164
+  },
+  "Mitsubishi_Outlander_2003": {
+   "eligible": 265,
+   "chosen": 176
+  },
+  "SDLG_ZL40F": {
+   "eligible": 393,
+   "chosen": 176
+  },
+  "SHACMAN_DeLong_M3000": {
+   "eligible": 28,
+   "chosen": 28
+  },
+  "SHACMAN_DeLong_X3000": {
+   "eligible": 139,
+   "chosen": 139
+  },
+  "WAW_Aochi_1800": {
+   "eligible": 176,
+   "chosen": 176
+  },
+  "WAW_Aochi_Hongrui": {
+   "eligible": 307,
+   "chosen": 176
+  },
+  "Wuling_Rongguang_V": {
+   "eligible": 176,
+   "chosen": 176
+  },
+  "Yangzi_YZK6590XCA": {
+   "eligible": 176,
+   "chosen": 176
+  },
+  "Yutong_ZK6120HY1": {
+   "eligible": 174,
+   "chosen": 174
+  }
+ },
+ "n_test_total": 6347,
+ "n_test_min": 15,
+ "n_test_harmonic": 115.71864434398341,
+ "new_test_per_fold": {
+  "0": [
+   176,
+   176,
+   164,
+   176,
+   176
+  ],
+  "1": [
+   176,
+   44,
+   139,
+   176,
+   28
+  ],
+  "2": [
+   168,
+   175,
+   176,
+   135,
+   148
+  ],
+  "3": [
+   176,
+   175,
+   176,
+   176,
+   176
+  ],
+  "4": [
+   176,
+   176,
+   176,
+   131,
+   176
+  ],
+  "5": [
+   15,
+   176,
+   176,
+   176,
+   176
+  ],
+  "6": [
+   175,
+   174,
+   176,
+   176,
+   175
+  ],
+  "7": [
+   126,
+   176,
+   175,
+   176,
+   152
+  ]
+ },
+ "exposure_asserts": "every chosen name: relaxed tier, not near_dup, on disk under test_30/<type>, in no V7 manifest",
+ "shot_failures": {
+  "0": [],
+  "1": [],
+  "2": [],
+  "3": [],
+  "4": [],
+  "5": [],
+  "6": [],
+  "7": []
+ },
+ "shot_feasible_all": true,
+ "sha256": {
+  "EOC_f0": "c8e0af74481d81f7e0a4031a4f5c3f2cbcb5b462e674455f0f82e10c8a172b21",
+  "EOC_f1": "e1823d48b6ba68a94297d786c2f3872c97e913f8cdf76f849027c070bd85bd18",
+  "EOC_f2": "4cd750ddea0c9e03f4f79c1a3d98a61b0aa32e1c56a6ed8aff8ed6873a74e8db",
+  "EOC_f3": "77f0787068eda5dd62e5b2e2f4896f097b137f79feb03f63a0794175283362c6",
+  "EOC_f4": "ff8933981a5cefc26abe8e48fadfb10d6546ee21956413d112f752ab3c42bc54",
+  "EOC_f5": "a786da5055e30c0b4961126fc8b89657de8d5f0b8086968900698c7ba93fd010",
+  "EOC_f6": "93675e5c59b61ce07d8bf384f2118ac5c0c9fbefaa87ef900e9693996eef80a7",
+  "EOC_f7": "a076728acc07597bba9af215a7ec0d833ffb60aad0079f225a10c59fc4b89910"
+ },
+ "wall_s": 4.4
+}

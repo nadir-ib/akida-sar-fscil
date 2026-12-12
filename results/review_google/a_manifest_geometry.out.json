@@ -1,0 +1,86 @@
+{
+ "n_types": 40,
+ "unique_15deg_files_train_val_pool": 12988,
+ "slots": 16000,
+ "pool_overlap_own_train": {
+  "min": 38,
+  "median": 57.0,
+  "mean": 60.25,
+  "max": 95,
+  "sum": 2410
+ },
+ "pool_overlap_own_val": {
+  "min": 6,
+  "median": 15.5,
+  "mean": 15.05,
+  "max": 26,
+  "sum": 602
+ },
+ "pool_overlap_own_train_or_val": {
+  "min": 46,
+  "median": 71.0,
+  "mean": 75.3,
+  "max": 121,
+  "sum": 3012
+ },
+ "pool_files_in_own_band": {
+  "min": 23,
+  "median": 41.0,
+  "mean": 41.8,
+  "max": 56,
+  "sum": 1672
+ },
+ "min_az_train_vs_val_deg": {
+  "min": 10,
+  "median": 10.0,
+  "mean": 10.5,
+  "max": 15,
+  "sum": 420
+ },
+ "min_az_train_vs_band_deg": {
+  "min": 10,
+  "median": 10.0,
+  "mean": 10.12,
+  "max": 15,
+  "sum": 405
+ },
+ "n_guard_az": {
+  "min": 1,
+  "median": 2.0,
+  "mean": 1.75,
+  "max": 2,
+  "sum": 70
+ },
+ "band_n_az": {
+  "min": 9,
+  "median": 13.0,
+  "mean": 12.43,
+  "max": 15,
+  "sum": 497
+ },
+ "n_distinct_az": {
+  "min": 44,
+  "median": 62.0,
+  "mean": 59.92,
+  "max": 71,
+  "sum": 2397
+ },
+ "types_with_val_at_band_edge": 38
+}
+{
+ "band_max_internal_step_deg": {
+  "min": 5,
+  "median": 5.0,
+  "mean": 11.5,
+  "max": 25,
+  "sum": 460
+ },
+ "types_with_band_gap_gt5": 16,
+ "band_span_deg": {
+  "min": 40,
+  "median": 60.0,
+  "mean": 57.12,
+  "max": 70,
+  "sum": 2285
+ }
+}

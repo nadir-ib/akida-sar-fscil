@@ -1,0 +1,836 @@
+{
+ "populations": {
+  "reported_results": {
+   "criterion": "A run belongs here if it is listed as a contributing row in results_ledger.json, determinism.json or relu_sweep.json. This script does not read the manuscript; it takes the union of those three lists, dropping the confirmatory entry in determinism.json because results_ledger already carries it. Other evidence files (active_bits, dataset_inventory, distance_degeneracy) also supply numbers, but they draw on runs already in this union or on no run at all, so the union is unchanged.",
+   "n": 23,
+   "roles": {
+    "confirmatory": 5,
+    "reproducibility": 3,
+    "relu_sweep": 15
+   },
+   "splits_covered": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "partition_integrity": {
+   "criterion": "A run belongs here if its manifest carries a leak_check and its directory name ends in a split identifier. This is WIDER than the reported-results population and is the population behind the claim that no integrity check reported a violation on any of the ten splits.",
+   "n": 31,
+   "splits_covered": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "runs": [
+    {
+     "run_dir": "runs/20260917_235825_SMOKE_s0",
+     "split": 0
+    },
+    {
+     "run_dir": "runs/20260918_000019_A1_s0",
+     "split": 0
+    },
+    {
+     "run_dir": "runs/20260918_000247_A1_s1",
+     "split": 1
+    },
+    {
+     "run_dir": "runs/20260918_000500_A1_s2",
+     "split": 2
+    },
+    {
+     "run_dir": "runs/20260918_000733_A1_s3",
+     "split": 3
+    },
+    {
+     "run_dir": "runs/20260918_001001_A1_s4",
+     "split": 4
+    },
+    {
+     "run_dir": "runs/20260918_011635_CONF_s5",
+     "split": 5
+    },
+    {
+     "run_dir": "runs/20260918_011901_CONF_s6",
+     "split": 6
+    },
+    {
+     "run_dir": "runs/20260918_012214_CONF_s7",
+     "split": 7
+    },
+    {
+     "run_dir": "runs/20260918_012449_CONF_s8",
+     "split": 8
+    },
+    {
+     "run_dir": "runs/20260918_012812_CONF_s9",
+     "split": 9
+    },
+    {
+     "run_dir": "runs/20260919_105338_DETA_s5",
+     "split": 5
+    },
+    {
+     "run_dir": "runs/20260919_105504_DETB_s5",
+     "split": 5
+    },
+    {
+     "run_dir": "runs/20260919_111848_rs2.0_e30_s0_s0",
+     "split": 0
+    },
+    {
+     "run_dir": "runs/20260919_112022_rs3.75_e30_s0_s0",
+     "split": 0
+    },
+    {
+     "run_dir": "runs/20260919_112247_rs6.0_e30_s0_s0",
+     "split": 0
+    },
+    {
+     "run_dir": "runs/20260919_112433_rs-1_e30_s0_s0",
+     "split": 0
+    },
+    {
+     "run_dir": "runs/20260919_112638_rs3.75_e0_s0_s0",
+     "split": 0
+    },
+    {
+     "run_dir": "runs/20260919_112910_rs2.0_e30_s1_s1",
+     "split": 1
+    },
+    {
+     "run_dir": "runs/20260919_113112_rs3.75_e30_s1_s1",
+     "split": 1
+    },
+    {
+     "run_dir": "runs/20260919_113310_rs6.0_e30_s1_s1",
+     "split": 1
+    },
+    {
+     "run_dir": "runs/20260919_113500_rs-1_e30_s1_s1",
+     "split": 1
+    },
+    {
+     "run_dir": "runs/20260919_113751_rs3.75_e0_s1_s1",
+     "split": 1
+    },
+    {
+     "run_dir": "runs/20260922_093525_rs3.75_e0_s0_s0",
+     "split": 0
+    },
+    {
+     "run_dir": "runs/20260922_093650_rs2.0_e30_s2_s2",
+     "split": 2
+    },
+    {
+     "run_dir": "runs/20260922_093818_rs3.75_e30_s2_s2",
+     "split": 2
+    },
+    {
+     "run_dir": "runs/20260922_093956_rs6.0_e30_s2_s2",
+     "split": 2
+    },
+    {
+     "run_dir": "runs/20260922_094119_rs-1_e30_s2_s2",
+     "split": 2
+    },
+    {
+     "run_dir": "runs/20260922_094250_rs3.75_e0_s2_s2",
+     "split": 2
+    },
+    {
+     "run_dir": "runs/20260922_095808_AUDITC_s5",
+     "split": 5
+    },
+    {
+     "run_dir": "runs/20260922_130219_rs3.75_e0_s1_REDO_s1",
+     "split": 1
+    }
+   ]
+  }
+ },
+ "why_two_populations": "The reported-results population covers splits [0, 1, 2, 5, 6, 7, 8, 9], not all ten. Splits 3 and 4 appear only in development runs that contribute no number to the manuscript but do carry an integrity record. Collapsing the two populations into one number would make the ten-split integrity claim rest on runs outside the declared set, so both are declared here.",
+ "n_reported": 23,
+ "roles": {
+  "confirmatory": 5,
+  "reproducibility": 3,
+  "relu_sweep": 15
+ },
+ "excluded_but_mentioned": [
+  {
+   "run_dir": "runs/20260917_224510_relu6.0",
+   "why_mentioned": "Section 3.3 cites it qualitatively as the one development run at ceiling 6.0.",
+   "why_not_reported": "It contributes no number. It also predates the protocol: no split_id, class lists matching no split in exp/splits.json, npc and W of 100 rather than 10 and 30, an eight-field leak_check missing class_disjoint and val_azimuth_disjoint, and a closed_set with the single key float_keras. Its split_rule records no validation partition and arrays.npz carries no Xva, yet training.float reports a val_accuracy and its best_val_acc equals the single reported accuracy exactly. That accuracy times 263, the test partition size, is the whole number 248, so the validation set WAS the test partition: this is not merely similar to the setup retracted as C5, it is that setup. It is outside BOTH populations: partition_integrity excludes it by schema."
+  }
+ ],
+ "universals_over_reported": {
+  "all_have_split_id": true,
+  "all_leak_check_17_fields": true,
+  "all_closed_set_at_least_four_keys": true,
+  "closed_set_key_counts": [
+   4,
+   7
+  ],
+  "all_have_val_counts": true,
+  "n_reached_chip": 5,
+  "n_device_unreadable": 1,
+  "training_float_only": 3,
+  "training_float_quant": 15,
+  "training_all_three": 5
+ },
+ "runs": [
+  {
+   "run_dir": "runs/20260918_011635_CONF_s5",
+   "role": "confirmatory",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "chip_dense",
+    "chip_prototype",
+    "float_test",
+    "float_val",
+    "host_quant",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "on_chip_prototype",
+    "quant"
+   ],
+   "reached_chip": true,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260918_011901_CONF_s6",
+   "role": "confirmatory",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "chip_dense",
+    "chip_prototype",
+    "float_test",
+    "float_val",
+    "host_quant",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "on_chip_prototype",
+    "quant"
+   ],
+   "reached_chip": true,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260918_012214_CONF_s7",
+   "role": "confirmatory",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "chip_dense",
+    "chip_prototype",
+    "float_test",
+    "float_val",
+    "host_quant",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "on_chip_prototype",
+    "quant"
+   ],
+   "reached_chip": true,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260918_012449_CONF_s8",
+   "role": "confirmatory",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "chip_dense",
+    "chip_prototype",
+    "float_test",
+    "float_val",
+    "host_quant",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "on_chip_prototype",
+    "quant"
+   ],
+   "reached_chip": true,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260918_012812_CONF_s9",
+   "role": "confirmatory",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "chip_dense",
+    "chip_prototype",
+    "float_test",
+    "float_val",
+    "host_quant",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "on_chip_prototype",
+    "quant"
+   ],
+   "reached_chip": true,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260922_095808_AUDITC_s5",
+   "role": "reproducibility",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "quant"
+   ],
+   "reached_chip": false,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260919_105338_DETA_s5",
+   "role": "reproducibility",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "quant"
+   ],
+   "reached_chip": false,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260919_105504_DETB_s5",
+   "role": "reproducibility",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "quant"
+   ],
+   "reached_chip": false,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260922_093525_rs3.75_e0_s0_s0",
+   "role": "relu_sweep",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float"
+   ],
+   "reached_chip": false,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260922_130219_rs3.75_e0_s1_REDO_s1",
+   "role": "relu_sweep",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float"
+   ],
+   "reached_chip": false,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260922_094250_rs3.75_e0_s2_s2",
+   "role": "relu_sweep",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float"
+   ],
+   "reached_chip": false,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260919_112433_rs-1_e30_s0_s0",
+   "role": "relu_sweep",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "quant"
+   ],
+   "reached_chip": false,
+   "device_readable": false,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260919_113500_rs-1_e30_s1_s1",
+   "role": "relu_sweep",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "quant"
+   ],
+   "reached_chip": false,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260922_094119_rs-1_e30_s2_s2",
+   "role": "relu_sweep",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "quant"
+   ],
+   "reached_chip": false,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260919_111848_rs2.0_e30_s0_s0",
+   "role": "relu_sweep",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "quant"
+   ],
+   "reached_chip": false,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260919_112910_rs2.0_e30_s1_s1",
+   "role": "relu_sweep",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "quant"
+   ],
+   "reached_chip": false,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260922_093650_rs2.0_e30_s2_s2",
+   "role": "relu_sweep",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "quant"
+   ],
+   "reached_chip": false,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260919_112022_rs3.75_e30_s0_s0",
+   "role": "relu_sweep",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "quant"
+   ],
+   "reached_chip": false,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260919_113112_rs3.75_e30_s1_s1",
+   "role": "relu_sweep",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "quant"
+   ],
+   "reached_chip": false,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260922_093818_rs3.75_e30_s2_s2",
+   "role": "relu_sweep",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "quant"
+   ],
+   "reached_chip": false,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260919_112247_rs6.0_e30_s0_s0",
+   "role": "relu_sweep",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "quant"
+   ],
+   "reached_chip": false,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260919_113310_rs6.0_e30_s1_s1",
+   "role": "relu_sweep",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "quant"
+   ],
+   "reached_chip": false,
+   "device_readable": true,
+   "has_val_counts": true
+  },
+  {
+   "run_dir": "runs/20260922_093956_rs6.0_e30_s2_s2",
+   "role": "relu_sweep",
+   "has_split_id": true,
+   "leak_check_fields": 17,
+   "closed_set_keys": [
+    "float_test",
+    "float_val",
+    "quant_test",
+    "quant_val"
+   ],
+   "training_blocks": [
+    "float",
+    "quant"
+   ],
+   "reached_chip": false,
+   "device_readable": true,
+   "has_val_counts": true
+  }
+ ],
+ "unbounded_rectifier_runs": {
+  "method": "relu_max was added to the config partway through development, so early manifests lack it. Rectifier bounds were read from the model_config attribute inside each run's model_float.h5.",
+  "n_unbounded": 8,
+  "in_reported_set": [
+   "runs/20260919_112433_rs-1_e30_s0_s0",
+   "runs/20260919_113500_rs-1_e30_s1_s1",
+   "runs/20260922_094119_rs-1_e30_s2_s2"
+  ],
+  "before_the_ceiling_flag": [
+   {
+    "run_dir": "runs/20260917_222418_DRYRUN",
+    "reached_chip": true,
+    "score_files": 0
+   },
+   {
+    "run_dir": "runs/20260917_222438_DRYRUN2",
+    "reached_chip": true,
+    "score_files": 0
+   },
+   {
+    "run_dir": "runs/20260917_222656_DRY",
+    "reached_chip": true,
+    "score_files": 4
+   },
+   {
+    "run_dir": "runs/20260917_222741_osr_split0",
+    "reached_chip": false,
+    "score_files": 0
+   },
+   {
+    "run_dir": "runs/20260917_222957_osr_split0",
+    "reached_chip": true,
+    "score_files": 4
+   }
+  ],
+  "n_before_flag": 5,
+  "n_before_flag_reaching_chip": 4,
+  "n_before_flag_in_reported_set": 0,
+  "unobservable": [
+   {
+    "run_dir": "runs/20260917_222146_SELFTEST",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_222525_DRYRUN3",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_224224_relu3.75",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_224227_relu6.0",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_233211_SELFTEST",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_233355_VERIFIER_INDEP",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_233432_VERIFIER_OSCR2",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_234409_SELFTEST",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_234410_SELFTEST",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_235356_SELFTEST",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_235400_SELFTEST",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_235404_SELFTEST",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_235408_SELFTEST",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_235412_SELFTEST",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_235522_SELFTEST",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_235526_SELFTEST",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_235530_SELFTEST",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_235534_SELFTEST",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_235537_SELFTEST",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260917_235632_SELFTEST",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260918_000014_A1_s0",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260918_000243_A1_s1",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260918_000511_VERIFY_OSCR",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260918_000557_VERIFY_OSCR2",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260918_000710_VERIFY_OSCR3",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260918_000814_VERIFY_DUR",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260918_000815_VERIFY_DUR2",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260918_011441_SELFTEST",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260918_012208_CONF_s7",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260919_111842_rs2.0_e30_s0_s0",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260919_113107_rs3.75_e30_s1_s1",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260919_113746_rs3.75_e0_s1_s1",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260919_113751_rs3.75_e0_s1_s1",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260919_113911_rs2.0_e30_s2_s2",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260922_093520_rs3.75_e0_s0_s0",
+    "why": "zero-byte or missing model_float.h5"
+   },
+   {
+    "run_dir": "runs/20260922_094246_rs3.75_e0_s2_s2",
+    "why": "zero-byte or missing model_float.h5"
+   }
+  ],
+  "note": "Exhaustive over runs that left a readable model file. Directories with none leave no record of their rectifier and produce no number."
+ }
+}

@@ -1,0 +1,974 @@
+{
+ "model": [
+  "CI is saved, the SD backed out of the corrected interval (half-width = t_{.975,7} * s * sqrt(1/8 + rho0/(1-rho0))).",
+  "Model: per-fold difference d_f ~ equicorrelated normal (rho = 0.125, as the V7 protocol), marginal SD",
+  "  s(n) = sqrt(s_b^2 + s_t^2 * 400/n), where n = test images per type and s_t^2 the test-sampling part at V7's 400/type.",
+  "Three variance splits are bracketed: optimistic (s_t = 0), analytic (s_t from a binomial bound, new-class accuracy",
+  "contrasts only), pessimistic (s_b = 0: all V7 fold variance is test noise, scaling 400/n).",
+  "Test: two-sided 95% Nadeau-Bengio corrected t, df 7 (V7 convention); power = P(CI excludes 0 in the V7 direction).",
+  "Also: power if the true effect is half the V7 estimate (winner's curse allowance).",
+  "Output: docs/paper/evidence/v8c_prep/power_v8c.json. Run: python3 -P power_v8c.py [n1 n2 ...]"
+ ],
+ "settings": {
+  "rho": 0.125,
+  "folds": 8,
+  "t_crit": 2.364624251592784,
+  "corr_factor": 0.5175491695067657
+ },
+ "contrasts": {
+  "AUSUC chip - binary NCM (gap.json P2_2)": {
+   "v7_mean": -1.833,
+   "v7_fold_sd": 0.57,
+   "test_sd_bound_at_400": null,
+   "by_n_test_per_type": {
+    "400": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.57,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.812,
+      "median_ci_halfwidth": 0.621
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 0.57,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.812,
+      "median_ci_halfwidth": 0.621
+     }
+    },
+    "286": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.57,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.812,
+      "median_ci_halfwidth": 0.621
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 0.674,
+      "power": 0.997,
+      "power_if_true_effect_half": 0.674,
+      "median_ci_halfwidth": 0.734
+     }
+    },
+    "176": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.57,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.812,
+      "median_ci_halfwidth": 0.621
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 0.859,
+      "power": 0.963,
+      "power_if_true_effect_half": 0.476,
+      "median_ci_halfwidth": 0.936
+     }
+    },
+    "134": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.57,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.812,
+      "median_ci_halfwidth": 0.621
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 0.985,
+      "power": 0.908,
+      "power_if_true_effect_half": 0.382,
+      "median_ci_halfwidth": 1.072
+     }
+    },
+    "118": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.57,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.812,
+      "median_ci_halfwidth": 0.621
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.05,
+      "power": 0.869,
+      "power_if_true_effect_half": 0.345,
+      "median_ci_halfwidth": 1.143
+     }
+    },
+    "100": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.57,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.812,
+      "median_ci_halfwidth": 0.621
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.14,
+      "power": 0.812,
+      "power_if_true_effect_half": 0.301,
+      "median_ci_halfwidth": 1.242
+     }
+    },
+    "73": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.57,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.812,
+      "median_ci_halfwidth": 0.621
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.334,
+      "power": 0.683,
+      "power_if_true_effect_half": 0.232,
+      "median_ci_halfwidth": 1.453
+     }
+    },
+    "50": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.57,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.812,
+      "median_ci_halfwidth": 0.621
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.612,
+      "power": 0.525,
+      "power_if_true_effect_half": 0.173,
+      "median_ci_halfwidth": 1.756
+     }
+    }
+   }
+  },
+  "new-class acc, chip - NCM at chip base (gap.json P2_2)": {
+   "v7_mean": -7.964,
+   "v7_fold_sd": 1.369,
+   "test_sd_bound_at_400": 1.265,
+   "by_n_test_per_type": {
+    "400": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.369,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.999,
+      "median_ci_halfwidth": 1.491
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.369,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.999,
+      "median_ci_halfwidth": 1.491
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.369,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.999,
+      "median_ci_halfwidth": 1.491
+     }
+    },
+    "286": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.369,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.999,
+      "median_ci_halfwidth": 1.491
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.585,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.992,
+      "median_ci_halfwidth": 1.726
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.619,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.99,
+      "median_ci_halfwidth": 1.763
+     }
+    },
+    "176": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.369,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.999,
+      "median_ci_halfwidth": 1.491
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.978,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.944,
+      "median_ci_halfwidth": 2.153
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 2.064,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.925,
+      "median_ci_halfwidth": 2.248
+     }
+    },
+    "134": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.369,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.999,
+      "median_ci_halfwidth": 1.491
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 2.247,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.878,
+      "median_ci_halfwidth": 2.447
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 2.366,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.845,
+      "median_ci_halfwidth": 2.576
+     }
+    },
+    "118": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.369,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.999,
+      "median_ci_halfwidth": 1.491
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 2.387,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.839,
+      "median_ci_halfwidth": 2.599
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 2.521,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.799,
+      "median_ci_halfwidth": 2.745
+     }
+    },
+    "100": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.369,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.999,
+      "median_ci_halfwidth": 1.491
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 2.584,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.78,
+      "median_ci_halfwidth": 2.813
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 2.738,
+      "power": 0.999,
+      "power_if_true_effect_half": 0.732,
+      "median_ci_halfwidth": 2.982
+     }
+    },
+    "73": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.369,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.999,
+      "median_ci_halfwidth": 1.491
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 3.007,
+      "power": 0.996,
+      "power_if_true_effect_half": 0.651,
+      "median_ci_halfwidth": 3.274
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 3.205,
+      "power": 0.991,
+      "power_if_true_effect_half": 0.598,
+      "median_ci_halfwidth": 3.49
+     }
+    },
+    "50": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.369,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.999,
+      "median_ci_halfwidth": 1.491
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 3.616,
+      "power": 0.972,
+      "power_if_true_effect_half": 0.501,
+      "median_ci_halfwidth": 3.937
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 3.873,
+      "power": 0.951,
+      "power_if_true_effect_half": 0.45,
+      "median_ci_halfwidth": 4.217
+     }
+    }
+   }
+  },
+  "new-class acc, chip - NCM at common base (B_sweep R2)": {
+   "v7_mean": -5.66,
+   "v7_fold_sd": 1.121,
+   "test_sd_bound_at_400": 1.121,
+   "by_n_test_per_type": {
+    "400": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.121,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.993,
+      "median_ci_halfwidth": 1.221
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.121,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.993,
+      "median_ci_halfwidth": 1.221
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.121,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.993,
+      "median_ci_halfwidth": 1.221
+     }
+    },
+    "286": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.121,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.993,
+      "median_ci_halfwidth": 1.221
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.326,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.963,
+      "median_ci_halfwidth": 1.444
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.326,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.963,
+      "median_ci_halfwidth": 1.444
+     }
+    },
+    "176": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.121,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.993,
+      "median_ci_halfwidth": 1.221
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.69,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.842,
+      "median_ci_halfwidth": 1.84
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.69,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.842,
+      "median_ci_halfwidth": 1.84
+     }
+    },
+    "134": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.121,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.993,
+      "median_ci_halfwidth": 1.221
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.937,
+      "power": 0.999,
+      "power_if_true_effect_half": 0.736,
+      "median_ci_halfwidth": 2.109
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.937,
+      "power": 0.999,
+      "power_if_true_effect_half": 0.736,
+      "median_ci_halfwidth": 2.109
+     }
+    },
+    "118": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.121,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.993,
+      "median_ci_halfwidth": 1.221
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 2.064,
+      "power": 0.998,
+      "power_if_true_effect_half": 0.681,
+      "median_ci_halfwidth": 2.248
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 2.064,
+      "power": 0.998,
+      "power_if_true_effect_half": 0.681,
+      "median_ci_halfwidth": 2.248
+     }
+    },
+    "100": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.121,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.993,
+      "median_ci_halfwidth": 1.221
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 2.242,
+      "power": 0.993,
+      "power_if_true_effect_half": 0.611,
+      "median_ci_halfwidth": 2.441
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 2.242,
+      "power": 0.993,
+      "power_if_true_effect_half": 0.611,
+      "median_ci_halfwidth": 2.441
+     }
+    },
+    "73": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.121,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.993,
+      "median_ci_halfwidth": 1.221
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 2.624,
+      "power": 0.966,
+      "power_if_true_effect_half": 0.485,
+      "median_ci_halfwidth": 2.858
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 2.624,
+      "power": 0.966,
+      "power_if_true_effect_half": 0.485,
+      "median_ci_halfwidth": 2.858
+     }
+    },
+    "50": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.121,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.993,
+      "median_ci_halfwidth": 1.221
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 3.171,
+      "power": 0.883,
+      "power_if_true_effect_half": 0.357,
+      "median_ci_halfwidth": 3.453
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 3.171,
+      "power": 0.883,
+      "power_if_true_effect_half": 0.357,
+      "median_ci_halfwidth": 3.453
+     }
+    }
+   }
+  },
+  "new-class acc, F_sw - binary NCM at common base (Table 4, from CI)": {
+   "v7_mean": -5.58,
+   "v7_fold_sd": 1.079,
+   "test_sd_bound_at_400": 1.079,
+   "by_n_test_per_type": {
+    "400": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.079,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.995,
+      "median_ci_halfwidth": 1.175
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.079,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.995,
+      "median_ci_halfwidth": 1.175
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.079,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.995,
+      "median_ci_halfwidth": 1.175
+     }
+    },
+    "286": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.079,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.995,
+      "median_ci_halfwidth": 1.175
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.276,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.97,
+      "median_ci_halfwidth": 1.389
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.276,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.97,
+      "median_ci_halfwidth": 1.389
+     }
+    },
+    "176": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.079,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.995,
+      "median_ci_halfwidth": 1.175
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.626,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.858,
+      "median_ci_halfwidth": 1.771
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.626,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.858,
+      "median_ci_halfwidth": 1.771
+     }
+    },
+    "134": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.079,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.995,
+      "median_ci_halfwidth": 1.175
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.864,
+      "power": 0.999,
+      "power_if_true_effect_half": 0.756,
+      "median_ci_halfwidth": 2.029
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.864,
+      "power": 0.999,
+      "power_if_true_effect_half": 0.756,
+      "median_ci_halfwidth": 2.029
+     }
+    },
+    "118": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.079,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.995,
+      "median_ci_halfwidth": 1.175
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.986,
+      "power": 0.998,
+      "power_if_true_effect_half": 0.702,
+      "median_ci_halfwidth": 2.162
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.986,
+      "power": 0.998,
+      "power_if_true_effect_half": 0.702,
+      "median_ci_halfwidth": 2.162
+     }
+    },
+    "100": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.079,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.995,
+      "median_ci_halfwidth": 1.175
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 2.157,
+      "power": 0.995,
+      "power_if_true_effect_half": 0.631,
+      "median_ci_halfwidth": 2.349
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 2.157,
+      "power": 0.995,
+      "power_if_true_effect_half": 0.631,
+      "median_ci_halfwidth": 2.349
+     }
+    },
+    "73": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.079,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.995,
+      "median_ci_halfwidth": 1.175
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 2.525,
+      "power": 0.973,
+      "power_if_true_effect_half": 0.503,
+      "median_ci_halfwidth": 2.749
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 2.525,
+      "power": 0.973,
+      "power_if_true_effect_half": 0.503,
+      "median_ci_halfwidth": 2.749
+     }
+    },
+    "50": {
+     "optimistic_s_t0": {
+      "sd_fold": 1.079,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.995,
+      "median_ci_halfwidth": 1.175
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 3.051,
+      "power": 0.898,
+      "power_if_true_effect_half": 0.372,
+      "median_ci_halfwidth": 3.322
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 3.051,
+      "power": 0.898,
+      "power_if_true_effect_half": 0.372,
+      "median_ci_halfwidth": 3.322
+     }
+    }
+   }
+  },
+  "new-class acc, binary prototype - binary NCM at common base (Table 4, from CI)": {
+   "v7_mean": -1.48,
+   "v7_fold_sd": 0.776,
+   "test_sd_bound_at_400": 0.776,
+   "by_n_test_per_type": {
+    "400": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.776,
+      "power": 0.92,
+      "power_if_true_effect_half": 0.398,
+      "median_ci_halfwidth": 0.845
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 0.776,
+      "power": 0.92,
+      "power_if_true_effect_half": 0.398,
+      "median_ci_halfwidth": 0.845
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 0.776,
+      "power": 0.92,
+      "power_if_true_effect_half": 0.398,
+      "median_ci_halfwidth": 0.845
+     }
+    },
+    "286": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.776,
+      "power": 0.92,
+      "power_if_true_effect_half": 0.398,
+      "median_ci_halfwidth": 0.845
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 0.918,
+      "power": 0.814,
+      "power_if_true_effect_half": 0.302,
+      "median_ci_halfwidth": 1.0
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 0.918,
+      "power": 0.814,
+      "power_if_true_effect_half": 0.302,
+      "median_ci_halfwidth": 1.0
+     }
+    },
+    "176": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.776,
+      "power": 0.92,
+      "power_if_true_effect_half": 0.398,
+      "median_ci_halfwidth": 0.845
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.17,
+      "power": 0.613,
+      "power_if_true_effect_half": 0.204,
+      "median_ci_halfwidth": 1.274
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.17,
+      "power": 0.613,
+      "power_if_true_effect_half": 0.204,
+      "median_ci_halfwidth": 1.274
+     }
+    },
+    "134": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.776,
+      "power": 0.92,
+      "power_if_true_effect_half": 0.398,
+      "median_ci_halfwidth": 0.845
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.341,
+      "power": 0.502,
+      "power_if_true_effect_half": 0.166,
+      "median_ci_halfwidth": 1.46
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.341,
+      "power": 0.502,
+      "power_if_true_effect_half": 0.166,
+      "median_ci_halfwidth": 1.46
+     }
+    },
+    "118": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.776,
+      "power": 0.92,
+      "power_if_true_effect_half": 0.398,
+      "median_ci_halfwidth": 0.845
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.429,
+      "power": 0.455,
+      "power_if_true_effect_half": 0.151,
+      "median_ci_halfwidth": 1.556
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.429,
+      "power": 0.455,
+      "power_if_true_effect_half": 0.151,
+      "median_ci_halfwidth": 1.556
+     }
+    },
+    "100": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.776,
+      "power": 0.92,
+      "power_if_true_effect_half": 0.398,
+      "median_ci_halfwidth": 0.845
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.553,
+      "power": 0.398,
+      "power_if_true_effect_half": 0.134,
+      "median_ci_halfwidth": 1.691
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.553,
+      "power": 0.398,
+      "power_if_true_effect_half": 0.134,
+      "median_ci_halfwidth": 1.691
+     }
+    },
+    "73": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.776,
+      "power": 0.92,
+      "power_if_true_effect_half": 0.398,
+      "median_ci_halfwidth": 0.845
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.817,
+      "power": 0.308,
+      "power_if_true_effect_half": 0.109,
+      "median_ci_halfwidth": 1.979
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.817,
+      "power": 0.308,
+      "power_if_true_effect_half": 0.109,
+      "median_ci_halfwidth": 1.979
+     }
+    },
+    "50": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.776,
+      "power": 0.92,
+      "power_if_true_effect_half": 0.398,
+      "median_ci_halfwidth": 0.845
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 2.196,
+      "power": 0.225,
+      "power_if_true_effect_half": 0.087,
+      "median_ci_halfwidth": 2.391
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 2.196,
+      "power": 0.225,
+      "power_if_true_effect_half": 0.087,
+      "median_ci_halfwidth": 2.391
+     }
+    }
+   }
+  },
+  "new-class acc, F_sw - binary prototype at common base (Table 4, from CI)": {
+   "v7_mean": -4.1,
+   "v7_fold_sd": 0.874,
+   "test_sd_bound_at_400": 0.874,
+   "by_n_test_per_type": {
+    "400": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.874,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.984,
+      "median_ci_halfwidth": 0.952
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 0.874,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.984,
+      "median_ci_halfwidth": 0.952
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 0.874,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.984,
+      "median_ci_halfwidth": 0.952
+     }
+    },
+    "286": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.874,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.984,
+      "median_ci_halfwidth": 0.952
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.034,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.937,
+      "median_ci_halfwidth": 1.126
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.034,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.937,
+      "median_ci_halfwidth": 1.126
+     }
+    },
+    "176": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.874,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.984,
+      "median_ci_halfwidth": 0.952
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.318,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.787,
+      "median_ci_halfwidth": 1.435
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.318,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.787,
+      "median_ci_halfwidth": 1.435
+     }
+    },
+    "134": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.874,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.984,
+      "median_ci_halfwidth": 0.952
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.511,
+      "power": 0.997,
+      "power_if_true_effect_half": 0.673,
+      "median_ci_halfwidth": 1.645
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.511,
+      "power": 0.997,
+      "power_if_true_effect_half": 0.673,
+      "median_ci_halfwidth": 1.645
+     }
+    },
+    "118": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.874,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.984,
+      "median_ci_halfwidth": 0.952
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.61,
+      "power": 0.993,
+      "power_if_true_effect_half": 0.619,
+      "median_ci_halfwidth": 1.753
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.61,
+      "power": 0.993,
+      "power_if_true_effect_half": 0.619,
+      "median_ci_halfwidth": 1.753
+     }
+    },
+    "100": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.874,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.984,
+      "median_ci_halfwidth": 0.952
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 1.749,
+      "power": 0.984,
+      "power_if_true_effect_half": 0.55,
+      "median_ci_halfwidth": 1.904
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 1.749,
+      "power": 0.984,
+      "power_if_true_effect_half": 0.55,
+      "median_ci_halfwidth": 1.904
+     }
+    },
+    "73": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.874,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.984,
+      "median_ci_halfwidth": 0.952
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 2.047,
+      "power": 0.942,
+      "power_if_true_effect_half": 0.431,
+      "median_ci_halfwidth": 2.229
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 2.047,
+      "power": 0.942,
+      "power_if_true_effect_half": 0.431,
+      "median_ci_halfwidth": 2.229
+     }
+    },
+    "50": {
+     "optimistic_s_t0": {
+      "sd_fold": 0.874,
+      "power": 1.0,
+      "power_if_true_effect_half": 0.984,
+      "median_ci_halfwidth": 0.952
+     },
+     "analytic_binomial_bound": {
+      "sd_fold": 2.473,
+      "power": 0.834,
+      "power_if_true_effect_half": 0.317,
+      "median_ci_halfwidth": 2.693
+     },
+     "pessimistic_all_test_noise": {
+      "sd_fold": 2.473,
+      "power": 0.834,
+      "power_if_true_effect_half": 0.317,
+      "median_ci_halfwidth": 2.693
+     }
+    }
+   }
+  }
+ }
+}

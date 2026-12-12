@@ -1,0 +1,28 @@
+{
+"n_columns": 9600,
+"n_violations": 0,
+"violations": [],
+"totals": {
+"learning_npc1": {
+"potentials_diff_entries": 0,
+"scores_diff_entries": 0,
+"argmax_set_diff_rows": 0,
+"all_accepted": true,
+"all_readback_equal": true
+},
+"learning_npc10": {
+"potentials_diff_entries": 0,
+"scores_diff_entries": 0,
+"argmax_set_diff_rows": 0,
+"all_accepted": true,
+"all_readback_equal": true
+},
+"nonlearning_npc1": {
+"potentials_diff_entries": 0,
+"scores_diff_entries": 0,
+"argmax_set_diff_rows": 0,
+"all_accepted": true,
+"all_readback_equal": true
+}
+}
+}

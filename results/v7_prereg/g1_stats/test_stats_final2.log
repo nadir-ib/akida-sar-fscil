@@ -1,0 +1,33 @@
+PASS  U16 static check: no V7 script prints an accuracy key (positive and negative controls)  (0.0s)
+PASS  U20 aggregate refuses: fold without marker, DONE+FAILED, freeze hash mismatch, real mode before freeze, test flags without --synthetic  (38.5s)
+PASS  U20b D-MISS: FAILED folds dropped with n - 1 df; fewer than 6 DONE -> not completed (NC, no title, Holm not tested)  (7.5s)
+   U21 {"theta=0.6 rho_true=0.0": {"coverage_rho0_0125": 0.991, "coverage_rho0_0": 0.96, "n_unbounded": 0, "n_redrawn": 7}, "theta=0.6 rho_true=0.125": {"coverage_rho0_0125": 0.95, "coverage_rho0_0": 0.873, "n_unbounded": 1, "n_redrawn": 3}, "theta=1.0 rho_true=0.0": {"coverage_rho0_0125": 0.987, "coverage_rho0_0": 0.937, "n_unbounded": 0, "n_redrawn": 6}, "theta=1.0 rho_true=0.125": {"coverage_rho0_0125": 0.955, "coverage_rho0_0": 0.872, "n_unbounded": 0, "n_redrawn": 4}}
+PASS  U21 coverage of the 95% Fieller set on 1000 synthetic results trees per cell (theta 0.6/1.0, rho_true 0/0.125)  (32.8s)
+PASS  U22a gate closed (S5(a) fails) -> region NL, every secondary verdict "not tested", NL title row (full tree, CLI)  (34.6s)
+PASS  U22b Holm: textbook example (decisions and adjusted p), order with NaN p, gate open path  (0.0s)
+PASS  U22c V6 reproduction: V7 statistics on V6 EOC JSONs (K5, c = 10, rho0 = 0) give E6.5 TOST p = 0.00017 and the A1 retentions  (0.0s)
+PASS  U23 title row is a pure function of decision.json (golden table per region; end-to-end decision.json agrees)  (5.0s)
+PASS  U24 power.json reproduces the synthesis K5 (and K{5,10}) rows within Monte Carlo error (different seed); size at theta = r0 in [0.020, 0.030]; file is fresh  (0.0s)
+PASS  U24b power vectorised Fieller, S5(a) and region map equal v7_common on 3,000 simulated studies  (0.4s)
+constants block unreadable: expected exactly one ```v7-constants block, found 0
+constants block unreadable: expected exactly one ```v7-constants block, found 2
+protocol file not found: /home/umut/DEV/Radar-Classification/runs_v7/tmp/v7g1stats_a7_i9rcd261/absent.md
+/home/umut/DEV/Radar-Classification/runs_v7/tmp/v7g1stats_a7_i9rcd261/P.md: constants match v7_common
+/home/umut/DEV/Radar-Classification/runs_v7/tmp/v7g1stats_a7_i9rcd261/P.md: 1 mismatch(es)
+/home/umut/DEV/Radar-Classification/runs_v7/tmp/v7g1stats_a7_i9rcd261/P.md: 1 mismatch(es)
+/home/umut/DEV/Radar-Classification/runs_v7/tmp/v7g1stats_a7_i9rcd261/absent.md: 1 mismatch(es)
+PASS  A7 v7_check_constants: generated block matches; changed, missing, extra keys, no block and two blocks all exit 1  (0.1s)
+PASS  VF validate_fold: complete synthetic fold -> DONE with SHAs; injected faults -> FAILED with the specific reason; markers renamed  (15.7s)
+PASS  AGG units: vectorised rho-Fieller = v7_common.fieller; R19 sentence; mechanism clause; HW-SW systematic rule; score helpers = evaluate  (0.1s)
+PASS  AGG end-to-end on a full synthetic tree: every section computed (none unavailable), scores used, regions and diagnostics consistent  (7.3s)
+PASS  AGG mechanism end-to-end: F_sw equal to F and both below the host -> software clause in a deficit region  (66.6s)
+PASS  AGG strict mode (real-run integrity checks) on synthetic trees: passes when complete; refuses on differing shots or a missing repeat; missing input raises  (16.0s)
+PASS  AGG weight agreement (§10.3): known flip rates recovered from the *_weights.npz files; HW-SW minus SW-SW reference  (4.9s)
+PASS  AGG post-run power (§10.8): seeded and deterministic, size near nominal at theta = r0, MDE consistent, winner-curse note on claims  (0.2s)
+PASS  AGG strict JSON: summary and decision contain no NaN/Infinity tokens; non-finite values become null + <key>_nonfinite  (7.2s)
+19/19 passed
+
+real	3m57,485s
+user	11m18,691s
+sys	0m22,724s
+rc=0

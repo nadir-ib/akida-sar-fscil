@@ -1,0 +1,13 @@
+manifests written to /tmp/claude-1000/-home-umut-DEV-Radar-Classification/deec6653-3b73-477b-8374-4e8d13cc9535/scratchpad/dry/root/manifests; shots feasible: True
+12-01 03:18:43 V8-C prep root=/tmp/claude-1000/-home-umut-DEV-Radar-Classification/deec6653-3b73-477b-8374-4e8d13cc9535/scratchpad/dry/root folds=[0, 1] backbones=[0] dry=True free=20.6 GB
+12-01 03:23:17 prep finished: {'EOC_f0_s0': 'HOST_OK', 'EOC_f1_s0': 'HOST_OK'}
+prep rc=0
+EOC_f0_s0: valid
+EOC_f1_s0: valid
+12-01 03:23:17 collect: {'EOC_f0_s0': 'DONE', 'EOC_f1_s0': 'DONE'}
+collect rc=0
+H6: mean -6.667 CI [-186.760, 173.427] p 0.3601 Holm False
+H1: mean -0.463 CI [-14.616, 13.689] p 0.3745 Holm False
+H3: mean 1.106 CI [-14.168, 16.381] p 0.7368 Holm False
+written /tmp/claude-1000/-home-umut-DEV-Radar-Classification/deec6653-3b73-477b-8374-4e8d13cc9535/scratchpad/dry/root/analysis_dry_verify.json (confirmatory analysis not completed (fewer than 6 folds): descriptive only)
+analysis rc=0

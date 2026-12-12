@@ -1,0 +1,102 @@
+{
+ "rule": "byte-identical dtype, shape and bytes for every replay key",
+ "folds": {
+  "0": {
+   "F_weights.npz": {
+    "n_keys": 72,
+    "missing_in_v7": [],
+    "mismatched": []
+   },
+   "F_scores.npz": {
+    "n_keys": 6,
+    "missing_in_v7": [],
+    "mismatched": []
+   }
+  },
+  "1": {
+   "F_weights.npz": {
+    "n_keys": 72,
+    "missing_in_v7": [],
+    "mismatched": []
+   },
+   "F_scores.npz": {
+    "n_keys": 6,
+    "missing_in_v7": [],
+    "mismatched": []
+   }
+  },
+  "2": {
+   "F_weights.npz": {
+    "n_keys": 72,
+    "missing_in_v7": [],
+    "mismatched": []
+   },
+   "F_scores.npz": {
+    "n_keys": 6,
+    "missing_in_v7": [],
+    "mismatched": []
+   }
+  },
+  "3": {
+   "F_weights.npz": {
+    "n_keys": 72,
+    "missing_in_v7": [],
+    "mismatched": []
+   },
+   "F_scores.npz": {
+    "n_keys": 6,
+    "missing_in_v7": [],
+    "mismatched": []
+   }
+  },
+  "4": {
+   "F_weights.npz": {
+    "n_keys": 72,
+    "missing_in_v7": [],
+    "mismatched": []
+   },
+   "F_scores.npz": {
+    "n_keys": 6,
+    "missing_in_v7": [],
+    "mismatched": []
+   }
+  },
+  "5": {
+   "F_weights.npz": {
+    "n_keys": 72,
+    "missing_in_v7": [],
+    "mismatched": []
+   },
+   "F_scores.npz": {
+    "n_keys": 6,
+    "missing_in_v7": [],
+    "mismatched": []
+   }
+  },
+  "6": {
+   "F_weights.npz": {
+    "n_keys": 72,
+    "missing_in_v7": [],
+    "mismatched": []
+   },
+   "F_scores.npz": {
+    "n_keys": 6,
+    "missing_in_v7": [],
+    "mismatched": []
+   }
+  },
+  "7": {
+   "F_weights.npz": {
+    "n_keys": 72,
+    "missing_in_v7": [],
+    "mismatched": []
+   },
+   "F_scores.npz": {
+    "n_keys": 6,
+    "missing_in_v7": [],
+    "mismatched": []
+   }
+  }
+ },
+ "PASS": true
+}

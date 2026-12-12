@@ -1,0 +1,113 @@
+{
+ "keys_equal": true,
+ "arrays": {
+  "Xtr": {
+   "shape": [
+    800,
+    128,
+    128,
+    1
+   ],
+   "dtype": "uint8",
+   "equal": true,
+   "sha_saved": "f3c353de2720089c",
+   "sha_regen": "f3c353de2720089c"
+  },
+  "ytr": {
+   "shape": [
+    800
+   ],
+   "dtype": "int32",
+   "equal": true,
+   "sha_saved": "67e420d1da60bdcf",
+   "sha_regen": "67e420d1da60bdcf"
+  },
+  "Xva": {
+   "shape": [
+    200,
+    128,
+    128,
+    1
+   ],
+   "dtype": "uint8",
+   "equal": true,
+   "sha_saved": "eb78e306c88116ff",
+   "sha_regen": "eb78e306c88116ff"
+  },
+  "yva": {
+   "shape": [
+    200
+   ],
+   "dtype": "int32",
+   "equal": true,
+   "sha_saved": "96941fb819ef1960",
+   "sha_regen": "96941fb819ef1960"
+  },
+  "Xte": {
+   "shape": [
+    2000,
+    128,
+    128,
+    1
+   ],
+   "dtype": "uint8",
+   "equal": true,
+   "sha_saved": "492599e4da52ad89",
+   "sha_regen": "492599e4da52ad89"
+  },
+  "yte": {
+   "shape": [
+    2000
+   ],
+   "dtype": "int32",
+   "equal": true,
+   "sha_saved": "36d4d2a64a039ef4",
+   "sha_regen": "36d4d2a64a039ef4"
+  },
+  "Xnp": {
+   "shape": [
+    1000,
+    128,
+    128,
+    1
+   ],
+   "dtype": "uint8",
+   "equal": true,
+   "sha_saved": "2803ed46de753e08",
+   "sha_regen": "2803ed46de753e08"
+  },
+  "ynp": {
+   "shape": [
+    1000
+   ],
+   "dtype": "int32",
+   "equal": true,
+   "sha_saved": "4599eaa9c2cfe627",
+   "sha_regen": "4599eaa9c2cfe627"
+  },
+  "Xun": {
+   "shape": [
+    2000,
+    128,
+    128,
+    1
+   ],
+   "dtype": "uint8",
+   "equal": true,
+   "sha_saved": "3be75c906dbc1e67",
+   "sha_regen": "3be75c906dbc1e67"
+  },
+  "yun": {
+   "shape": [
+    2000
+   ],
+   "dtype": "int32",
+   "equal": true,
+   "sha_saved": "36d4d2a64a039ef4",
+   "sha_regen": "36d4d2a64a039ef4"
+  }
+ },
+ "manifest_files_equal": true,
+ "manifest_config_equal": true,
+ "all_equal": true
+}

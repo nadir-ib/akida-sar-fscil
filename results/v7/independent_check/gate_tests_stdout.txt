@@ -1,0 +1,6 @@
+tie known-answer [0.5, 0.0, 0.5, 0.3333333333333333] expected [0.5, 0, 0.5, 1/3]
+fold0 chip new: tie-credit 14.614722 vs first-index argmax 14.196667 (diff +0.418056)
+fold0 chip new with base boundary 34: 25.054398
+K1 fold0 host NCM new: rebuilt 2.363333  json 2.363333  per-repeat max|diff| 0.000e+00
+K5 r0 rebuilt vs stored: max|diff| = 2.9801657808192772e-08  argmax agreement = 1.0
+K5 fold0 host NCM new: rebuilt 12.051667  json 12.051667  per-repeat max|diff| 0.000e+00

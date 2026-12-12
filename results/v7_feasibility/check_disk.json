@@ -1,0 +1,11 @@
+{
+ "checked": "2026-10-06 14:03",
+ "free_GB": 417.1,
+ "total_GB": 2014.6,
+ "v6_fold_dir_GB": {
+  "EOC_f0": 0.11,
+  "SOC_f0": 0.11
+ },
+ "criterion_free_GB": 50,
+ "pass": true
+}

@@ -1,0 +1,50 @@
+{
+ "W": 417,
+ "note": "synthetic only; accuracy not recorded; hw arm batch size declared = device default (0), as V6",
+ "sw_vs_sw_alt_init": {
+  "synthetic_acc_a": 0.5635,
+  "synthetic_acc_b": 0.58,
+  "bit_all": 0.90565185546875,
+  "bit_trained_units": 0.9103430923150511,
+  "tl_identical": false,
+  "argmax_all": 0.55275,
+  "argmax_nontrivial": 0.6189636940430032,
+  "argmax_new_class_rows": 0.416,
+  "n_nontrivial": 2837
+ },
+ "hw_batch_default_vs_sw": {
+  "synthetic_acc_a": 0.5745,
+  "synthetic_acc_b": 0.5635,
+  "bit_all": 0.9351171875,
+  "bit_trained_units": 0.9317023026315789,
+  "tl_identical": false,
+  "argmax_all": 0.54525,
+  "argmax_nontrivial": 0.620494699646643,
+  "argmax_new_class_rows": 0.41,
+  "n_nontrivial": 2830
+ },
+ "hw_batch_1_vs_sw": {
+  "synthetic_acc_a": 0.5745,
+  "synthetic_acc_b": 0.5635,
+  "bit_all": 0.9351171875,
+  "bit_trained_units": 0.9317023026315789,
+  "tl_identical": false,
+  "argmax_all": 0.54525,
+  "argmax_nontrivial": 0.620494699646643,
+  "argmax_new_class_rows": 0.41,
+  "n_nontrivial": 2830
+ },
+ "hw_batch_1_vs_hw_default": {
+  "synthetic_acc_a": 0.5745,
+  "synthetic_acc_b": 0.5745,
+  "bit_all": 1.0,
+  "bit_trained_units": 1.0,
+  "tl_identical": true,
+  "argmax_all": 1.0,
+  "argmax_nontrivial": 1.0,
+  "argmax_new_class_rows": 1.0,
+  "n_nontrivial": 3346
+ },
+ "hw_batch_8_error": "cannot create std::vector larger than max_size()",
+ "hw_batch_32_error": "cannot create std::vector larger than max_size()"
+}

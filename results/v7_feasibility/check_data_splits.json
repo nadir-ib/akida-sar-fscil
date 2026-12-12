@@ -1,0 +1,2326 @@
+{
+ "root": "/home/umut/DEV/Radar-Classification/data_atrnet/extracted/EOC_depression",
+ "groups": [
+  [
+   "SDLG_ZL40F",
+   "Wuling_Rongguang_V",
+   "Jeep_Patriot",
+   "Dongfeng_Duolika",
+   "SHACMAN_DeLong_X3000"
+  ],
+  [
+   "Lveco_Proud_2009",
+   "Huanghai_N1",
+   "Buick_Excelle_GT",
+   "MAXUS_V80",
+   "Hongqi_CA7180A3E"
+  ],
+  [
+   "Yutong_ZK6120HY1",
+   "Great_Wall_Voleex_C50",
+   "Chery_Arrizo 5",
+   "CNHTC_HOWO",
+   "Dongfeng_Forthing_Lingzhi"
+  ],
+  [
+   "Changlin_8228-5",
+   "FAW_J6P",
+   "Buick_GL8",
+   "Dongfeng_Tianjin_DFH2200B",
+   "Chang'an_Starlight_4500"
+  ],
+  [
+   "Dongfeng_EQ6608LTV",
+   "JINBEI_SY5033XJH",
+   "Yangzi_YZK6590XCA",
+   "Great_Wall_poer",
+   "WAW_Aochi_Hongrui"
+  ],
+  [
+   "Mitsubishi_Outlander_2003",
+   "Hyundai_HLF25_II",
+   "Hawtai_EV160B",
+   "WAW_Aochi_1800",
+   "Dongfeng_Tianjin_KR230"
+  ],
+  [
+   "Chery_qq3",
+   "SHACMAN_DeLong_M3000",
+   "Changfeng_Cheetah_CFA6473C",
+   "Chevrolet_Blazer_1998",
+   "JAC_Junling"
+  ],
+  [
+   "Chang'an_CS75_Plus",
+   "FAW_Jiabao_T51",
+   "Foton_BJ1045V9JB5-54",
+   "Hongqi_h5",
+   "Lincoln_MKC"
+  ]
+ ],
+ "v6_manifest_match": {
+  "0": true,
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true,
+  "5": true,
+  "6": true,
+  "7": true
+ },
+ "per_class": {
+  "Buick_Excelle_GT": {
+   "idx": 0,
+   "n_train15": 424,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 52,
+   "files_per_az_hist": {
+    "4": 16,
+    "8": 18,
+    "12": 18
+   },
+   "band_k_min_az": 11,
+   "band_files_min_max_over_starts": [
+    80,
+    100
+   ],
+   "band_k_az_max_over_starts": 11,
+   "band_frac_az_min": 0.212,
+   "outside_min_over_starts": 324,
+   "worst_start": {
+    "start_az": 85,
+    "k_az": 11,
+    "band_files": 100
+   },
+   "illustrative_rng_start": {
+    "start_az": 195,
+    "k_az": 11,
+    "band_files": 88,
+    "outside": 336
+   },
+   "n_test30_names": 527,
+   "n_test45_names": 576,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 424,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Medium_Car"
+   ],
+   "class": [
+    "Car"
+   ],
+   "pool_distinct_az_seeded_example": 49,
+   "pool_distinct_az_adversarial_bound": 17,
+   "pool_distinct_az_min_over_10000_random_pools": 46,
+   "pass": true
+  },
+  "Buick_GL8": {
+   "idx": 1,
+   "n_train15": 608,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 63,
+   "files_per_az_hist": {
+    "4": 29,
+    "8": 8,
+    "10": 1,
+    "12": 16,
+    "18": 1,
+    "20": 1,
+    "24": 2,
+    "28": 5
+   },
+   "band_k_min_az": 13,
+   "band_files_min_max_over_starts": [
+    92,
+    156
+   ],
+   "band_k_az_max_over_starts": 13,
+   "band_frac_az_min": 0.206,
+   "outside_min_over_starts": 452,
+   "worst_start": {
+    "start_az": 80,
+    "k_az": 13,
+    "band_files": 156
+   },
+   "illustrative_rng_start": {
+    "start_az": 220,
+    "k_az": 13,
+    "band_files": 150,
+    "outside": 458
+   },
+   "n_test30_names": 616,
+   "n_test45_names": 657,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 608,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Small_Bus"
+   ],
+   "class": [
+    "Bus"
+   ],
+   "pool_distinct_az_seeded_example": 58,
+   "pool_distinct_az_adversarial_bound": 8,
+   "pool_distinct_az_min_over_10000_random_pools": 47,
+   "pass": true
+  },
+  "CNHTC_HOWO": {
+   "idx": 2,
+   "n_train15": 528,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 65,
+   "files_per_az_hist": {
+    "4": 30,
+    "8": 3,
+    "12": 32
+   },
+   "band_k_min_az": 13,
+   "band_files_min_max_over_starts": [
+    92,
+    120
+   ],
+   "band_k_az_max_over_starts": 13,
+   "band_frac_az_min": 0.2,
+   "outside_min_over_starts": 408,
+   "worst_start": {
+    "start_az": 170,
+    "k_az": 13,
+    "band_files": 120
+   },
+   "illustrative_rng_start": {
+    "start_az": 70,
+    "k_az": 13,
+    "band_files": 100,
+    "outside": 428
+   },
+   "n_test30_names": 576,
+   "n_test45_names": 576,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 528,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Mixer_Truck"
+   ],
+   "class": [
+    "Truck"
+   ],
+   "pool_distinct_az_seeded_example": 60,
+   "pool_distinct_az_adversarial_bound": 17,
+   "pool_distinct_az_min_over_10000_random_pools": 53,
+   "pass": true
+  },
+  "Chang'an_CS75_Plus": {
+   "idx": 3,
+   "n_train15": 700,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 48,
+   "files_per_az_hist": {
+    "4": 24,
+    "20": 1,
+    "24": 15,
+    "28": 8
+   },
+   "band_k_min_az": 10,
+   "band_files_min_max_over_starts": [
+    84,
+    236
+   ],
+   "band_k_az_max_over_starts": 10,
+   "band_frac_az_min": 0.208,
+   "outside_min_over_starts": 464,
+   "worst_start": {
+    "start_az": 205,
+    "k_az": 10,
+    "band_files": 236
+   },
+   "illustrative_rng_start": {
+    "start_az": 240,
+    "k_az": 10,
+    "band_files": 176,
+    "outside": 524
+   },
+   "n_test30_names": 864,
+   "n_test45_names": 864,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 700,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Medium_SUV"
+   ],
+   "class": [
+    "Car"
+   ],
+   "pool_distinct_az_seeded_example": 41,
+   "pool_distinct_az_adversarial_bound": 8,
+   "pool_distinct_az_min_over_10000_random_pools": 33,
+   "pass": true
+  },
+  "Chang'an_Starlight_4500": {
+   "idx": 4,
+   "n_train15": 561,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 61,
+   "files_per_az_hist": {
+    "2": 1,
+    "4": 36,
+    "8": 3,
+    "12": 11,
+    "20": 1,
+    "24": 3,
+    "27": 1,
+    "28": 5
+   },
+   "band_k_min_az": 13,
+   "band_files_min_max_over_starts": [
+    82,
+    143
+   ],
+   "band_k_az_max_over_starts": 13,
+   "band_frac_az_min": 0.213,
+   "outside_min_over_starts": 418,
+   "worst_start": {
+    "start_az": 255,
+    "k_az": 13,
+    "band_files": 143
+   },
+   "illustrative_rng_start": {
+    "start_az": 10,
+    "k_az": 13,
+    "band_files": 136,
+    "outside": 425
+   },
+   "n_test30_names": 672,
+   "n_test45_names": 672,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 561,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Small_Bus"
+   ],
+   "class": [
+    "Bus"
+   ],
+   "pool_distinct_az_seeded_example": 54,
+   "pool_distinct_az_adversarial_bound": 8,
+   "pool_distinct_az_min_over_10000_random_pools": 45,
+   "pass": true
+  },
+  "Changfeng_Cheetah_CFA6473C": {
+   "idx": 5,
+   "n_train15": 325,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 47,
+   "files_per_az_hist": {
+    "4": 23,
+    "8": 13,
+    "9": 1,
+    "12": 10
+   },
+   "band_k_min_az": 10,
+   "band_files_min_max_over_starts": [
+    52,
+    84
+   ],
+   "band_k_az_max_over_starts": 10,
+   "band_frac_az_min": 0.213,
+   "outside_min_over_starts": 241,
+   "worst_start": {
+    "start_az": 25,
+    "k_az": 10,
+    "band_files": 84
+   },
+   "illustrative_rng_start": {
+    "start_az": 315,
+    "k_az": 10,
+    "band_files": 72,
+    "outside": 253
+   },
+   "n_test30_names": 416,
+   "n_test45_names": 468,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 325,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Medium_SUV"
+   ],
+   "class": [
+    "Car"
+   ],
+   "pool_distinct_az_seeded_example": 46,
+   "pool_distinct_az_adversarial_bound": 20,
+   "pool_distinct_az_min_over_10000_random_pools": 42,
+   "pass": true
+  },
+  "Changlin_8228-5": {
+   "idx": 6,
+   "n_train15": 529,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 63,
+   "files_per_az_hist": {
+    "4": 39,
+    "8": 2,
+    "12": 10,
+    "17": 1,
+    "20": 11
+   },
+   "band_k_min_az": 13,
+   "band_files_min_max_over_starts": [
+    100,
+    137
+   ],
+   "band_k_az_max_over_starts": 13,
+   "band_frac_az_min": 0.206,
+   "outside_min_over_starts": 392,
+   "worst_start": {
+    "start_az": 170,
+    "k_az": 13,
+    "band_files": 137
+   },
+   "illustrative_rng_start": {
+    "start_az": 55,
+    "k_az": 13,
+    "band_files": 116,
+    "outside": 413
+   },
+   "n_test30_names": 576,
+   "n_test45_names": 576,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 529,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Road_Roller"
+   ],
+   "class": [
+    "Speacial"
+   ],
+   "pool_distinct_az_seeded_example": 59,
+   "pool_distinct_az_adversarial_bound": 10,
+   "pool_distinct_az_min_over_10000_random_pools": 49,
+   "pass": true
+  },
+  "Chery_Arrizo 5": {
+   "idx": 7,
+   "n_train15": 396,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 44,
+   "files_per_az_hist": {
+    "4": 20,
+    "8": 9,
+    "12": 4,
+    "16": 6,
+    "20": 5
+   },
+   "band_k_min_az": 9,
+   "band_files_min_max_over_starts": [
+    60,
+    104
+   ],
+   "band_k_az_max_over_starts": 9,
+   "band_frac_az_min": 0.205,
+   "outside_min_over_starts": 292,
+   "worst_start": {
+    "start_az": 205,
+    "k_az": 9,
+    "band_files": 104
+   },
+   "illustrative_rng_start": {
+    "start_az": 265,
+    "k_az": 9,
+    "band_files": 84,
+    "outside": 312
+   },
+   "n_test30_names": 576,
+   "n_test45_names": 576,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 396,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Medium_Car"
+   ],
+   "class": [
+    "Car"
+   ],
+   "pool_distinct_az_seeded_example": 44,
+   "pool_distinct_az_adversarial_bound": 12,
+   "pool_distinct_az_min_over_10000_random_pools": 37,
+   "pass": true
+  },
+  "Chery_qq3": {
+   "idx": 8,
+   "n_train15": 546,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 51,
+   "files_per_az_hist": {
+    "2": 1,
+    "4": 15,
+    "8": 12,
+    "11": 1,
+    "12": 12,
+    "16": 2,
+    "20": 1,
+    "21": 1,
+    "24": 2,
+    "28": 4
+   },
+   "band_k_min_az": 11,
+   "band_files_min_max_over_starts": [
+    96,
+    141
+   ],
+   "band_k_az_max_over_starts": 11,
+   "band_frac_az_min": 0.216,
+   "outside_min_over_starts": 405,
+   "worst_start": {
+    "start_az": 265,
+    "k_az": 11,
+    "band_files": 141
+   },
+   "illustrative_rng_start": {
+    "start_az": 320,
+    "k_az": 11,
+    "band_files": 120,
+    "outside": 426
+   },
+   "n_test30_names": 612,
+   "n_test45_names": 663,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 546,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Mini_Car"
+   ],
+   "class": [
+    "Car"
+   ],
+   "pool_distinct_az_seeded_example": 48,
+   "pool_distinct_az_adversarial_bound": 8,
+   "pool_distinct_az_min_over_10000_random_pools": 41,
+   "pass": true
+  },
+  "Chevrolet_Blazer_1998": {
+   "idx": 9,
+   "n_train15": 416,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 62,
+   "files_per_az_hist": {
+    "4": 38,
+    "8": 6,
+    "12": 18
+   },
+   "band_k_min_az": 13,
+   "band_files_min_max_over_starts": [
+    84,
+    92
+   ],
+   "band_k_az_max_over_starts": 13,
+   "band_frac_az_min": 0.21,
+   "outside_min_over_starts": 324,
+   "worst_start": {
+    "start_az": 0,
+    "k_az": 13,
+    "band_files": 92
+   },
+   "illustrative_rng_start": {
+    "start_az": 160,
+    "k_az": 13,
+    "band_files": 88,
+    "outside": 328
+   },
+   "n_test30_names": 444,
+   "n_test45_names": 468,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 416,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Medium_SUV"
+   ],
+   "class": [
+    "Car"
+   ],
+   "pool_distinct_az_seeded_example": 58,
+   "pool_distinct_az_adversarial_bound": 17,
+   "pool_distinct_az_min_over_10000_random_pools": 52,
+   "pass": true
+  },
+  "Dongfeng_Duolika": {
+   "idx": 10,
+   "n_train15": 492,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 59,
+   "files_per_az_hist": {
+    "4": 35,
+    "8": 4,
+    "12": 8,
+    "16": 4,
+    "20": 8
+   },
+   "band_k_min_az": 12,
+   "band_files_min_max_over_starts": [
+    88,
+    128
+   ],
+   "band_k_az_max_over_starts": 12,
+   "band_frac_az_min": 0.203,
+   "outside_min_over_starts": 364,
+   "worst_start": {
+    "start_az": 205,
+    "k_az": 12,
+    "band_files": 128
+   },
+   "illustrative_rng_start": {
+    "start_az": 145,
+    "k_az": 12,
+    "band_files": 96,
+    "outside": 396
+   },
+   "n_test30_names": 532,
+   "n_test45_names": 480,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 492,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Medium_TT"
+   ],
+   "class": [
+    "Truck"
+   ],
+   "pool_distinct_az_seeded_example": 54,
+   "pool_distinct_az_adversarial_bound": 11,
+   "pool_distinct_az_min_over_10000_random_pools": 47,
+   "pass": true
+  },
+  "Dongfeng_EQ6608LTV": {
+   "idx": 11,
+   "n_train15": 793,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 70,
+   "files_per_az_hist": {
+    "4": 46,
+    "12": 1,
+    "16": 1,
+    "20": 2,
+    "21": 1,
+    "24": 3,
+    "28": 16
+   },
+   "band_k_min_az": 14,
+   "band_files_min_max_over_starts": [
+    124,
+    200
+   ],
+   "band_k_az_max_over_starts": 14,
+   "band_frac_az_min": 0.2,
+   "outside_min_over_starts": 593,
+   "worst_start": {
+    "start_az": 295,
+    "k_az": 14,
+    "band_files": 200
+   },
+   "illustrative_rng_start": {
+    "start_az": 305,
+    "k_az": 14,
+    "band_files": 152,
+    "outside": 641
+   },
+   "n_test30_names": 860,
+   "n_test45_names": 864,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 793,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Medium_Bus"
+   ],
+   "class": [
+    "Bus"
+   ],
+   "pool_distinct_az_seeded_example": 60,
+   "pool_distinct_az_adversarial_bound": 8,
+   "pool_distinct_az_min_over_10000_random_pools": 45,
+   "pass": true
+  },
+  "Dongfeng_Forthing_Lingzhi": {
+   "idx": 12,
+   "n_train15": 669,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 59,
+   "files_per_az_hist": {
+    "4": 35,
+    "16": 4,
+    "19": 1,
+    "20": 10,
+    "22": 1,
+    "28": 8
+   },
+   "band_k_min_az": 12,
+   "band_files_min_max_over_starts": [
+    112,
+    180
+   ],
+   "band_k_az_max_over_starts": 12,
+   "band_frac_az_min": 0.203,
+   "outside_min_over_starts": 489,
+   "worst_start": {
+    "start_az": 235,
+    "k_az": 12,
+    "band_files": 180
+   },
+   "illustrative_rng_start": {
+    "start_az": 45,
+    "k_az": 12,
+    "band_files": 121,
+    "outside": 548
+   },
+   "n_test30_names": 752,
+   "n_test45_names": 744,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 669,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Small_Bus"
+   ],
+   "class": [
+    "Bus"
+   ],
+   "pool_distinct_az_seeded_example": 51,
+   "pool_distinct_az_adversarial_bound": 8,
+   "pool_distinct_az_min_over_10000_random_pools": 41,
+   "pass": true
+  },
+  "Dongfeng_Tianjin_DFH2200B": {
+   "idx": 13,
+   "n_train15": 532,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 65,
+   "files_per_az_hist": {
+    "4": 41,
+    "8": 2,
+    "12": 10,
+    "16": 2,
+    "20": 10
+   },
+   "band_k_min_az": 13,
+   "band_files_min_max_over_starts": [
+    96,
+    132
+   ],
+   "band_k_az_max_over_starts": 13,
+   "band_frac_az_min": 0.2,
+   "outside_min_over_starts": 400,
+   "worst_start": {
+    "start_az": 205,
+    "k_az": 13,
+    "band_files": 132
+   },
+   "illustrative_rng_start": {
+    "start_az": 60,
+    "k_az": 13,
+    "band_files": 108,
+    "outside": 424
+   },
+   "n_test30_names": 576,
+   "n_test45_names": 576,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 532,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Heavy_DT"
+   ],
+   "class": [
+    "Truck"
+   ],
+   "pool_distinct_az_seeded_example": 62,
+   "pool_distinct_az_adversarial_bound": 10,
+   "pool_distinct_az_min_over_10000_random_pools": 50,
+   "pass": true
+  },
+  "Dongfeng_Tianjin_KR230": {
+   "idx": 14,
+   "n_train15": 564,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 69,
+   "files_per_az_hist": {
+    "4": 45,
+    "12": 12,
+    "20": 12
+   },
+   "band_k_min_az": 14,
+   "band_files_min_max_over_starts": [
+    104,
+    128
+   ],
+   "band_k_az_max_over_starts": 14,
+   "band_frac_az_min": 0.203,
+   "outside_min_over_starts": 436,
+   "worst_start": {
+    "start_az": 25,
+    "k_az": 14,
+    "band_files": 128
+   },
+   "illustrative_rng_start": {
+    "start_az": 155,
+    "k_az": 14,
+    "band_files": 104,
+    "outside": 460
+   },
+   "n_test30_names": 576,
+   "n_test45_names": 548,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 564,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Heavy_ST"
+   ],
+   "class": [
+    "Truck"
+   ],
+   "pool_distinct_az_seeded_example": 55,
+   "pool_distinct_az_adversarial_bound": 10,
+   "pool_distinct_az_min_over_10000_random_pools": 52,
+   "pass": true
+  },
+  "FAW_J6P": {
+   "idx": 15,
+   "n_train15": 536,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 67,
+   "files_per_az_hist": {
+    "4": 43,
+    "8": 1,
+    "12": 12,
+    "16": 2,
+    "20": 9
+   },
+   "band_k_min_az": 14,
+   "band_files_min_max_over_starts": [
+    92,
+    128
+   ],
+   "band_k_az_max_over_starts": 14,
+   "band_frac_az_min": 0.209,
+   "outside_min_over_starts": 408,
+   "worst_start": {
+    "start_az": 85,
+    "k_az": 14,
+    "band_files": 128
+   },
+   "illustrative_rng_start": {
+    "start_az": 95,
+    "k_az": 14,
+    "band_files": 104,
+    "outside": 432
+   },
+   "n_test30_names": 576,
+   "n_test45_names": 524,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 536,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Heavy_FT"
+   ],
+   "class": [
+    "Truck"
+   ],
+   "pool_distinct_az_seeded_example": 60,
+   "pool_distinct_az_adversarial_bound": 11,
+   "pool_distinct_az_min_over_10000_random_pools": 51,
+   "pass": true
+  },
+  "FAW_Jiabao_T51": {
+   "idx": 16,
+   "n_train15": 516,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 65,
+   "files_per_az_hist": {
+    "4": 42,
+    "8": 2,
+    "12": 10,
+    "16": 3,
+    "20": 7,
+    "24": 1
+   },
+   "band_k_min_az": 13,
+   "band_files_min_max_over_starts": [
+    84,
+    124
+   ],
+   "band_k_az_max_over_starts": 13,
+   "band_frac_az_min": 0.2,
+   "outside_min_over_starts": 392,
+   "worst_start": {
+    "start_az": 165,
+    "k_az": 13,
+    "band_files": 124
+   },
+   "illustrative_rng_start": {
+    "start_az": 255,
+    "k_az": 13,
+    "band_files": 100,
+    "outside": 416
+   },
+   "n_test30_names": 552,
+   "n_test45_names": 576,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 516,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Light_DT"
+   ],
+   "class": [
+    "Truck"
+   ],
+   "pool_distinct_az_seeded_example": 59,
+   "pool_distinct_az_adversarial_bound": 11,
+   "pool_distinct_az_min_over_10000_random_pools": 50,
+   "pass": true
+  },
+  "Foton_BJ1045V9JB5-54": {
+   "idx": 17,
+   "n_train15": 610,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 69,
+   "files_per_az_hist": {
+    "3": 2,
+    "4": 33,
+    "8": 3,
+    "12": 21,
+    "16": 1,
+    "20": 9
+   },
+   "band_k_min_az": 14,
+   "band_files_min_max_over_starts": [
+    104,
+    144
+   ],
+   "band_k_az_max_over_starts": 14,
+   "band_frac_az_min": 0.203,
+   "outside_min_over_starts": 466,
+   "worst_start": {
+    "start_az": 50,
+    "k_az": 14,
+    "band_files": 144
+   },
+   "illustrative_rng_start": {
+    "start_az": 40,
+    "k_az": 14,
+    "band_files": 120,
+    "outside": 490
+   },
+   "n_test30_names": 604,
+   "n_test45_names": 576,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 610,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Light_DT"
+   ],
+   "class": [
+    "Truck"
+   ],
+   "pool_distinct_az_seeded_example": 62,
+   "pool_distinct_az_adversarial_bound": 11,
+   "pool_distinct_az_min_over_10000_random_pools": 51,
+   "pass": true
+  },
+  "Great_Wall_Voleex_C50": {
+   "idx": 18,
+   "n_train15": 689,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 53,
+   "files_per_az_hist": {
+    "1": 1,
+    "4": 16,
+    "8": 8,
+    "12": 4,
+    "16": 8,
+    "20": 4,
+    "24": 8,
+    "28": 4
+   },
+   "band_k_min_az": 11,
+   "band_files_min_max_over_starts": [
+    108,
+    176
+   ],
+   "band_k_az_max_over_starts": 11,
+   "band_frac_az_min": 0.208,
+   "outside_min_over_starts": 513,
+   "worst_start": {
+    "start_az": 25,
+    "k_az": 11,
+    "band_files": 176
+   },
+   "illustrative_rng_start": {
+    "start_az": 230,
+    "k_az": 11,
+    "band_files": 152,
+    "outside": 537
+   },
+   "n_test30_names": 817,
+   "n_test45_names": 864,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 689,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Large_Car"
+   ],
+   "class": [
+    "Car"
+   ],
+   "pool_distinct_az_seeded_example": 47,
+   "pool_distinct_az_adversarial_bound": 8,
+   "pool_distinct_az_min_over_10000_random_pools": 40,
+   "pass": true
+  },
+  "Great_Wall_poer": {
+   "idx": 19,
+   "n_train15": 567,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 53,
+   "files_per_az_hist": {
+    "4": 19,
+    "8": 13,
+    "12": 9,
+    "17": 2,
+    "19": 1,
+    "20": 1,
+    "24": 3,
+    "25": 1,
+    "26": 1,
+    "27": 1,
+    "28": 2
+   },
+   "band_k_min_az": 11,
+   "band_files_min_max_over_starts": [
+    90,
+    155
+   ],
+   "band_k_az_max_over_starts": 11,
+   "band_frac_az_min": 0.208,
+   "outside_min_over_starts": 412,
+   "worst_start": {
+    "start_az": 270,
+    "k_az": 11,
+    "band_files": 155
+   },
+   "illustrative_rng_start": {
+    "start_az": 265,
+    "k_az": 11,
+    "band_files": 136,
+    "outside": 431
+   },
+   "n_test30_names": 768,
+   "n_test45_names": 672,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 567,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Pickup"
+   ],
+   "class": [
+    "Truck"
+   ],
+   "pool_distinct_az_seeded_example": 48,
+   "pool_distinct_az_adversarial_bound": 8,
+   "pool_distinct_az_min_over_10000_random_pools": 42,
+   "pass": true
+  },
+  "Hawtai_EV160B": {
+   "idx": 20,
+   "n_train15": 571,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 52,
+   "files_per_az_hist": {
+    "4": 18,
+    "8": 12,
+    "12": 10,
+    "17": 1,
+    "18": 1,
+    "20": 1,
+    "23": 1,
+    "24": 4,
+    "25": 1,
+    "28": 3
+   },
+   "band_k_min_az": 11,
+   "band_files_min_max_over_starts": [
+    93,
+    152
+   ],
+   "band_k_az_max_over_starts": 11,
+   "band_frac_az_min": 0.212,
+   "outside_min_over_starts": 419,
+   "worst_start": {
+    "start_az": 205,
+    "k_az": 11,
+    "band_files": 152
+   },
+   "illustrative_rng_start": {
+    "start_az": 50,
+    "k_az": 11,
+    "band_files": 114,
+    "outside": 457
+   },
+   "n_test30_names": 768,
+   "n_test45_names": 672,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 571,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Mini_Car"
+   ],
+   "class": [
+    "Car"
+   ],
+   "pool_distinct_az_seeded_example": 46,
+   "pool_distinct_az_adversarial_bound": 8,
+   "pool_distinct_az_min_over_10000_random_pools": 40,
+   "pass": true
+  },
+  "Hongqi_CA7180A3E": {
+   "idx": 21,
+   "n_train15": 612,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 62,
+   "files_per_az_hist": {
+    "4": 27,
+    "8": 7,
+    "12": 19,
+    "16": 1,
+    "20": 1,
+    "24": 3,
+    "28": 4
+   },
+   "band_k_min_az": 13,
+   "band_files_min_max_over_starts": [
+    100,
+    180
+   ],
+   "band_k_az_max_over_starts": 13,
+   "band_frac_az_min": 0.21,
+   "outside_min_over_starts": 432,
+   "worst_start": {
+    "start_az": 200,
+    "k_az": 13,
+    "band_files": 180
+   },
+   "illustrative_rng_start": {
+    "start_az": 340,
+    "k_az": 13,
+    "band_files": 108,
+    "outside": 504
+   },
+   "n_test30_names": 609,
+   "n_test45_names": 645,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 612,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Large_Car"
+   ],
+   "class": [
+    "Car"
+   ],
+   "pool_distinct_az_seeded_example": 54,
+   "pool_distinct_az_adversarial_bound": 8,
+   "pool_distinct_az_min_over_10000_random_pools": 48,
+   "pass": true
+  },
+  "Hongqi_h5": {
+   "idx": 22,
+   "n_train15": 408,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 50,
+   "files_per_az_hist": {
+    "4": 26,
+    "8": 9,
+    "12": 7,
+    "16": 3,
+    "20": 5
+   },
+   "band_k_min_az": 10,
+   "band_files_min_max_over_starts": [
+    56,
+    116
+   ],
+   "band_k_az_max_over_starts": 10,
+   "band_frac_az_min": 0.2,
+   "outside_min_over_starts": 292,
+   "worst_start": {
+    "start_az": 235,
+    "k_az": 10,
+    "band_files": 116
+   },
+   "illustrative_rng_start": {
+    "start_az": 265,
+    "k_az": 10,
+    "band_files": 100,
+    "outside": 308
+   },
+   "n_test30_names": 576,
+   "n_test45_names": 576,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 408,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Large_Car"
+   ],
+   "class": [
+    "Car"
+   ],
+   "pool_distinct_az_seeded_example": 48,
+   "pool_distinct_az_adversarial_bound": 13,
+   "pool_distinct_az_min_over_10000_random_pools": 42,
+   "pass": true
+  },
+  "Huanghai_N1": {
+   "idx": 23,
+   "n_train15": 453,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 56,
+   "files_per_az_hist": {
+    "2": 1,
+    "4": 19,
+    "8": 14,
+    "11": 1,
+    "12": 21
+   },
+   "band_k_min_az": 12,
+   "band_files_min_max_over_starts": [
+    88,
+    111
+   ],
+   "band_k_az_max_over_starts": 12,
+   "band_frac_az_min": 0.214,
+   "outside_min_over_starts": 342,
+   "worst_start": {
+    "start_az": 200,
+    "k_az": 12,
+    "band_files": 111
+   },
+   "illustrative_rng_start": {
+    "start_az": 185,
+    "k_az": 12,
+    "band_files": 95,
+    "outside": 358
+   },
+   "n_test30_names": 548,
+   "n_test45_names": 572,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 453,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Pickup"
+   ],
+   "class": [
+    "Truck"
+   ],
+   "pool_distinct_az_seeded_example": 56,
+   "pool_distinct_az_adversarial_bound": 17,
+   "pool_distinct_az_min_over_10000_random_pools": 48,
+   "pass": true
+  },
+  "Hyundai_HLF25_II": {
+   "idx": 24,
+   "n_train15": 547,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 67,
+   "files_per_az_hist": {
+    "2": 2,
+    "3": 1,
+    "4": 40,
+    "8": 1,
+    "12": 11,
+    "20": 12
+   },
+   "band_k_min_az": 14,
+   "band_files_min_max_over_starts": [
+    100,
+    128
+   ],
+   "band_k_az_max_over_starts": 14,
+   "band_frac_az_min": 0.209,
+   "outside_min_over_starts": 419,
+   "worst_start": {
+    "start_az": 25,
+    "k_az": 14,
+    "band_files": 128
+   },
+   "illustrative_rng_start": {
+    "start_az": 105,
+    "k_az": 14,
+    "band_files": 124,
+    "outside": 423
+   },
+   "n_test30_names": 568,
+   "n_test45_names": 560,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 547,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Forklift"
+   ],
+   "class": [
+    "Truck"
+   ],
+   "pool_distinct_az_seeded_example": 60,
+   "pool_distinct_az_adversarial_bound": 10,
+   "pool_distinct_az_min_over_10000_random_pools": 50,
+   "pass": true
+  },
+  "JAC_Junling": {
+   "idx": 25,
+   "n_train15": 586,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 61,
+   "files_per_az_hist": {
+    "4": 37,
+    "8": 3,
+    "12": 9,
+    "21": 2,
+    "24": 3,
+    "25": 1,
+    "27": 1,
+    "28": 5
+   },
+   "band_k_min_az": 13,
+   "band_files_min_max_over_starts": [
+    102,
+    160
+   ],
+   "band_k_az_max_over_starts": 13,
+   "band_frac_az_min": 0.213,
+   "outside_min_over_starts": 426,
+   "worst_start": {
+    "start_az": 45,
+    "k_az": 13,
+    "band_files": 160
+   },
+   "illustrative_rng_start": {
+    "start_az": 345,
+    "k_az": 13,
+    "band_files": 112,
+    "outside": 474
+   },
+   "n_test30_names": 652,
+   "n_test45_names": 672,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 586,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Light_PV"
+   ],
+   "class": [
+    "Truck"
+   ],
+   "pool_distinct_az_seeded_example": 53,
+   "pool_distinct_az_adversarial_bound": 8,
+   "pool_distinct_az_min_over_10000_random_pools": 44,
+   "pass": true
+  },
+  "JINBEI_SY5033XJH": {
+   "idx": 26,
+   "n_train15": 671,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 56,
+   "files_per_az_hist": {
+    "4": 32,
+    "16": 3,
+    "20": 10,
+    "24": 3,
+    "27": 1,
+    "28": 7
+   },
+   "band_k_min_az": 12,
+   "band_files_min_max_over_starts": [
+    124,
+    219
+   ],
+   "band_k_az_max_over_starts": 12,
+   "band_frac_az_min": 0.214,
+   "outside_min_over_starts": 452,
+   "worst_start": {
+    "start_az": 195,
+    "k_az": 12,
+    "band_files": 219
+   },
+   "illustrative_rng_start": {
+    "start_az": 90,
+    "k_az": 12,
+    "band_files": 128,
+    "outside": 543
+   },
+   "n_test30_names": 732,
+   "n_test45_names": 768,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 671,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Ambulance"
+   ],
+   "class": [
+    "Speacial"
+   ],
+   "pool_distinct_az_seeded_example": 47,
+   "pool_distinct_az_adversarial_bound": 8,
+   "pool_distinct_az_min_over_10000_random_pools": 39,
+   "pass": true
+  },
+  "Jeep_Patriot": {
+   "idx": 27,
+   "n_train15": 364,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 44,
+   "files_per_az_hist": {
+    "4": 20,
+    "8": 10,
+    "12": 7,
+    "16": 5,
+    "20": 2
+   },
+   "band_k_min_az": 9,
+   "band_files_min_max_over_starts": [
+    52,
+    112
+   ],
+   "band_k_az_max_over_starts": 9,
+   "band_frac_az_min": 0.205,
+   "outside_min_over_starts": 252,
+   "worst_start": {
+    "start_az": 55,
+    "k_az": 9,
+    "band_files": 112
+   },
+   "illustrative_rng_start": {
+    "start_az": 20,
+    "k_az": 9,
+    "band_files": 76,
+    "outside": 288
+   },
+   "n_test30_names": 576,
+   "n_test45_names": 572,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 364,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Compact_SUV"
+   ],
+   "class": [
+    "Car"
+   ],
+   "pool_distinct_az_seeded_example": 43,
+   "pool_distinct_az_adversarial_bound": 14,
+   "pool_distinct_az_min_over_10000_random_pools": 38,
+   "pass": true
+  },
+  "Lincoln_MKC": {
+   "idx": 28,
+   "n_train15": 560,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 58,
+   "files_per_az_hist": {
+    "4": 22,
+    "8": 8,
+    "12": 17,
+    "16": 4,
+    "20": 7
+   },
+   "band_k_min_az": 12,
+   "band_files_min_max_over_starts": [
+    96,
+    136
+   ],
+   "band_k_az_max_over_starts": 12,
+   "band_frac_az_min": 0.207,
+   "outside_min_over_starts": 424,
+   "worst_start": {
+    "start_az": 20,
+    "k_az": 12,
+    "band_files": 136
+   },
+   "illustrative_rng_start": {
+    "start_az": 145,
+    "k_az": 12,
+    "band_files": 108,
+    "outside": 452
+   },
+   "n_test30_names": 536,
+   "n_test45_names": 576,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 560,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Compact_SUV"
+   ],
+   "class": [
+    "Car"
+   ],
+   "pool_distinct_az_seeded_example": 57,
+   "pool_distinct_az_adversarial_bound": 11,
+   "pool_distinct_az_min_over_10000_random_pools": 46,
+   "pass": true
+  },
+  "Lveco_Proud_2009": {
+   "idx": 29,
+   "n_train15": 722,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 68,
+   "files_per_az_hist": {
+    "4": 32,
+    "8": 4,
+    "11": 1,
+    "12": 19,
+    "24": 3,
+    "27": 1,
+    "28": 8
+   },
+   "band_k_min_az": 14,
+   "band_files_min_max_over_starts": [
+    128,
+    171
+   ],
+   "band_k_az_max_over_starts": 14,
+   "band_frac_az_min": 0.206,
+   "outside_min_over_starts": 551,
+   "worst_start": {
+    "start_az": 320,
+    "k_az": 14,
+    "band_files": 171
+   },
+   "illustrative_rng_start": {
+    "start_az": 240,
+    "k_az": 14,
+    "band_files": 159,
+    "outside": 563
+   },
+   "n_test30_names": 768,
+   "n_test45_names": 672,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 722,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "ECV"
+   ],
+   "class": [
+    "Speacial"
+   ],
+   "pool_distinct_az_seeded_example": 58,
+   "pool_distinct_az_adversarial_bound": 8,
+   "pool_distinct_az_min_over_10000_random_pools": 49,
+   "pass": true
+  },
+  "MAXUS_V80": {
+   "idx": 30,
+   "n_train15": 612,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 67,
+   "files_per_az_hist": {
+    "4": 32,
+    "8": 4,
+    "12": 20,
+    "16": 2,
+    "20": 9
+   },
+   "band_k_min_az": 14,
+   "band_files_min_max_over_starts": [
+    112,
+    144
+   ],
+   "band_k_az_max_over_starts": 14,
+   "band_frac_az_min": 0.209,
+   "outside_min_over_starts": 468,
+   "worst_start": {
+    "start_az": 20,
+    "k_az": 14,
+    "band_files": 144
+   },
+   "illustrative_rng_start": {
+    "start_az": 60,
+    "k_az": 14,
+    "band_files": 120,
+    "outside": 492
+   },
+   "n_test30_names": 564,
+   "n_test45_names": 576,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 612,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Medium_Bus"
+   ],
+   "class": [
+    "Bus"
+   ],
+   "pool_distinct_az_seeded_example": 59,
+   "pool_distinct_az_adversarial_bound": 11,
+   "pool_distinct_az_min_over_10000_random_pools": 52,
+   "pass": true
+  },
+  "Mitsubishi_Outlander_2003": {
+   "idx": 31,
+   "n_train15": 610,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 64,
+   "files_per_az_hist": {
+    "3": 2,
+    "4": 38,
+    "8": 1,
+    "12": 12,
+    "24": 2,
+    "28": 9
+   },
+   "band_k_min_az": 13,
+   "band_files_min_max_over_starts": [
+    99,
+    144
+   ],
+   "band_k_az_max_over_starts": 13,
+   "band_frac_az_min": 0.203,
+   "outside_min_over_starts": 466,
+   "worst_start": {
+    "start_az": 110,
+    "k_az": 13,
+    "band_files": 144
+   },
+   "illustrative_rng_start": {
+    "start_az": 255,
+    "k_az": 13,
+    "band_files": 115,
+    "outside": 495
+   },
+   "n_test30_names": 666,
+   "n_test45_names": 672,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 610,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Compact_SUV"
+   ],
+   "class": [
+    "Car"
+   ],
+   "pool_distinct_az_seeded_example": 59,
+   "pool_distinct_az_adversarial_bound": 8,
+   "pool_distinct_az_min_over_10000_random_pools": 45,
+   "pass": true
+  },
+  "SDLG_ZL40F": {
+   "idx": 32,
+   "n_train15": 809,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 64,
+   "files_per_az_hist": {
+    "2": 1,
+    "4": 39,
+    "24": 5,
+    "27": 1,
+    "28": 18
+   },
+   "band_k_min_az": 13,
+   "band_files_min_max_over_starts": [
+    140,
+    227
+   ],
+   "band_k_az_max_over_starts": 13,
+   "band_frac_az_min": 0.203,
+   "outside_min_over_starts": 582,
+   "worst_start": {
+    "start_az": 205,
+    "k_az": 13,
+    "band_files": 227
+   },
+   "illustrative_rng_start": {
+    "start_az": 140,
+    "k_az": 13,
+    "band_files": 148,
+    "outside": 661
+   },
+   "n_test30_names": 796,
+   "n_test45_names": 864,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 809,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Shovel_Loader"
+   ],
+   "class": [
+    "Speacial"
+   ],
+   "pool_distinct_az_seeded_example": 51,
+   "pool_distinct_az_adversarial_bound": 8,
+   "pool_distinct_az_min_over_10000_random_pools": 39,
+   "pass": true
+  },
+  "SHACMAN_DeLong_M3000": {
+   "idx": 33,
+   "n_train15": 424,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 63,
+   "files_per_az_hist": {
+    "4": 39,
+    "8": 5,
+    "12": 19
+   },
+   "band_k_min_az": 13,
+   "band_files_min_max_over_starts": [
+    84,
+    96
+   ],
+   "band_k_az_max_over_starts": 13,
+   "band_frac_az_min": 0.206,
+   "outside_min_over_starts": 328,
+   "worst_start": {
+    "start_az": 195,
+    "k_az": 13,
+    "band_files": 96
+   },
+   "illustrative_rng_start": {
+    "start_az": 190,
+    "k_az": 13,
+    "band_files": 88,
+    "outside": 336
+   },
+   "n_test30_names": 429,
+   "n_test45_names": 479,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 424,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Heavy_FT"
+   ],
+   "class": [
+    "Truck"
+   ],
+   "pool_distinct_az_seeded_example": 59,
+   "pool_distinct_az_adversarial_bound": 17,
+   "pool_distinct_az_min_over_10000_random_pools": 54,
+   "pass": true
+  },
+  "SHACMAN_DeLong_X3000": {
+   "idx": 34,
+   "n_train15": 572,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 71,
+   "files_per_az_hist": {
+    "4": 35,
+    "12": 36
+   },
+   "band_k_min_az": 15,
+   "band_files_min_max_over_starts": [
+    108,
+    132
+   ],
+   "band_k_az_max_over_starts": 15,
+   "band_frac_az_min": 0.211,
+   "outside_min_over_starts": 440,
+   "worst_start": {
+    "start_az": 20,
+    "k_az": 15,
+    "band_files": 132
+   },
+   "illustrative_rng_start": {
+    "start_az": 70,
+    "k_az": 15,
+    "band_files": 116,
+    "outside": 456
+   },
+   "n_test30_names": 576,
+   "n_test45_names": 479,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 572,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Heavy_ST"
+   ],
+   "class": [
+    "Truck"
+   ],
+   "pool_distinct_az_seeded_example": 68,
+   "pool_distinct_az_adversarial_bound": 17,
+   "pool_distinct_az_min_over_10000_random_pools": 56,
+   "pass": true
+  },
+  "WAW_Aochi_1800": {
+   "idx": 35,
+   "n_train15": 404,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 48,
+   "files_per_az_hist": {
+    "4": 24,
+    "8": 10,
+    "12": 4,
+    "16": 5,
+    "20": 5
+   },
+   "band_k_min_az": 10,
+   "band_files_min_max_over_starts": [
+    60,
+    104
+   ],
+   "band_k_az_max_over_starts": 10,
+   "band_frac_az_min": 0.208,
+   "outside_min_over_starts": 300,
+   "worst_start": {
+    "start_az": 205,
+    "k_az": 10,
+    "band_files": 104
+   },
+   "illustrative_rng_start": {
+    "start_az": 95,
+    "k_az": 10,
+    "band_files": 60,
+    "outside": 344
+   },
+   "n_test30_names": 576,
+   "n_test45_names": 576,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 404,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Light_DT"
+   ],
+   "class": [
+    "Truck"
+   ],
+   "pool_distinct_az_seeded_example": 47,
+   "pool_distinct_az_adversarial_bound": 12,
+   "pool_distinct_az_min_over_10000_random_pools": 41,
+   "pass": true
+  },
+  "WAW_Aochi_Hongrui": {
+   "idx": 36,
+   "n_train15": 816,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 66,
+   "files_per_az_hist": {
+    "4": 30,
+    "12": 12,
+    "16": 1,
+    "19": 1,
+    "20": 11,
+    "22": 1,
+    "24": 1,
+    "27": 1,
+    "28": 8
+   },
+   "band_k_min_az": 14,
+   "band_files_min_max_over_starts": [
+    146,
+    222
+   ],
+   "band_k_az_max_over_starts": 14,
+   "band_frac_az_min": 0.212,
+   "outside_min_over_starts": 594,
+   "worst_start": {
+    "start_az": 235,
+    "k_az": 14,
+    "band_files": 222
+   },
+   "illustrative_rng_start": {
+    "start_az": 345,
+    "k_az": 14,
+    "band_files": 154,
+    "outside": 662
+   },
+   "n_test30_names": 712,
+   "n_test45_names": 768,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 816,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Medium_TT"
+   ],
+   "class": [
+    "Truck"
+   ],
+   "pool_distinct_az_seeded_example": 55,
+   "pool_distinct_az_adversarial_bound": 8,
+   "pool_distinct_az_min_over_10000_random_pools": 47,
+   "pass": true
+  },
+  "Wuling_Rongguang_V": {
+   "idx": 37,
+   "n_train15": 498,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 58,
+   "files_per_az_hist": {
+    "1": 1,
+    "2": 1,
+    "4": 32,
+    "8": 2,
+    "12": 10,
+    "16": 2,
+    "19": 1,
+    "20": 9
+   },
+   "band_k_min_az": 12,
+   "band_files_min_max_over_starts": [
+    79,
+    143
+   ],
+   "band_k_az_max_over_starts": 12,
+   "band_frac_az_min": 0.207,
+   "outside_min_over_starts": 355,
+   "worst_start": {
+    "start_az": 235,
+    "k_az": 12,
+    "band_files": 143
+   },
+   "illustrative_rng_start": {
+    "start_az": 265,
+    "k_az": 12,
+    "band_files": 119,
+    "outside": 379
+   },
+   "n_test30_names": 576,
+   "n_test45_names": 576,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 498,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Small_Bus"
+   ],
+   "class": [
+    "Bus"
+   ],
+   "pool_distinct_az_seeded_example": 54,
+   "pool_distinct_az_adversarial_bound": 11,
+   "pool_distinct_az_min_over_10000_random_pools": 45,
+   "pass": true
+  },
+  "Yangzi_YZK6590XCA": {
+   "idx": 38,
+   "n_train15": 620,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 66,
+   "files_per_az_hist": {
+    "4": 30,
+    "8": 5,
+    "12": 19,
+    "16": 2,
+    "20": 10
+   },
+   "band_k_min_az": 14,
+   "band_files_min_max_over_starts": [
+    112,
+    144
+   ],
+   "band_k_az_max_over_starts": 14,
+   "band_frac_az_min": 0.212,
+   "outside_min_over_starts": 476,
+   "worst_start": {
+    "start_az": 50,
+    "k_az": 14,
+    "band_files": 144
+   },
+   "illustrative_rng_start": {
+    "start_az": 5,
+    "k_az": 14,
+    "band_files": 140,
+    "outside": 480
+   },
+   "n_test30_names": 576,
+   "n_test45_names": 576,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 620,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Medium_Bus"
+   ],
+   "class": [
+    "Bus"
+   ],
+   "pool_distinct_az_seeded_example": 57,
+   "pool_distinct_az_adversarial_bound": 10,
+   "pool_distinct_az_min_over_10000_random_pools": 51,
+   "pass": true
+  },
+  "Yutong_ZK6120HY1": {
+   "idx": 39,
+   "n_train15": 660,
+   "train_depressions": [
+    15
+   ],
+   "n_distinct_az": 71,
+   "files_per_az_hist": {
+    "4": 36,
+    "12": 23,
+    "20": 12
+   },
+   "band_k_min_az": 15,
+   "band_files_min_max_over_starts": [
+    116,
+    156
+   ],
+   "band_k_az_max_over_starts": 15,
+   "band_frac_az_min": 0.211,
+   "outside_min_over_starts": 504,
+   "worst_start": {
+    "start_az": 20,
+    "k_az": 15,
+    "band_files": 156
+   },
+   "illustrative_rng_start": {
+    "start_az": 25,
+    "k_az": 15,
+    "band_files": 148,
+    "outside": 512
+   },
+   "n_test30_names": 576,
+   "n_test45_names": 576,
+   "name_overlap_train_test30": 0,
+   "name_overlap_train_test45": 0,
+   "xml_ok": 660,
+   "xml_missing": 0,
+   "xml_az_or_dep_mismatch": 0,
+   "subclass": [
+    "Large_Bus"
+   ],
+   "class": [
+    "Bus"
+   ],
+   "pool_distinct_az_seeded_example": 59,
+   "pool_distinct_az_adversarial_bound": 10,
+   "pool_distinct_az_min_over_10000_random_pools": 52,
+   "pass": true
+  }
+ },
+ "criteria": {
+  "band_min_files": 40,
+  "band_min_frac_azimuths": 0.2,
+  "outside_min_files": 160,
+  "pool_min": 200,
+  "test30_min": 400,
+  "test45_min": 400,
+  "K_acq": 10
+ },
+ "summary": {
+  "n_classes": 40,
+  "fails": [],
+  "pass": true,
+  "min_n_train15": 325,
+  "min_distinct_az": 44,
+  "max_distinct_az": 71,
+  "min_outside_over_all_starts": 241,
+  "min_band_files": 52,
+  "max_band_files": 236,
+  "min_test30_names": 416,
+  "min_test45_names": 468,
+  "min_pool_distinct_az_adversarial_bound": 8,
+  "min_pool_distinct_az_over_10000_random_pools": 33,
+  "max_files_per_az": 28,
+  "subclasses": [
+   "Ambulance",
+   "Compact_SUV",
+   "ECV",
+   "Forklift",
+   "Heavy_DT",
+   "Heavy_FT",
+   "Heavy_ST",
+   "Large_Bus",
+   "Large_Car",
+   "Light_DT",
+   "Light_PV",
+   "Medium_Bus",
+   "Medium_Car",
+   "Medium_SUV",
+   "Medium_TT",
+   "Mini_Car",
+   "Mixer_Truck",
+   "Pickup",
+   "Road_Roller",
+   "Shovel_Loader",
+   "Small_Bus"
+  ]
+ },
+ "subclass_sharing_per_fold": {
+  "0": {
+   "SDLG_ZL40F": [],
+   "Wuling_Rongguang_V": [
+    "Buick_GL8",
+    "Chang'an_Starlight_4500",
+    "Dongfeng_Forthing_Lingzhi"
+   ],
+   "Jeep_Patriot": [
+    "Lincoln_MKC",
+    "Mitsubishi_Outlander_2003"
+   ],
+   "Dongfeng_Duolika": [
+    "WAW_Aochi_Hongrui"
+   ],
+   "SHACMAN_DeLong_X3000": [
+    "Dongfeng_Tianjin_KR230"
+   ]
+  },
+  "1": {
+   "Lveco_Proud_2009": [],
+   "Huanghai_N1": [
+    "Great_Wall_poer"
+   ],
+   "Buick_Excelle_GT": [
+    "Chery_Arrizo 5"
+   ],
+   "MAXUS_V80": [
+    "Dongfeng_EQ6608LTV",
+    "Yangzi_YZK6590XCA"
+   ],
+   "Hongqi_CA7180A3E": [
+    "Great_Wall_Voleex_C50",
+    "Hongqi_h5"
+   ]
+  },
+  "2": {
+   "Yutong_ZK6120HY1": [],
+   "Great_Wall_Voleex_C50": [
+    "Hongqi_CA7180A3E",
+    "Hongqi_h5"
+   ],
+   "Chery_Arrizo 5": [
+    "Buick_Excelle_GT"
+   ],
+   "CNHTC_HOWO": [],
+   "Dongfeng_Forthing_Lingzhi": [
+    "Buick_GL8",
+    "Chang'an_Starlight_4500",
+    "Wuling_Rongguang_V"
+   ]
+  },
+  "3": {
+   "Changlin_8228-5": [],
+   "FAW_J6P": [
+    "SHACMAN_DeLong_M3000"
+   ],
+   "Buick_GL8": [
+    "Dongfeng_Forthing_Lingzhi",
+    "Wuling_Rongguang_V"
+   ],
+   "Dongfeng_Tianjin_DFH2200B": [],
+   "Chang'an_Starlight_4500": [
+    "Dongfeng_Forthing_Lingzhi",
+    "Wuling_Rongguang_V"
+   ]
+  },
+  "4": {
+   "Dongfeng_EQ6608LTV": [
+    "MAXUS_V80"
+   ],
+   "JINBEI_SY5033XJH": [],
+   "Yangzi_YZK6590XCA": [
+    "MAXUS_V80"
+   ],
+   "Great_Wall_poer": [
+    "Huanghai_N1"
+   ],
+   "WAW_Aochi_Hongrui": [
+    "Dongfeng_Duolika"
+   ]
+  },
+  "5": {
+   "Mitsubishi_Outlander_2003": [
+    "Jeep_Patriot",
+    "Lincoln_MKC"
+   ],
+   "Hyundai_HLF25_II": [],
+   "Hawtai_EV160B": [
+    "Chery_qq3"
+   ],
+   "WAW_Aochi_1800": [
+    "FAW_Jiabao_T51",
+    "Foton_BJ1045V9JB5-54"
+   ],
+   "Dongfeng_Tianjin_KR230": [
+    "SHACMAN_DeLong_X3000"
+   ]
+  },
+  "6": {
+   "Chery_qq3": [
+    "Hawtai_EV160B"
+   ],
+   "SHACMAN_DeLong_M3000": [
+    "FAW_J6P"
+   ],
+   "Changfeng_Cheetah_CFA6473C": [
+    "Chang'an_CS75_Plus"
+   ],
+   "Chevrolet_Blazer_1998": [
+    "Chang'an_CS75_Plus"
+   ],
+   "JAC_Junling": []
+  },
+  "7": {
+   "Chang'an_CS75_Plus": [
+    "Changfeng_Cheetah_CFA6473C",
+    "Chevrolet_Blazer_1998"
+   ],
+   "FAW_Jiabao_T51": [
+    "WAW_Aochi_1800"
+   ],
+   "Foton_BJ1045V9JB5-54": [
+    "WAW_Aochi_1800"
+   ],
+   "Hongqi_h5": [
+    "Great_Wall_Voleex_C50",
+    "Hongqi_CA7180A3E"
+   ],
+   "Lincoln_MKC": [
+    "Jeep_Patriot",
+    "Mitsubishi_Outlander_2003"
+   ]
+  }
+ }
+}

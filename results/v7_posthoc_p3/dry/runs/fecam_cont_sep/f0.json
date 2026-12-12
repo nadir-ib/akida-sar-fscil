@@ -1,0 +1,42 @@
+{
+ "label": "ADDENDUM V7-P3 (DEV-010): POST HOC with respect to FROZEN_PROTOCOL_V7; descriptive; host-only; akida software backend; not confirmatory | DRY RUN (Fva stand-in, no readout)",
+ "task": "fecam_cont_sep",
+ "fold": 0,
+ "chain_target": null,
+ "extra": {
+  "head": "fecam_cont",
+  "value": 100.0,
+  "selection_key": "p31_au_choice",
+  "source": "recomputed"
+ },
+ "reps": [
+  {
+   "rep": 0,
+   "shape": [
+    1400,
+    40
+   ]
+  }
+ ],
+ "selection_sha256": null,
+ "env": {
+  "python": "3.12.3",
+  "akida": "2.19.3",
+  "numpy": "2.1.3",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.0",
+  "gate": null,
+  "sha256": {
+   "docs/paper/evidence/v7_posthoc_p3/ADDENDUM_V7_P3.md": "5a36cba4ab8fddc3c1903c6bf704e2f460222e515c47d1edd0c2f63ea80db5ec",
+   "exp/v7_posthoc_p3_analyze.py": "cf4d5b16ef41378819f6ed2fb2b484d28966d7980103e5c40d7f2f95cc5ddbda",
+   "exp/v7_posthoc_p3_common.py": "23bc16277b0e958d9bf3ed188d14405d1c9a54854c60f345ae01569730fb60c1",
+   "exp/v7_posthoc_p3_mech.py": "e7cd6fec7b973ba3c42f57f5f5ca80ae9ac3564677dba931bc5c234688d02b4b",
+   "exp/v7_posthoc_p3_proto.py": "29463ee8b76f8c176ba5e130584a6e1df952aea01732d5017a9b7f81a30cc19d",
+   "exp/v7_posthoc_p3_synthcheck.py": "9b9cf4ec570c0752d7e65d578605c29575ca71b1f851c273f6e6262521cbac56",
+   "exp/v7_posthoc_p3_test.py": "84e5d7860a2dc8109f3e7ed67a1dbc07386622fcf0ff20e532b3dad5306e54bf",
+   "exp/v7_posthoc_p3_tune_host.py": "0ad61b438e952dfd045250e293ea3b4b3d499fd44f0a8e4cbe348355cc1d0bd9",
+   "exp/v7_posthoc_p3_tune_rule.py": "8f130d840d1052eef5e0296d4fbdd0154902f9f79859cedbcc2fea560133c806"
+  }
+ },
+ "wall_s": 6.827228591078892
+}

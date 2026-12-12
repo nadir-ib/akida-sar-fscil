@@ -1,0 +1,2 @@
+test_primary binary NCM(aug) -> F_sw_tuned matched_new_at_later_own_base mean -12.8556 ci95 [-15.5854, -10.1259] n_neg 8/8
+test_extension binary NCM(aug) -> F_sw_tuned matched_new_at_later_own_base mean -13.9280 ci95 [-16.9435, -10.9126] n_neg 8/8

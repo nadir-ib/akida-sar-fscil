@@ -1,0 +1,74 @@
+{"t_ns": 85541891971679, "ev": "start", "args": {"features": "data/f_clite.npz", "out": "/home/arduino/radar/pilot1/events.jsonl", "rounds": 1, "active_s": 10.0, "idle_s": 15.0, "seed": 20271112, "workloads": "chip_base,chip_inc,chip_infer,sw_base,sw_inc,cpu_infer,ncm_base,ncm_inc,ncm_infer"}, "ident": {"fold": 0, "seed": 20270, "rep": 0, "K": 5, "n_base_vectors": 5600, "n_inc_vectors": 125, "n_test": 16000, "W": 445, "U": 400, "DIM": 2048, "features_sha256": "32d8f182e08e8f44575d87c81e25f32ee1de8cbd9f1ee5c25f12349141d5d4c1"}, "akida": "2.19.3", "device": "<akida.core.HardwareDevice object at 0xffff6ec9b670>", "script_sha256": "2a1ef3e0c648788e03d7772b4a2e7cded19f6842b15f7782fd4d262be03d5462"}
+{"t_ns": 85552440831096, "ev": "sanity", "chip_forward_equals_host": true, "changed_units": 380}
+{"t_ns": 85552485810247, "ev": "round", "round": 0, "order": ["ncm_base", "chip_inc", "cpu_infer", "chip_base", "sw_base", "ncm_inc", "chip_infer", "ncm_infer", "sw_inc"]}
+{"t_ns": 85552486070602, "ev": "idle_start", "round": 0, "k": 0}
+{"t_ns": 85567487795325, "ev": "idle_end", "round": 0, "k": 0}
+{"t_ns": 85567487982298, "ev": "active_start", "round": 0, "k": 0, "w": "ncm_base"}
+{"t_ns": 85567504564305, "ev": "call", "round": 0, "w": "ncm_base", "t0": 85567488100367, "t1": 85567504554461, "n": 1}
+{"t_ns": 85567517273730, "ev": "call", "round": 0, "w": "ncm_base", "t0": 85567504642375, "t1": 85567517262793, "n": 2}
+{"t_ns": 85567529901388, "ev": "call", "round": 0, "w": "ncm_base", "t0": 85567517360498, "t1": 85567529891649, "n": 3}
+{"t_ns": 85577494851016, "ev": "active_end", "round": 0, "k": 0, "w": "ncm_base", "n_calls": 799}
+{"t_ns": 85577494946742, "ev": "idle_start", "round": 0, "k": 1}
+{"t_ns": 85592495575986, "ev": "idle_end", "round": 0, "k": 1}
+{"t_ns": 85601247539303, "ev": "active_start", "round": 0, "k": 1, "w": "chip_inc"}
+{"t_ns": 85601460865524, "ev": "call", "round": 0, "w": "chip_inc", "t0": 85601247664195, "t1": 85601460856045, "n": 1}
+{"t_ns": 85601671592710, "ev": "call", "round": 0, "w": "chip_inc", "t0": 85601460953542, "t1": 85601671584377, "n": 2}
+{"t_ns": 85601879333373, "ev": "call", "round": 0, "w": "chip_inc", "t0": 85601671672760, "t1": 85601879324832, "n": 3}
+{"t_ns": 85611252145873, "ev": "active_end", "round": 0, "k": 1, "w": "chip_inc", "n_calls": 49}
+{"t_ns": 85611252238422, "ev": "idle_start", "round": 0, "k": 2}
+{"t_ns": 85626252795838, "ev": "idle_end", "round": 0, "k": 2}
+{"t_ns": 85627303396058, "ev": "active_start", "round": 0, "k": 2, "w": "cpu_infer"}
+{"t_ns": 85627654166862, "ev": "call", "round": 0, "w": "cpu_infer", "t0": 85627303518658, "t1": 85627654157644, "n": 1}
+{"t_ns": 85627998912217, "ev": "call", "round": 0, "w": "cpu_infer", "t0": 85627654255766, "t1": 85627998903154, "n": 2}
+{"t_ns": 85628353825932, "ev": "call", "round": 0, "w": "cpu_infer", "t0": 85627998996433, "t1": 85628353816088, "n": 3}
+{"t_ns": 85637350336938, "ev": "active_end", "round": 0, "k": 2, "w": "cpu_infer", "n_calls": 29}
+{"t_ns": 85637350432300, "ev": "idle_start", "round": 0, "k": 3}
+{"t_ns": 85652351118498, "ev": "idle_end", "round": 0, "k": 3}
+{"t_ns": 85652351294119, "ev": "active_start", "round": 0, "k": 3, "w": "chip_base"}
+{"t_ns": 85661087092562, "ev": "call", "round": 0, "w": "chip_base", "t0": 85652361461338, "t1": 85661087079802, "n": 1}
+{"t_ns": 85669833598139, "ev": "call", "round": 0, "w": "chip_base", "t0": 85661101417174, "t1": 85669833585483, "n": 2}
+{"t_ns": 85669833705168, "ev": "active_end", "round": 0, "k": 3, "w": "chip_base", "n_calls": 2}
+{"t_ns": 85669833730323, "ev": "idle_start", "round": 0, "k": 4}
+{"t_ns": 85684834265750, "ev": "idle_end", "round": 0, "k": 4}
+{"t_ns": 85684834434704, "ev": "active_start", "round": 0, "k": 4, "w": "sw_base"}
+{"t_ns": 85685813139837, "ev": "call", "round": 0, "w": "sw_base", "t0": 85684843438118, "t1": 85685813128275, "n": 1}
+{"t_ns": 85686785997307, "ev": "call", "round": 0, "w": "sw_base", "t0": 85685818193821, "t1": 85686785985224, "n": 2}
+{"t_ns": 85687758403226, "ev": "call", "round": 0, "w": "sw_base", "t0": 85686791194830, "t1": 85687758391559, "n": 3}
+{"t_ns": 85688733434962, "ev": "call", "round": 0, "w": "sw_base", "t0": 85687763477940, "t1": 85688733422722, "n": 4}
+{"t_ns": 85689706860592, "ev": "call", "round": 0, "w": "sw_base", "t0": 85688738542540, "t1": 85689706849394, "n": 5}
+{"t_ns": 85690678865267, "ev": "call", "round": 0, "w": "sw_base", "t0": 85689711941556, "t1": 85690678854121, "n": 6}
+{"t_ns": 85691652125795, "ev": "call", "round": 0, "w": "sw_base", "t0": 85690683959096, "t1": 85691652114753, "n": 7}
+{"t_ns": 85692624595664, "ev": "call", "round": 0, "w": "sw_base", "t0": 85691657168896, "t1": 85692624584206, "n": 8}
+{"t_ns": 85693597421043, "ev": "call", "round": 0, "w": "sw_base", "t0": 85692629730534, "t1": 85693597407866, "n": 9}
+{"t_ns": 85694570288295, "ev": "call", "round": 0, "w": "sw_base", "t0": 85693602467738, "t1": 85694570276784, "n": 10}
+{"t_ns": 85695542683681, "ev": "call", "round": 0, "w": "sw_base", "t0": 85694575395457, "t1": 85695542670869, "n": 11}
+{"t_ns": 85695542791439, "ev": "active_end", "round": 0, "k": 4, "w": "sw_base", "n_calls": 11}
+{"t_ns": 85695542822740, "ev": "idle_start", "round": 0, "k": 5}
+{"t_ns": 85710543401958, "ev": "idle_end", "round": 0, "k": 5}
+{"t_ns": 85710543553830, "ev": "active_start", "round": 0, "k": 5, "w": "ncm_inc"}
+{"t_ns": 85710545055199, "ev": "call", "round": 0, "w": "ncm_inc", "t0": 85710543592475, "t1": 85710545046866, "n": 1}
+{"t_ns": 85710546277253, "ev": "call", "round": 0, "w": "ncm_inc", "t0": 85710545133583, "t1": 85710546270222, "n": 2}
+{"t_ns": 85710547469151, "ev": "call", "round": 0, "w": "ncm_inc", "t0": 85710546347512, "t1": 85710547462537, "n": 3}
+{"t_ns": 85720543720379, "ev": "active_end", "round": 0, "k": 5, "w": "ncm_inc", "n_calls": 22876}
+{"t_ns": 85720543802825, "ev": "idle_start", "round": 0, "k": 6}
+{"t_ns": 85735544422831, "ev": "idle_end", "round": 0, "k": 6}
+{"t_ns": 85744180817621, "ev": "active_start", "round": 0, "k": 6, "w": "chip_infer"}
+{"t_ns": 85768721064486, "ev": "call", "round": 0, "w": "chip_infer", "t0": 85744180917150, "t1": 85768721053184, "n": 1}
+{"t_ns": 85768721160161, "ev": "active_end", "round": 0, "k": 6, "w": "chip_infer", "n_calls": 1}
+{"t_ns": 85768721193337, "ev": "idle_start", "round": 0, "k": 7}
+{"t_ns": 85783721766763, "ev": "idle_end", "round": 0, "k": 7}
+{"t_ns": 85783737115453, "ev": "active_start", "round": 0, "k": 7, "w": "ncm_infer"}
+{"t_ns": 85784091771435, "ev": "call", "round": 0, "w": "ncm_infer", "t0": 85783737205295, "t1": 85784091759716, "n": 1}
+{"t_ns": 85784435510521, "ev": "call", "round": 0, "w": "ncm_infer", "t0": 85784091867527, "t1": 85784435500052, "n": 2}
+{"t_ns": 85784805850359, "ev": "call", "round": 0, "w": "ncm_infer", "t0": 85784435598956, "t1": 85784805839109, "n": 3}
+{"t_ns": 85793795406825, "ev": "active_end", "round": 0, "k": 7, "w": "ncm_infer", "n_calls": 29}
+{"t_ns": 85793795502083, "ev": "idle_start", "round": 0, "k": 8}
+{"t_ns": 85808796111758, "ev": "idle_end", "round": 0, "k": 8}
+{"t_ns": 85809771404051, "ev": "active_start", "round": 0, "k": 8, "w": "sw_inc"}
+{"t_ns": 85809809354500, "ev": "call", "round": 0, "w": "sw_inc", "t0": 85809771502695, "t1": 85809809346323, "n": 1}
+{"t_ns": 85809846603661, "ev": "call", "round": 0, "w": "sw_inc", "t0": 85809809438509, "t1": 85809846595432, "n": 2}
+{"t_ns": 85809876699681, "ev": "call", "round": 0, "w": "sw_inc", "t0": 85809846687982, "t1": 85809876692181, "n": 3}
+{"t_ns": 85819784297924, "ev": "active_end", "round": 0, "k": 8, "w": "sw_inc", "n_calls": 527}
+{"t_ns": 85819784394016, "ev": "idle_start", "round": 0, "k": 9}
+{"t_ns": 85834785096215, "ev": "idle_end", "round": 0, "k": 9}
+{"t_ns": 85834785277149, "ev": "done"}

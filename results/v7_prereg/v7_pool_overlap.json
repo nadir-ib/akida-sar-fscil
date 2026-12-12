@@ -1,0 +1,220 @@
+{
+ "v7_unique": {
+  "train": 6400,
+  "val": 1600,
+  "pool": 8000,
+  "test30": 16000,
+  "test45": 16000
+ },
+ "v7_listed": {
+  "train": 44800,
+  "val": 11200,
+  "pool": 8000,
+  "test30": 128000,
+  "test45": 128000
+ },
+ "by_role": {
+  "train": {
+   "V4": {
+    "in_trainside": 1504,
+    "in_test": 0,
+    "in_any": 1504,
+    "new": 4896
+   },
+   "V5": {
+    "in_trainside": 1084,
+    "in_test": 0,
+    "in_any": 1084,
+    "new": 5316
+   },
+   "V6": {
+    "in_trainside": 3847,
+    "in_test": 0,
+    "in_any": 3847,
+    "new": 2553
+   },
+   "V4_SOC": {
+    "in_trainside": 319,
+    "in_test": 655,
+    "in_any": 974,
+    "new": 5426
+   },
+   "V6_SOC": {
+    "in_trainside": 1038,
+    "in_test": 1558,
+    "in_any": 2596,
+    "new": 3804
+   },
+   "any_prior": {
+    "in_any": 5540,
+    "new": 860
+   }
+  },
+  "val": {
+   "V4": {
+    "in_trainside": 384,
+    "in_test": 0,
+    "in_any": 384,
+    "new": 1216
+   },
+   "V5": {
+    "in_trainside": 284,
+    "in_test": 0,
+    "in_any": 284,
+    "new": 1316
+   },
+   "V6": {
+    "in_trainside": 943,
+    "in_test": 0,
+    "in_any": 943,
+    "new": 657
+   },
+   "V4_SOC": {
+    "in_trainside": 75,
+    "in_test": 185,
+    "in_any": 260,
+    "new": 1340
+   },
+   "V6_SOC": {
+    "in_trainside": 256,
+    "in_test": 383,
+    "in_any": 639,
+    "new": 961
+   },
+   "any_prior": {
+    "in_any": 1374,
+    "new": 226
+   }
+  },
+  "pool": {
+   "V4": {
+    "in_trainside": 1852,
+    "in_test": 0,
+    "in_any": 1852,
+    "new": 6148
+   },
+   "V5": {
+    "in_trainside": 1344,
+    "in_test": 0,
+    "in_any": 1344,
+    "new": 6656
+   },
+   "V6": {
+    "in_trainside": 4729,
+    "in_test": 0,
+    "in_any": 4729,
+    "new": 3271
+   },
+   "V4_SOC": {
+    "in_trainside": 412,
+    "in_test": 811,
+    "in_any": 1223,
+    "new": 6777
+   },
+   "V6_SOC": {
+    "in_trainside": 1335,
+    "in_test": 1866,
+    "in_any": 3201,
+    "new": 4799
+   },
+   "any_prior": {
+    "in_any": 6856,
+    "new": 1144
+   }
+  },
+  "test30": {
+   "V4": {
+    "in_trainside": 0,
+    "in_test": 6484,
+    "in_any": 6484,
+    "new": 9516
+   },
+   "V5": {
+    "in_trainside": 0,
+    "in_test": 3689,
+    "in_any": 3689,
+    "new": 12311
+   },
+   "V6": {
+    "in_trainside": 0,
+    "in_test": 13994,
+    "in_any": 13994,
+    "new": 2006
+   },
+   "V4_SOC": {
+    "in_trainside": 834,
+    "in_test": 1677,
+    "in_any": 2511,
+    "new": 13489
+   },
+   "V6_SOC": {
+    "in_trainside": 2546,
+    "in_test": 3844,
+    "in_any": 6390,
+    "new": 9610
+   },
+   "any_prior": {
+    "in_any": 15548,
+    "new": 452
+   }
+  },
+  "test45": {
+   "V4": {
+    "in_trainside": 0,
+    "in_test": 0,
+    "in_any": 0,
+    "new": 16000
+   },
+   "V5": {
+    "in_trainside": 0,
+    "in_test": 0,
+    "in_any": 0,
+    "new": 16000
+   },
+   "V6": {
+    "in_trainside": 0,
+    "in_test": 0,
+    "in_any": 0,
+    "new": 16000
+   },
+   "V4_SOC": {
+    "in_trainside": 801,
+    "in_test": 1649,
+    "in_any": 2450,
+    "new": 13550
+   },
+   "V6_SOC": {
+    "in_trainside": 2469,
+    "in_test": 3903,
+    "in_any": 6372,
+    "new": 9628
+   },
+   "any_prior": {
+    "in_any": 7303,
+    "new": 8697
+   }
+  }
+ },
+ "test45_fresh": {
+  "n_manifests_checked": 119,
+  "manifests_listing_test45": {
+   "runs_atrnet/ATR_SOC_s1/manifest.json": 761,
+   "runs_atrnet/ATR_SOC_s2/manifest.json": 784,
+   "runs_atrnet/ATR_SOC_s3/manifest.json": 733,
+   "runs_atrnet/ATR_SOC_s4/manifest.json": 784,
+   "runs_atrnet/ATR_SOC_s5/manifest.json": 809,
+   "runs_v6/atr/SOC_f0/manifest.json": 1517,
+   "runs_v6/atr/SOC_f1/manifest.json": 1544,
+   "runs_v6/atr/SOC_f2/manifest.json": 1547,
+   "runs_v6/atr/SOC_f3/manifest.json": 1446,
+   "runs_v6/atr/SOC_f4/manifest.json": 1503,
+   "runs_v6/atr/SOC_f5/manifest.json": 1596,
+   "runs_v6/atr/SOC_f6/manifest.json": 1549,
+   "runs_v6/atr/SOC_f7/manifest.json": 1594
+  },
+  "eoc_manifests_listing_test45": {},
+  "ok_eoc": true,
+  "ok_all": false
+ },
+ "notes": "file id = (class, file name); V7 sets are unions over the 8 fold manifests (test lists are identical across folds); trainside = base train+val and new pool; V5 pools re-derived from names with the novel_data rng."
+}

@@ -1,0 +1,66 @@
+{
+ "saved_host": {
+  "K5_c10": {
+   "theta": 0.5827971646673936,
+   "chip_new_mean": 14.0081875,
+   "host_ncm_aug_new_mean": 16.8775
+  },
+  "K5_c2.5": {
+   "theta": 0.8004303599374021,
+   "chip_new_mean": 14.0081875,
+   "host_ncm_aug_new_mean": 16.8775
+  },
+  "K5_c0": {
+   "theta": 0.8299918530588061,
+   "chip_new_mean": 14.0081875,
+   "host_ncm_aug_new_mean": 16.8775
+  },
+  "K10_c10": {
+   "theta": 0.838792037586548,
+   "chip_new_mean": 18.4801875,
+   "host_ncm_aug_new_mean": 20.11
+  },
+  "meanK5_10_c10": {
+   "theta": 0.7351508462104488,
+   "chip_new_mean": 16.2441875,
+   "host_ncm_aug_new_mean": 18.49375
+  },
+  "meanK1_5_10_c10": {
+   "theta": 0.45937594553706496,
+   "chip_new_mean": 12.530395833333333,
+   "host_ncm_aug_new_mean": 15.508333333333333
+  }
+ },
+ "recomputed_host": {
+  "K5_c10": {
+   "theta": 0.5827971646673936,
+   "chip_new_mean": 14.0081875,
+   "host_ncm_aug_new_mean": 16.8775
+  },
+  "K5_c2.5": {
+   "theta": 0.8004303599374021,
+   "chip_new_mean": 14.0081875,
+   "host_ncm_aug_new_mean": 16.8775
+  },
+  "K5_c0": {
+   "theta": 0.8299918530588061,
+   "chip_new_mean": 14.0081875,
+   "host_ncm_aug_new_mean": 16.8775
+  },
+  "K10_c10": {
+   "theta": 0.838792037586548,
+   "chip_new_mean": 18.4801875,
+   "host_ncm_aug_new_mean": 20.11
+  },
+  "meanK5_10_c10": {
+   "theta": 0.7351508462104488,
+   "chip_new_mean": 16.2441875,
+   "host_ncm_aug_new_mean": 18.49375
+  },
+  "meanK1_5_10_c10": {
+   "theta": 0.45937594553706496,
+   "chip_new_mean": 12.530395833333333,
+   "host_ncm_aug_new_mean": 15.508333333333333
+  }
+ }
+}

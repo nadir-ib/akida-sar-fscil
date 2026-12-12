@@ -1,0 +1,189 @@
+{
+ "question": "WARN-R1: are the host-side stages deterministic under a fixed seed?",
+ "method": "exp/stage1_float.py and exp/stage2_quant.py were run three further times on split 5 with the same seed and in separate processes, on two later days, and all persisted artefacts were hashed and compared with the original confirmatory run. Four runs in total. An earlier version of this field said \"twice\"; that predated the third replication.",
+ "scope_covered": "stage 1 (float training) and stage 2 (quantisation and fine-tuning), host side",
+ "scope_NOT_covered": "stage 3, the on-chip prototype layer, is not covered by this measurement; its determinism is a separate question and is not claimed here",
+ "runs": {
+  "CONF_s5": "runs/20260918_011635_CONF_s5",
+  "DETA_s5": "runs/20260919_105338_DETA_s5",
+  "DETB_s5": "runs/20260919_105504_DETB_s5",
+  "AUDITC_s5": "runs/20260922_095808_AUDITC_s5"
+ },
+ "config_differences": {
+  "differing_manifest_keys": [
+   "config.name",
+   "run_name",
+   "run_dir",
+   "duration_sec",
+   "environment.timestamp_utc",
+   "stage_durations.stage1",
+   "stage_durations.stage2",
+   "stages[0].resumed_at"
+  ],
+  "names": [
+   "DETA",
+   "DETB",
+   "AUDITC"
+  ],
+  "note": "Eight keys differ among the three repeats and every one of them is either a name or a timing. An earlier version of this field listed only DETA and DETB, which predated the third replication."
+ },
+ "artefacts": [
+  {
+   "file": "model_float.h5",
+   "sha256_A": "79b1a18fca439722f81d7ae02c23ceaca620f00f7d0ffc36a7d5ba077b07892c",
+   "sha256_B": "79b1a18fca439722f81d7ae02c23ceaca620f00f7d0ffc36a7d5ba077b07892c",
+   "identical": true,
+   "bytes": 5554456
+  },
+  {
+   "file": "model_quant.h5",
+   "sha256_A": "f584819096f40f9ec05c742729877a17812da65d1820013c2d9a2acee192281c",
+   "sha256_B": "f584819096f40f9ec05c742729877a17812da65d1820013c2d9a2acee192281c",
+   "identical": true,
+   "bytes": 5483872
+  },
+  {
+   "file": "arrays.npz",
+   "sha256_A": "967fdea6a36873d832ebf33133af6d6bc9ab3a6deffa1a53a7d2ae9f71c37624",
+   "sha256_B": "967fdea6a36873d832ebf33133af6d6bc9ab3a6deffa1a53a7d2ae9f71c37624",
+   "identical": true,
+   "bytes": 12757584
+  },
+  {
+   "file": "aug.npz",
+   "sha256_A": "e8bbd8d309f1e55a227cb78464028218733ba2108bbb6416df6e9b13262f3a87",
+   "sha256_B": "e8bbd8d309f1e55a227cb78464028218733ba2108bbb6416df6e9b13262f3a87",
+   "identical": true,
+   "bytes": 13004796
+  },
+  {
+   "file": "logits.npz",
+   "sha256_A": "a717d673ec66ed41c7b58b45711f563e9b1c064d34fef06ebd6e35f49edc9243",
+   "sha256_B": "a717d673ec66ed41c7b58b45711f563e9b1c064d34fef06ebd6e35f49edc9243",
+   "identical": true,
+   "bytes": 7578
+  },
+  {
+   "file": "history_float.csv",
+   "sha256_A": "89b83fc8e387bcf5883ef2ec000d73588da33ec59a017de7f95d91b10ef4e862",
+   "sha256_B": "89b83fc8e387bcf5883ef2ec000d73588da33ec59a017de7f95d91b10ef4e862",
+   "identical": true,
+   "bytes": 4838
+  },
+  {
+   "file": "history_quant.csv",
+   "sha256_A": "4c94d90ae7bee7184bf2307459a8c4ddc5c2691a60ce0d7b95468e82f7bef231",
+   "sha256_B": "4c94d90ae7bee7184bf2307459a8c4ddc5c2691a60ce0d7b95468e82f7bef231",
+   "identical": true,
+   "bytes": 2304
+  }
+ ],
+ "metrics": {
+  "float_val": {
+   "A": 1.0,
+   "B": 1.0
+  },
+  "float_test": {
+   "A": 0.8651685118675232,
+   "B": 0.8651685118675232
+  },
+  "quant_val": {
+   "A": 0.9750000238418579,
+   "B": 0.9750000238418579
+  },
+  "quant_test": {
+   "A": 0.8764045238494873,
+   "B": 0.8764045238494873
+  }
+ },
+ "epochs": {
+  "float": {
+   "A": 52,
+   "B": 52
+  },
+  "quant": {
+   "A": 29,
+   "B": 29
+  }
+ },
+ "result": "All 7 persisted artefacts are byte-identical and all 4 accuracies match exactly.",
+ "verdict": "REPRODUCIBILITY CONFIRMED for stages 1 and 2 on split 5: 4 runs on 3 distinct days produce byte-identical copies of all seven stored arrays, models and training logs. Not measured on the other splits or on other machines.",
+ "limits": "Measured on a single split (5) with a single seed, on one machine with one software stack. It establishes run-to-run reproducibility, not portability across machines.",
+ "terminology_note": "The manuscript uses \"reproducibility\" for what this file calls determinism. What was measured is byte-identical output across repeated runs on one split with one seed on one machine, which is reproducibility; determinism in the general sense was not measured. The manuscript wording is the accurate one.",
+ "replication_table": {
+  "CONF_s5": {
+   "dir": "runs/20260918_011635_CONF_s5",
+   "sha256": {
+    "model_float.h5": "79b1a18fca439722f81d7ae02c23ceaca620f00f7d0ffc36a7d5ba077b07892c",
+    "model_quant.h5": "f584819096f40f9ec05c742729877a17812da65d1820013c2d9a2acee192281c",
+    "arrays.npz": "967fdea6a36873d832ebf33133af6d6bc9ab3a6deffa1a53a7d2ae9f71c37624",
+    "aug.npz": "e8bbd8d309f1e55a227cb78464028218733ba2108bbb6416df6e9b13262f3a87",
+    "logits.npz": "a717d673ec66ed41c7b58b45711f563e9b1c064d34fef06ebd6e35f49edc9243",
+    "history_float.csv": "89b83fc8e387bcf5883ef2ec000d73588da33ec59a017de7f95d91b10ef4e862",
+    "history_quant.csv": "4c94d90ae7bee7184bf2307459a8c4ddc5c2691a60ce0d7b95468e82f7bef231"
+   }
+  },
+  "DETA_s5": {
+   "dir": "runs/20260919_105338_DETA_s5",
+   "sha256": {
+    "model_float.h5": "79b1a18fca439722f81d7ae02c23ceaca620f00f7d0ffc36a7d5ba077b07892c",
+    "model_quant.h5": "f584819096f40f9ec05c742729877a17812da65d1820013c2d9a2acee192281c",
+    "arrays.npz": "967fdea6a36873d832ebf33133af6d6bc9ab3a6deffa1a53a7d2ae9f71c37624",
+    "aug.npz": "e8bbd8d309f1e55a227cb78464028218733ba2108bbb6416df6e9b13262f3a87",
+    "logits.npz": "a717d673ec66ed41c7b58b45711f563e9b1c064d34fef06ebd6e35f49edc9243",
+    "history_float.csv": "89b83fc8e387bcf5883ef2ec000d73588da33ec59a017de7f95d91b10ef4e862",
+    "history_quant.csv": "4c94d90ae7bee7184bf2307459a8c4ddc5c2691a60ce0d7b95468e82f7bef231"
+   }
+  },
+  "DETB_s5": {
+   "dir": "runs/20260919_105504_DETB_s5",
+   "sha256": {
+    "model_float.h5": "79b1a18fca439722f81d7ae02c23ceaca620f00f7d0ffc36a7d5ba077b07892c",
+    "model_quant.h5": "f584819096f40f9ec05c742729877a17812da65d1820013c2d9a2acee192281c",
+    "arrays.npz": "967fdea6a36873d832ebf33133af6d6bc9ab3a6deffa1a53a7d2ae9f71c37624",
+    "aug.npz": "e8bbd8d309f1e55a227cb78464028218733ba2108bbb6416df6e9b13262f3a87",
+    "logits.npz": "a717d673ec66ed41c7b58b45711f563e9b1c064d34fef06ebd6e35f49edc9243",
+    "history_float.csv": "89b83fc8e387bcf5883ef2ec000d73588da33ec59a017de7f95d91b10ef4e862",
+    "history_quant.csv": "4c94d90ae7bee7184bf2307459a8c4ddc5c2691a60ce0d7b95468e82f7bef231"
+   }
+  },
+  "AUDITC_s5": {
+   "dir": "runs/20260922_095808_AUDITC_s5",
+   "sha256": {
+    "model_float.h5": "79b1a18fca439722f81d7ae02c23ceaca620f00f7d0ffc36a7d5ba077b07892c",
+    "model_quant.h5": "f584819096f40f9ec05c742729877a17812da65d1820013c2d9a2acee192281c",
+    "arrays.npz": "967fdea6a36873d832ebf33133af6d6bc9ab3a6deffa1a53a7d2ae9f71c37624",
+    "aug.npz": "e8bbd8d309f1e55a227cb78464028218733ba2108bbb6416df6e9b13262f3a87",
+    "logits.npz": "a717d673ec66ed41c7b58b45711f563e9b1c064d34fef06ebd6e35f49edc9243",
+    "history_float.csv": "89b83fc8e387bcf5883ef2ec000d73588da33ec59a017de7f95d91b10ef4e862",
+    "history_quant.csv": "4c94d90ae7bee7184bf2307459a8c4ddc5c2691a60ce0d7b95468e82f7bef231"
+   }
+  }
+ },
+ "replication_result": {
+  "n_runs": 4,
+  "n_distinct_dates": 3,
+  "dates": [
+   "20260918",
+   "20260919",
+   "20260922"
+  ],
+  "all_seven_identical_across_all_runs": true,
+  "note": "CORRECTION: an earlier version of this file said four runs across four days. The dates are 20260918, 20260919, 20260922, which is 3 distinct days spanning five calendar days. Four runs, three days."
+ },
+ "artefacts_note": "The per-file sha256_A / sha256_B pair below is the original two-run comparison. The four-run evidence is in replication_table, which carries all seven digests for CONF_s5, DETA_s5, DETB_s5 and AUDITC_s5.",
+ "extension_to_split_1": {
+  "runs": [
+   "runs/20260919_113751_rs3.75_e0_s1_s1",
+   "runs/20260922_130219_rs3.75_e0_s1_REDO_s1"
+  ],
+  "why": "The first of these left zero-byte model files. Re-running the same arm with the same split, seed and arguments reproduced all four accuracies to the last digit.",
+  "accuracies": {
+   "float_val": 1.0,
+   "float_test": 0.956204354763031,
+   "quant_val": 0.2705882489681244,
+   "quant_test": 0.21167883276939392
+  },
+  "significance": "Stages 1 and 2 therefore reproduce exactly on split 1 as well as split 5, three days apart. The scope sentence in Section 3.7 stays as written because this second case was a repair, not a planned replication."
+ }
+}

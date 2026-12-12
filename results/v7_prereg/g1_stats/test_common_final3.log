@@ -1,0 +1,25 @@
+PASS  U1 parse_name / circ on real training names (40 types)  (0.0s)
+PASS  U1b groups() equal V6 manifests  (0.0s)
+PASS  U2 shots: file mode equals novel_data.shots; seq_order equals V6; acq rules on real pools; adversarial pool raises  (0.4s)
+PASS  U3 potentials: float32 BLAS equals int64 matmul; dtype guard; speed  (0.6s)
+PASS  U4 seeded_init: W ones per column, deterministic, bit agreement  (0.0s)
+PASS  U5 group_scores: hand example, unseen never wins, masked class with no trained unit never wins  (0.0s)
+PASS  U6 streams: evaluation consumes no randomness; streams independent of each other  (0.0s)
+PASS  U7 evaluate: exact tie credit = Monte Carlo; all-tied row; device argmax; per-class weighting; HA  (0.5s)
+PASS  U8 fieller: constant-b known answer; equals grid root search; size at theta = r0  (12.4s)
+PASS  A2 S5a implies a bounded Fieller set (1e5 studies); the implication fails with an uncorrected SE  (13.8s)
+PASS  U9 region map: one case per region, HA edge cases, partition on a grid  (0.0s)
+PASS  U10 atomic writes: kill -9 during write leaves either nothing or a complete file (200 trials)  (66.3s)
+PASS  U11 verify_freeze: passes on matching tree; fails on 1-byte change, unlisted script, unknown deviation  (0.0s)
+chip lock held: /home/umut/DEV/Radar-Classification/runs_v7/tmp/tmplpkz0l8t/chip.lock
+PASS  U12 chip_lock: a second process exits 75 while the first holds the lock  (5.1s)
+PASS  U13 packbits round trip  (0.2s)
+PASS  U-draw draw_class on real names: all 40 types pass, deterministic, roles disjoint, guard = adjacent 5-deg step  (0.2s)
+PASS  U-holm Holm step-down textbook example; NaN treated as 1  (0.0s)
+PASS  U7b evaluate: cand = all classes (unrestricted readout) lets unseen classes win; within-new; confusion shape  (0.0s)
+18/18 passed, 0 skipped
+
+real	1m39,720s
+user	1m48,837s
+sys	0m3,272s
+rc=0

@@ -1,0 +1,4 @@
+lines compared: 14, points compared: 6016; all plotted data and styles identical
+text changed: ['chance 2.5% (grey lines: base, new)', 'rule, 1 unit/class (F1_sw)'] -> ['chance 2.5% (40-way; grey lines)', 'rule, 1 neuron/class (F1_sw)']
+font sizes (pt): [8.0] width cm: 8.5
+new artwork md5: {'pdf': '549a29a09dbade43465661196191b54f', 'png': 'bb3c392155b0b31f55f08f726ba0c4a4'}

@@ -1,0 +1,319 @@
+{
+ "akida": "2.19.3",
+ "device": "BC.A1.003.009",
+ "DIM": 2048,
+ "NC": 40,
+ "grid": [
+  {
+   "units": 40,
+   "W": 240,
+   "n_sequences": 1,
+   "passes": [
+    1
+   ],
+   "backends": [
+    "Hardware"
+   ],
+   "fit_forward_ok": true,
+   "potential_shape": [
+    80,
+    1,
+    1,
+    40
+   ],
+   "ones_per_unit_min_max": [
+    240,
+    240
+   ],
+   "pot_eq_dot": true,
+   "ok": true,
+   "t_s": 0.03
+  },
+  {
+   "units": 40,
+   "W": 420,
+   "n_sequences": 1,
+   "passes": [
+    1
+   ],
+   "backends": [
+    "Hardware"
+   ],
+   "fit_forward_ok": true,
+   "potential_shape": [
+    80,
+    1,
+    1,
+    40
+   ],
+   "ones_per_unit_min_max": [
+    420,
+    420
+   ],
+   "pot_eq_dot": true,
+   "ok": true,
+   "t_s": 0.03
+  },
+  {
+   "units": 40,
+   "W": 450,
+   "n_sequences": 1,
+   "passes": [
+    1
+   ],
+   "backends": [
+    "Hardware"
+   ],
+   "fit_forward_ok": true,
+   "potential_shape": [
+    80,
+    1,
+    1,
+    40
+   ],
+   "ones_per_unit_min_max": [
+    450,
+    450
+   ],
+   "pot_eq_dot": true,
+   "ok": true,
+   "t_s": 0.04
+  },
+  {
+   "units": 40,
+   "W": 512,
+   "n_sequences": 1,
+   "passes": [
+    1
+   ],
+   "backends": [
+    "Hardware"
+   ],
+   "fit_forward_ok": true,
+   "potential_shape": [
+    80,
+    1,
+    1,
+    40
+   ],
+   "ones_per_unit_min_max": [
+    512,
+    512
+   ],
+   "pot_eq_dot": true,
+   "ok": true,
+   "t_s": 0.04
+  },
+  {
+   "units": 40,
+   "W": 1024,
+   "n_sequences": 1,
+   "passes": [
+    1
+   ],
+   "backends": [
+    "Hardware"
+   ],
+   "fit_forward_ok": true,
+   "potential_shape": [
+    80,
+    1,
+    1,
+    40
+   ],
+   "ones_per_unit_min_max": [
+    1024,
+    1024
+   ],
+   "pot_eq_dot": true,
+   "ok": true,
+   "t_s": 0.04
+  },
+  {
+   "units": 40,
+   "W": 2048,
+   "n_sequences": 1,
+   "passes": [
+    1
+   ],
+   "backends": [
+    "Hardware"
+   ],
+   "fit_forward_ok": true,
+   "potential_shape": [
+    80,
+    1,
+    1,
+    40
+   ],
+   "ones_per_unit_min_max": [
+    2048,
+    2048
+   ],
+   "pot_eq_dot": true,
+   "ok": true,
+   "t_s": 0.04
+  },
+  {
+   "units": 400,
+   "W": 240,
+   "n_sequences": 1,
+   "passes": [
+    1
+   ],
+   "backends": [
+    "Hardware"
+   ],
+   "fit_forward_ok": true,
+   "potential_shape": [
+    80,
+    1,
+    1,
+    400
+   ],
+   "ones_per_unit_min_max": [
+    240,
+    240
+   ],
+   "pot_eq_dot": true,
+   "ok": true,
+   "t_s": 0.28
+  },
+  {
+   "units": 400,
+   "W": 420,
+   "n_sequences": 1,
+   "passes": [
+    1
+   ],
+   "backends": [
+    "Hardware"
+   ],
+   "fit_forward_ok": true,
+   "potential_shape": [
+    80,
+    1,
+    1,
+    400
+   ],
+   "ones_per_unit_min_max": [
+    420,
+    420
+   ],
+   "pot_eq_dot": true,
+   "ok": true,
+   "t_s": 0.28
+  },
+  {
+   "units": 400,
+   "W": 450,
+   "n_sequences": 1,
+   "passes": [
+    1
+   ],
+   "backends": [
+    "Hardware"
+   ],
+   "fit_forward_ok": true,
+   "potential_shape": [
+    80,
+    1,
+    1,
+    400
+   ],
+   "ones_per_unit_min_max": [
+    450,
+    450
+   ],
+   "pot_eq_dot": true,
+   "ok": true,
+   "t_s": 0.28
+  },
+  {
+   "units": 400,
+   "W": 512,
+   "n_sequences": 1,
+   "passes": [
+    1
+   ],
+   "backends": [
+    "Hardware"
+   ],
+   "fit_forward_ok": true,
+   "potential_shape": [
+    80,
+    1,
+    1,
+    400
+   ],
+   "ones_per_unit_min_max": [
+    512,
+    512
+   ],
+   "pot_eq_dot": true,
+   "ok": true,
+   "t_s": 0.28
+  },
+  {
+   "units": 400,
+   "W": 1024,
+   "n_sequences": 1,
+   "passes": [
+    1
+   ],
+   "backends": [
+    "Hardware"
+   ],
+   "fit_forward_ok": true,
+   "potential_shape": [
+    80,
+    1,
+    1,
+    400
+   ],
+   "ones_per_unit_min_max": [
+    1024,
+    1024
+   ],
+   "pot_eq_dot": true,
+   "ok": true,
+   "t_s": 0.28
+  },
+  {
+   "units": 400,
+   "W": 2048,
+   "n_sequences": 1,
+   "passes": [
+    1
+   ],
+   "backends": [
+    "Hardware"
+   ],
+   "fit_forward_ok": true,
+   "potential_shape": [
+    80,
+    1,
+    1,
+    400
+   ],
+   "ones_per_unit_min_max": [
+    2048,
+    2048
+   ],
+   "pot_eq_dot": true,
+   "ok": true,
+   "t_s": 0.28
+  }
+ ],
+ "max_W": {
+  "40": {
+   "max_ok": 2048,
+   "note": "all grid values accepted (2048 = input dim, upper bound)"
+  },
+  "400": {
+   "max_ok": 2048,
+   "note": "all grid values accepted (2048 = input dim, upper bound)"
+  }
+ },
+ "pass_F1": true
+}

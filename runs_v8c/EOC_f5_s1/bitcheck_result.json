@@ -1,0 +1,22 @@
+{
+ "dir": "/home/arduino/radar/v8c/in/EOC_f5_s1",
+ "backend": "AKD1500 hw_only",
+ "device": "<akida.core.HardwareDevice object at 0xffffa5183b30>",
+ "passes": [
+  2
+ ],
+ "n_rows": 2500,
+ "n_rows_differing": 0,
+ "n_bits_differing": 0,
+ "rows_differing_by_source": {
+  "Fte": 0,
+  "Ftr": 0,
+  "pool": 0
+ },
+ "first_differing": [],
+ "ms_per_img": 70.82,
+ "PASS": true,
+ "akida": "2.19.3",
+ "host": "Linux-6.8.0-1089-qcom-aarch64-with-glibc2.39",
+ "time_utc": "2026-12-01T15:42:07Z"
+}

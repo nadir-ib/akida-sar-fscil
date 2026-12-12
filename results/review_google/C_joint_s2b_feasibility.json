@@ -1,0 +1,1850 @@
+{
+ "label": "POST HOC reviewer analysis S2b; host only; oracle features, not FSCIL, exploratory",
+ "K": 5,
+ "rule": "vc.shots acq: K distinct azimuths pairwise >= 10 deg (greedy over seeded permutation)",
+ "train_only": {
+  "n_restricted": 1513,
+  "per_type": [
+   {
+    "fold": 0,
+    "type": "SDLG_ZL40F",
+    "n_files": 41,
+    "n_distinct_az": 14,
+    "greedy_floor": 5,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 0,
+    "type": "Wuling_Rongguang_V",
+    "n_files": 40,
+    "n_distinct_az": 11,
+    "greedy_floor": 4,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 0,
+    "type": "Jeep_Patriot",
+    "n_files": 23,
+    "n_distinct_az": 9,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 0,
+    "type": "Dongfeng_Duolika",
+    "n_files": 45,
+    "n_distinct_az": 15,
+    "greedy_floor": 5,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 0,
+    "type": "SHACMAN_DeLong_X3000",
+    "n_files": 37,
+    "n_distinct_az": 13,
+    "greedy_floor": 5,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 1,
+    "type": "Lveco_Proud_2009",
+    "n_files": 45,
+    "n_distinct_az": 18,
+    "greedy_floor": 6,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 1,
+    "type": "Huanghai_N1",
+    "n_files": 30,
+    "n_distinct_az": 15,
+    "greedy_floor": 5,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 1,
+    "type": "Buick_Excelle_GT",
+    "n_files": 33,
+    "n_distinct_az": 11,
+    "greedy_floor": 4,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 1,
+    "type": "MAXUS_V80",
+    "n_files": 45,
+    "n_distinct_az": 19,
+    "greedy_floor": 7,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 1,
+    "type": "Hongqi_CA7180A3E",
+    "n_files": 29,
+    "n_distinct_az": 13,
+    "greedy_floor": 5,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 2,
+    "type": "Yutong_ZK6120HY1",
+    "n_files": 46,
+    "n_distinct_az": 17,
+    "greedy_floor": 6,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 2,
+    "type": "Great_Wall_Voleex_C50",
+    "n_files": 47,
+    "n_distinct_az": 16,
+    "greedy_floor": 6,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 2,
+    "type": "Chery_Arrizo 5",
+    "n_files": 22,
+    "n_distinct_az": 9,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 2,
+    "type": "CNHTC_HOWO",
+    "n_files": 25,
+    "n_distinct_az": 13,
+    "greedy_floor": 5,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 2,
+    "type": "Dongfeng_Forthing_Lingzhi",
+    "n_files": 32,
+    "n_distinct_az": 16,
+    "greedy_floor": 6,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 3,
+    "type": "Changlin_8228-5",
+    "n_files": 43,
+    "n_distinct_az": 14,
+    "greedy_floor": 5,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 3,
+    "type": "FAW_J6P",
+    "n_files": 41,
+    "n_distinct_az": 13,
+    "greedy_floor": 5,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 3,
+    "type": "Buick_GL8",
+    "n_files": 45,
+    "n_distinct_az": 17,
+    "greedy_floor": 6,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 3,
+    "type": "Dongfeng_Tianjin_DFH2200B",
+    "n_files": 34,
+    "n_distinct_az": 14,
+    "greedy_floor": 5,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 3,
+    "type": "Chang'an_Starlight_4500",
+    "n_files": 36,
+    "n_distinct_az": 16,
+    "greedy_floor": 6,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 4,
+    "type": "Dongfeng_EQ6608LTV",
+    "n_files": 43,
+    "n_distinct_az": 18,
+    "greedy_floor": 6,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 4,
+    "type": "JINBEI_SY5033XJH",
+    "n_files": 51,
+    "n_distinct_az": 14,
+    "greedy_floor": 5,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 4,
+    "type": "Yangzi_YZK6590XCA",
+    "n_files": 46,
+    "n_distinct_az": 18,
+    "greedy_floor": 6,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 4,
+    "type": "Great_Wall_poer",
+    "n_files": 54,
+    "n_distinct_az": 15,
+    "greedy_floor": 5,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 4,
+    "type": "WAW_Aochi_Hongrui",
+    "n_files": 44,
+    "n_distinct_az": 20,
+    "greedy_floor": 7,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 5,
+    "type": "Mitsubishi_Outlander_2003",
+    "n_files": 32,
+    "n_distinct_az": 18,
+    "greedy_floor": 6,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 5,
+    "type": "Hyundai_HLF25_II",
+    "n_files": 49,
+    "n_distinct_az": 16,
+    "greedy_floor": 6,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 5,
+    "type": "Hawtai_EV160B",
+    "n_files": 51,
+    "n_distinct_az": 14,
+    "greedy_floor": 5,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 5,
+    "type": "WAW_Aochi_1800",
+    "n_files": 35,
+    "n_distinct_az": 9,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 5,
+    "type": "Dongfeng_Tianjin_KR230",
+    "n_files": 47,
+    "n_distinct_az": 17,
+    "greedy_floor": 6,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 6,
+    "type": "Chery_qq3",
+    "n_files": 32,
+    "n_distinct_az": 12,
+    "greedy_floor": 4,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 6,
+    "type": "SHACMAN_DeLong_M3000",
+    "n_files": 22,
+    "n_distinct_az": 12,
+    "greedy_floor": 4,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 6,
+    "type": "Changfeng_Cheetah_CFA6473C",
+    "n_files": 31,
+    "n_distinct_az": 12,
+    "greedy_floor": 4,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 6,
+    "type": "Chevrolet_Blazer_1998",
+    "n_files": 32,
+    "n_distinct_az": 15,
+    "greedy_floor": 5,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 6,
+    "type": "JAC_Junling",
+    "n_files": 27,
+    "n_distinct_az": 12,
+    "greedy_floor": 4,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 7,
+    "type": "Chang'an_CS75_Plus",
+    "n_files": 46,
+    "n_distinct_az": 11,
+    "greedy_floor": 4,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 7,
+    "type": "FAW_Jiabao_T51",
+    "n_files": 34,
+    "n_distinct_az": 13,
+    "greedy_floor": 5,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 7,
+    "type": "Foton_BJ1045V9JB5-54",
+    "n_files": 30,
+    "n_distinct_az": 16,
+    "greedy_floor": 6,
+    "feasible_guaranteed": true
+   },
+   {
+    "fold": 7,
+    "type": "Hongqi_h5",
+    "n_files": 31,
+    "n_distinct_az": 9,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 7,
+    "type": "Lincoln_MKC",
+    "n_files": 37,
+    "n_distinct_az": 14,
+    "greedy_floor": 5,
+    "feasible_guaranteed": true
+   }
+  ],
+  "n_types_guaranteed": 29,
+  "min_distinct_az": 9,
+  "min_files": 22,
+  "sampler_failures_reps0_29": [
+   {
+    "fold": 0,
+    "rep": 0,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 1,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 2,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 3,
+    "err": "class 2: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 4,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 6,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 7,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 8,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 9,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 10,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 12,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 14,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 15,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 16,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 17,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 18,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 19,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 20,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 21,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 22,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 23,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 26,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 27,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 28,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 29,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 9,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 21,
+    "err": "class 2: only 4 azimuths >= 10 deg apart for K=5"
+   }
+  ]
+ },
+ "train_plus_val": {
+  "n_restricted": 508,
+  "per_type": [
+   {
+    "fold": 0,
+    "type": "SDLG_ZL40F",
+    "n_files": 13,
+    "n_distinct_az": 5,
+    "greedy_floor": 2,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 0,
+    "type": "Wuling_Rongguang_V",
+    "n_files": 6,
+    "n_distinct_az": 3,
+    "greedy_floor": 1,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 0,
+    "type": "Jeep_Patriot",
+    "n_files": 0,
+    "n_distinct_az": 0,
+    "greedy_floor": 0,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 0,
+    "type": "Dongfeng_Duolika",
+    "n_files": 23,
+    "n_distinct_az": 8,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 0,
+    "type": "SHACMAN_DeLong_X3000",
+    "n_files": 5,
+    "n_distinct_az": 3,
+    "greedy_floor": 1,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 1,
+    "type": "Lveco_Proud_2009",
+    "n_files": 14,
+    "n_distinct_az": 9,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 1,
+    "type": "Huanghai_N1",
+    "n_files": 10,
+    "n_distinct_az": 5,
+    "greedy_floor": 2,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 1,
+    "type": "Buick_Excelle_GT",
+    "n_files": 7,
+    "n_distinct_az": 2,
+    "greedy_floor": 1,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 1,
+    "type": "MAXUS_V80",
+    "n_files": 17,
+    "n_distinct_az": 7,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 1,
+    "type": "Hongqi_CA7180A3E",
+    "n_files": 5,
+    "n_distinct_az": 3,
+    "greedy_floor": 1,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 2,
+    "type": "Yutong_ZK6120HY1",
+    "n_files": 21,
+    "n_distinct_az": 8,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 2,
+    "type": "Great_Wall_Voleex_C50",
+    "n_files": 11,
+    "n_distinct_az": 7,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 2,
+    "type": "Chery_Arrizo 5",
+    "n_files": 4,
+    "n_distinct_az": 2,
+    "greedy_floor": 1,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 2,
+    "type": "CNHTC_HOWO",
+    "n_files": 7,
+    "n_distinct_az": 4,
+    "greedy_floor": 2,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 2,
+    "type": "Dongfeng_Forthing_Lingzhi",
+    "n_files": 13,
+    "n_distinct_az": 8,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 3,
+    "type": "Changlin_8228-5",
+    "n_files": 18,
+    "n_distinct_az": 8,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 3,
+    "type": "FAW_J6P",
+    "n_files": 18,
+    "n_distinct_az": 6,
+    "greedy_floor": 2,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 3,
+    "type": "Buick_GL8",
+    "n_files": 12,
+    "n_distinct_az": 6,
+    "greedy_floor": 2,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 3,
+    "type": "Dongfeng_Tianjin_DFH2200B",
+    "n_files": 22,
+    "n_distinct_az": 8,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 3,
+    "type": "Chang'an_Starlight_4500",
+    "n_files": 11,
+    "n_distinct_az": 6,
+    "greedy_floor": 2,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 4,
+    "type": "Dongfeng_EQ6608LTV",
+    "n_files": 14,
+    "n_distinct_az": 9,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 4,
+    "type": "JINBEI_SY5033XJH",
+    "n_files": 21,
+    "n_distinct_az": 6,
+    "greedy_floor": 2,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 4,
+    "type": "Yangzi_YZK6590XCA",
+    "n_files": 19,
+    "n_distinct_az": 7,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 4,
+    "type": "Great_Wall_poer",
+    "n_files": 21,
+    "n_distinct_az": 5,
+    "greedy_floor": 2,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 4,
+    "type": "WAW_Aochi_Hongrui",
+    "n_files": 16,
+    "n_distinct_az": 9,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 5,
+    "type": "Mitsubishi_Outlander_2003",
+    "n_files": 10,
+    "n_distinct_az": 7,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 5,
+    "type": "Hyundai_HLF25_II",
+    "n_files": 8,
+    "n_distinct_az": 4,
+    "greedy_floor": 2,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 5,
+    "type": "Hawtai_EV160B",
+    "n_files": 22,
+    "n_distinct_az": 5,
+    "greedy_floor": 2,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 5,
+    "type": "WAW_Aochi_1800",
+    "n_files": 28,
+    "n_distinct_az": 4,
+    "greedy_floor": 2,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 5,
+    "type": "Dongfeng_Tianjin_KR230",
+    "n_files": 29,
+    "n_distinct_az": 7,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 6,
+    "type": "Chery_qq3",
+    "n_files": 1,
+    "n_distinct_az": 1,
+    "greedy_floor": 1,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 6,
+    "type": "SHACMAN_DeLong_M3000",
+    "n_files": 6,
+    "n_distinct_az": 3,
+    "greedy_floor": 1,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 6,
+    "type": "Changfeng_Cheetah_CFA6473C",
+    "n_files": 11,
+    "n_distinct_az": 3,
+    "greedy_floor": 1,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 6,
+    "type": "Chevrolet_Blazer_1998",
+    "n_files": 8,
+    "n_distinct_az": 4,
+    "greedy_floor": 2,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 6,
+    "type": "JAC_Junling",
+    "n_files": 5,
+    "n_distinct_az": 2,
+    "greedy_floor": 1,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 7,
+    "type": "Chang'an_CS75_Plus",
+    "n_files": 7,
+    "n_distinct_az": 3,
+    "greedy_floor": 1,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 7,
+    "type": "FAW_Jiabao_T51",
+    "n_files": 18,
+    "n_distinct_az": 6,
+    "greedy_floor": 2,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 7,
+    "type": "Foton_BJ1045V9JB5-54",
+    "n_files": 14,
+    "n_distinct_az": 7,
+    "greedy_floor": 3,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 7,
+    "type": "Hongqi_h5",
+    "n_files": 2,
+    "n_distinct_az": 1,
+    "greedy_floor": 1,
+    "feasible_guaranteed": false
+   },
+   {
+    "fold": 7,
+    "type": "Lincoln_MKC",
+    "n_files": 11,
+    "n_distinct_az": 5,
+    "greedy_floor": 2,
+    "feasible_guaranteed": false
+   }
+  ],
+  "n_types_guaranteed": 0,
+  "min_distinct_az": 0,
+  "min_files": 0,
+  "sampler_failures_reps0_29": [
+   {
+    "fold": 0,
+    "rep": 0,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 1,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 2,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 3,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 4,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 5,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 6,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 7,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 8,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 9,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 10,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 11,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 12,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 13,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 14,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 15,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 16,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 17,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 18,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 19,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 20,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 21,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 22,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 23,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 24,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 25,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 26,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 27,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 28,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 0,
+    "rep": 29,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 0,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 1,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 2,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 3,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 4,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 5,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 6,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 7,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 8,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 9,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 10,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 11,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 12,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 13,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 14,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 15,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 16,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 17,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 18,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 19,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 20,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 21,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 22,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 23,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 24,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 25,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 26,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 27,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 28,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 1,
+    "rep": 29,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 0,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 1,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 2,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 3,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 4,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 5,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 6,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 7,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 8,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 9,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 10,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 11,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 12,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 13,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 14,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 15,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 16,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 17,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 18,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 19,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 20,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 21,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 22,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 23,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 24,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 25,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 26,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 27,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 28,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 2,
+    "rep": 29,
+    "err": "class 2: only 2 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 0,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 1,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 2,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 3,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 4,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 5,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 6,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 7,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 8,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 9,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 10,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 11,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 12,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 13,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 14,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 15,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 16,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 17,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 18,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 19,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 20,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 21,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 22,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 23,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 24,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 25,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 26,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 27,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 28,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 4,
+    "rep": 29,
+    "err": "class 1: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 0,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 1,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 2,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 3,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 4,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 5,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 6,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 7,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 8,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 9,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 10,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 11,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 12,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 13,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 14,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 15,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 16,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 17,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 18,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 19,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 20,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 21,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 22,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 23,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 24,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 25,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 26,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 27,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 28,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 5,
+    "rep": 29,
+    "err": "class 1: only 4 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 0,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 1,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 2,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 3,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 4,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 5,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 6,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 7,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 8,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 9,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 10,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 11,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 12,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 13,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 14,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 15,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 16,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 17,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 18,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 19,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 20,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 21,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 22,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 23,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 24,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 25,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 26,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 27,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 28,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 6,
+    "rep": 29,
+    "err": "class 0: only 1 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 0,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 1,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 2,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 3,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 4,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 5,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 6,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 7,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 8,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 9,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 10,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 11,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 12,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 13,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 14,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 15,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 16,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 17,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 18,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 19,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 20,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 21,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 22,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 23,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 24,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 25,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 26,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 27,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 28,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   },
+   {
+    "fold": 7,
+    "rep": 29,
+    "err": "class 0: only 3 azimuths >= 10 deg apart for K=5"
+   }
+  ]
+ }
+}

@@ -1,0 +1,393 @@
+{
+ "root": "/home/umut/DEV/Radar-Classification/data_atrnet/extracted/SOC_50classes",
+ "classes": [
+  "2S1",
+  "BMP2",
+  "BRDM_2",
+  "BTR_60",
+  "BTR70",
+  "D7",
+  "T62",
+  "T72",
+  "ZIL131",
+  "ZSU_23_4"
+ ],
+ "totals": {
+  "train": 3671,
+  "test": 3203
+ },
+ "per_class": {
+  "2S1": {
+   "train": {
+    "n": 299,
+    "by_suffix": {
+     "000": 299
+    },
+    "depression": {
+     "17\u00b0": 299
+    },
+    "format": {
+     "slant_range_uint8": 299
+    },
+    "azimuth_min": 2.0,
+    "azimuth_max": 359.0
+   },
+   "test": {
+    "n": 274,
+    "by_suffix": {
+     "000": 274
+    },
+    "depression": {
+     "15\u00b0": 274
+    },
+    "format": {
+     "slant_range_uint8": 274
+    },
+    "azimuth_min": 0.0,
+    "azimuth_max": 358.0
+   },
+   "fcpc_table1_train_test": [
+    299,
+    274
+   ]
+  },
+  "BMP2": {
+   "train": {
+    "n": 698,
+    "by_suffix": {
+     "000": 233,
+     "001": 232,
+     "002": 233
+    },
+    "depression": {
+     "17\u00b0": 698
+    },
+    "format": {
+     "slant_range_uint8": 698
+    },
+    "azimuth_min": 0.0,
+    "azimuth_max": 359.0
+   },
+   "test": {
+    "n": 587,
+    "by_suffix": {
+     "000": 195,
+     "001": 196,
+     "002": 196
+    },
+    "depression": {
+     "15\u00b0": 587
+    },
+    "format": {
+     "slant_range_uint8": 587
+    },
+    "azimuth_min": 0.0,
+    "azimuth_max": 359.0
+   },
+   "fcpc_table1_train_test": [
+    233,
+    196
+   ]
+  },
+  "BRDM_2": {
+   "train": {
+    "n": 298,
+    "by_suffix": {
+     "001": 298
+    },
+    "depression": {
+     "17\u00b0": 298
+    },
+    "format": {
+     "slant_range_uint8": 298
+    },
+    "azimuth_min": 0.0,
+    "azimuth_max": 359.0
+   },
+   "test": {
+    "n": 274,
+    "by_suffix": {
+     "001": 274
+    },
+    "depression": {
+     "15\u00b0": 274
+    },
+    "format": {
+     "slant_range_uint8": 274
+    },
+    "azimuth_min": 0.0,
+    "azimuth_max": 358.0
+   },
+   "fcpc_table1_train_test": [
+    298,
+    274
+   ]
+  },
+  "BTR_60": {
+   "train": {
+    "n": 256,
+    "by_suffix": {
+     "003": 256
+    },
+    "depression": {
+     "17\u00b0": 256
+    },
+    "format": {
+     "slant_range_uint8": 256
+    },
+    "azimuth_min": 0.0,
+    "azimuth_max": 359.0
+   },
+   "test": {
+    "n": 195,
+    "by_suffix": {
+     "003": 195
+    },
+    "depression": {
+     "15\u00b0": 195
+    },
+    "format": {
+     "slant_range_uint8": 195
+    },
+    "azimuth_min": 0.0,
+    "azimuth_max": 359.0
+   },
+   "fcpc_table1_train_test": [
+    256,
+    195
+   ]
+  },
+  "BTR70": {
+   "train": {
+    "n": 233,
+    "by_suffix": {
+     "004": 233
+    },
+    "depression": {
+     "17\u00b0": 233
+    },
+    "format": {
+     "slant_range_uint8": 233
+    },
+    "azimuth_min": 0.0,
+    "azimuth_max": 359.0
+   },
+   "test": {
+    "n": 196,
+    "by_suffix": {
+     "004": 196
+    },
+    "depression": {
+     "15\u00b0": 196
+    },
+    "format": {
+     "slant_range_uint8": 196
+    },
+    "azimuth_min": 1.0,
+    "azimuth_max": 359.0
+   },
+   "fcpc_table1_train_test": [
+    233,
+    196
+   ]
+  },
+  "D7": {
+   "train": {
+    "n": 299,
+    "by_suffix": {
+     "005": 299
+    },
+    "depression": {
+     "17\u00b0": 299
+    },
+    "format": {
+     "slant_range_uint8": 299
+    },
+    "azimuth_min": 0.0,
+    "azimuth_max": 359.0
+   },
+   "test": {
+    "n": 274,
+    "by_suffix": {
+     "005": 274
+    },
+    "depression": {
+     "15\u00b0": 274
+    },
+    "format": {
+     "slant_range_uint8": 274
+    },
+    "azimuth_min": 2.0,
+    "azimuth_max": 357.0
+   },
+   "fcpc_table1_train_test": [
+    299,
+    274
+   ]
+  },
+  "T62": {
+   "train": {
+    "n": 299,
+    "by_suffix": {
+     "016": 299
+    },
+    "depression": {
+     "17\u00b0": 299
+    },
+    "format": {
+     "slant_range_uint8": 299
+    },
+    "azimuth_min": 0.0,
+    "azimuth_max": 359.0
+   },
+   "test": {
+    "n": 273,
+    "by_suffix": {
+     "016": 273
+    },
+    "depression": {
+     "15\u00b0": 273
+    },
+    "format": {
+     "slant_range_uint8": 273
+    },
+    "azimuth_min": 1.0,
+    "azimuth_max": 359.0
+   },
+   "fcpc_table1_train_test": [
+    299,
+    273
+   ]
+  },
+  "T72": {
+   "train": {
+    "n": 691,
+    "by_suffix": {
+     "015": 232,
+     "016": 231,
+     "017": 228
+    },
+    "depression": {
+     "17\u00b0": 691
+    },
+    "format": {
+     "slant_range_uint8": 691
+    },
+    "azimuth_min": 0.0,
+    "azimuth_max": 359.0
+   },
+   "test": {
+    "n": 582,
+    "by_suffix": {
+     "015": 196,
+     "016": 195,
+     "017": 191
+    },
+    "depression": {
+     "15\u00b0": 582
+    },
+    "format": {
+     "slant_range_uint8": 582
+    },
+    "azimuth_min": 0.0,
+    "azimuth_max": 359.0
+   },
+   "fcpc_table1_train_test": [
+    232,
+    196
+   ]
+  },
+  "ZIL131": {
+   "train": {
+    "n": 299,
+    "by_suffix": {
+     "025": 299
+    },
+    "depression": {
+     "17\u00b0": 299
+    },
+    "format": {
+     "slant_range_uint8": 299
+    },
+    "azimuth_min": 0.0,
+    "azimuth_max": 359.0
+   },
+   "test": {
+    "n": 274,
+    "by_suffix": {
+     "025": 274
+    },
+    "depression": {
+     "15\u00b0": 274
+    },
+    "format": {
+     "slant_range_uint8": 274
+    },
+    "azimuth_min": 0.0,
+    "azimuth_max": 358.0
+   },
+   "fcpc_table1_train_test": [
+    299,
+    274
+   ]
+  },
+  "ZSU_23_4": {
+   "train": {
+    "n": 299,
+    "by_suffix": {
+     "026": 299
+    },
+    "depression": {
+     "17\u00b0": 299
+    },
+    "format": {
+     "slant_range_uint8": 299
+    },
+    "azimuth_min": 0.0,
+    "azimuth_max": 359.0
+   },
+   "test": {
+    "n": 274,
+    "by_suffix": {
+     "026": 274
+    },
+    "depression": {
+     "15\u00b0": 274
+    },
+    "format": {
+     "slant_range_uint8": 274
+    },
+    "azimuth_min": 1.0,
+    "azimuth_max": 359.0
+   },
+   "fcpc_table1_train_test": [
+    299,
+    274
+   ]
+  }
+ },
+ "note": "FCPC Tablo 1 sayilari sources/Guan2025_RemoteSens_FCPC.txt:465-480 (BTR_60 ve T62 icin satirlar yeniden kontrol edilecek)",
+ "serial_mapping": {
+  "rule": "PLAN_V3 \u00a73.4 oncelik (1): FCPC seri etiketi + standart MSTAR SOC sayimlari (17\u00b0/15\u00b0): BMP2 SN_9563 233/195, SN_9566 232/196, SN_c21 233/196; T72 SN_132 232/196, SN_812 231/195, SN_s7 228/191",
+  "BMP2": {
+   "chosen_suffix": "000",
+   "serial": "9563",
+   "counts": [
+    233,
+    195
+   ],
+   "note": "FCPC Tablo 1 9563 icin 233/196 yaziyor; standart 9563 sayimi 233/195 -> etiket esas alindi (oncelik 1), test sayisi farki (1 goruntu) sapma notunda"
+  },
+  "T72": {
+   "chosen_suffix": "015",
+   "serial": "132",
+   "counts": [
+    232,
+    196
+   ],
+   "note": "FCPC ile tam uyumlu"
+  },
+  "status": "sayim uyumu ile cozuldu; SAMPLE+ filepath dogrulamasi istege bagli capraz kontrol olarak kalir"
+ },
+ "format_note": "ATRNet-STAR XML 'slant_range_uint8' 128x128; FCPC orijinal MSTAR kullaniyor -> sapma notu"
+}

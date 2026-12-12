@@ -1,0 +1,5 @@
+EOC_f2_s1 r0_K5_acq unique thresholds 188 vertices 377 base range 0.00..39.54
+EOC_f2_s1 ncm__r0_K5_acq unique thresholds 6345 vertices 12691 base range 0.00..41.82
+EOC_f5_s0 r7_K5_acq unique thresholds 192 vertices 385 base range 0.00..42.66
+EOC_f5_s0 binproto__r7_K5_acq unique thresholds 218 vertices 437 base range 0.00..43.26
+real-matrix vertices brute-forced: 160 max |diff| points: 5.897504706808832e-13

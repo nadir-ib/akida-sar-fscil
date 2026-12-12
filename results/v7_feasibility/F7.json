@@ -1,0 +1,429 @@
+{
+ "check": "F7",
+ "synthetic": true,
+ "n_images_per_call": 1000,
+ "ceil": 0.75,
+ "calls": [
+  {
+   "call": 0,
+   "attempts": [
+    {
+     "rc": 0,
+     "wall_s": 80.4,
+     "loadavg": 11.99951171875
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 75.11,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  },
+  {
+   "call": 1,
+   "attempts": [
+    {
+     "rc": 0,
+     "wall_s": 81.5,
+     "loadavg": 13.0673828125
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 75.08,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  },
+  {
+   "call": 2,
+   "attempts": [
+    {
+     "rc": 0,
+     "wall_s": 80.9,
+     "loadavg": 10.1982421875
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 74.81,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  },
+  {
+   "call": 3,
+   "attempts": [
+    {
+     "rc": 0,
+     "wall_s": 79.5,
+     "loadavg": 8.88134765625
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 74.69,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  },
+  {
+   "call": 4,
+   "attempts": [
+    {
+     "rc": 0,
+     "wall_s": 78.8,
+     "loadavg": 8.29345703125
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 74.61,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  },
+  {
+   "call": 5,
+   "attempts": [
+    {
+     "rc": 0,
+     "wall_s": 78.9,
+     "loadavg": 5.35693359375
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 74.58,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  },
+  {
+   "call": 6,
+   "attempts": [
+    {
+     "rc": -11,
+     "wall_s": 2.5,
+     "loadavg": 5.35693359375
+    },
+    {
+     "rc": -11,
+     "wall_s": 1.7,
+     "loadavg": 5.087890625
+    },
+    {
+     "rc": -11,
+     "wall_s": 2.6,
+     "loadavg": 5.087890625
+    },
+    {
+     "rc": 0,
+     "wall_s": 78.5,
+     "loadavg": 2.1142578125
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 74.51,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  },
+  {
+   "call": 7,
+   "attempts": [
+    {
+     "rc": 0,
+     "wall_s": 78.5,
+     "loadavg": 1.39111328125
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 74.5,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  },
+  {
+   "call": 8,
+   "attempts": [
+    {
+     "rc": 0,
+     "wall_s": 78.6,
+     "loadavg": 1.67041015625
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 74.61,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  },
+  {
+   "call": 9,
+   "attempts": [
+    {
+     "rc": 0,
+     "wall_s": 79.0,
+     "loadavg": 1.91259765625
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 74.61,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  },
+  {
+   "call": 10,
+   "attempts": [
+    {
+     "rc": 0,
+     "wall_s": 80.5,
+     "loadavg": 4.67724609375
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 74.73,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  },
+  {
+   "call": 11,
+   "attempts": [
+    {
+     "rc": 0,
+     "wall_s": 78.7,
+     "loadavg": 2.83984375
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 74.58,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  },
+  {
+   "call": 12,
+   "attempts": [
+    {
+     "rc": 0,
+     "wall_s": 78.7,
+     "loadavg": 6.88916015625
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 74.57,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  },
+  {
+   "call": 13,
+   "attempts": [
+    {
+     "rc": 0,
+     "wall_s": 78.9,
+     "loadavg": 4.77197265625
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 74.53,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  },
+  {
+   "call": 14,
+   "attempts": [
+    {
+     "rc": -11,
+     "wall_s": 2.4,
+     "loadavg": 4.4697265625
+    },
+    {
+     "rc": 0,
+     "wall_s": 78.4,
+     "loadavg": 1.96337890625
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 74.49,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  },
+  {
+   "call": 15,
+   "attempts": [
+    {
+     "rc": 0,
+     "wall_s": 78.4,
+     "loadavg": 1.27392578125
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 74.48,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  },
+  {
+   "call": 16,
+   "attempts": [
+    {
+     "rc": 0,
+     "wall_s": 78.4,
+     "loadavg": 1.1328125
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 74.49,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  },
+  {
+   "call": 17,
+   "attempts": [
+    {
+     "rc": -11,
+     "wall_s": 1.8,
+     "loadavg": 1.1328125
+    },
+    {
+     "rc": -11,
+     "wall_s": 2.7,
+     "loadavg": 1.36279296875
+    },
+    {
+     "rc": -11,
+     "wall_s": 2.3,
+     "loadavg": 1.36279296875
+    },
+    {
+     "rc": -11,
+     "wall_s": 1.7,
+     "loadavg": 1.33349609375
+    },
+    {
+     "rc": -11,
+     "wall_s": 1.6,
+     "loadavg": 1.33349609375
+    }
+   ],
+   "ok": false
+  },
+  {
+   "call": 18,
+   "attempts": [
+    {
+     "rc": -11,
+     "wall_s": 2.3,
+     "loadavg": 1.33349609375
+    },
+    {
+     "rc": -11,
+     "wall_s": 3.2,
+     "loadavg": 1.306640625
+    },
+    {
+     "rc": -11,
+     "wall_s": 1.8,
+     "loadavg": 1.306640625
+    },
+    {
+     "rc": -11,
+     "wall_s": 2.7,
+     "loadavg": 1.3623046875
+    },
+    {
+     "rc": -11,
+     "wall_s": 3.2,
+     "loadavg": 1.3330078125
+    }
+   ],
+   "ok": false
+  },
+  {
+   "call": 19,
+   "attempts": [
+    {
+     "rc": 0,
+     "wall_s": 78.4,
+     "loadavg": 1.09326171875
+    }
+   ],
+   "ok": true,
+   "ms_per_img": 74.5,
+   "passes": [
+    2
+   ],
+   "n": 1000
+  }
+ ],
+ "avoid_cpus": [],
+ "affinity": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31
+ ],
+ "summary": {
+  "n_calls": 20,
+  "n_process_starts": 32,
+  "n_signal_crashes": 14,
+  "n_timeouts": 0,
+  "n_real_errors": 0,
+  "crash_rate_per_process": 0.4375,
+  "calls_with_any_crash": 0.2,
+  "calls_failed": 2,
+  "ms_per_img_median": 74.58,
+  "wall_s_per_ok_attempt_median": 78.75
+ },
+ "gate": {
+  "rule": "crash rate per call > 0.20 -> add batch checkpointing (already present: per-array parts)",
+  "crash_rate_per_call": 0.2
+ }
+}

@@ -1,0 +1,2357 @@
+{
+ "jobs": [
+  {
+   "task": "ap_c",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 96.15335455094464
+  },
+  {
+   "task": "ap_c",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 97.06917537003756
+  },
+  {
+   "task": "ap_lo",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 97.23585938382894
+  },
+  {
+   "task": "ap_c",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 99.22442856198177
+  },
+  {
+   "task": "ap_lo",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 100.36610493413173
+  },
+  {
+   "task": "ap_c",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 101.67057118588127
+  },
+  {
+   "task": "ap_lo",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 102.55029272078536
+  },
+  {
+   "task": "ap_c",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 102.8708005330991
+  },
+  {
+   "task": "ap_c",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 105.66312696994282
+  },
+  {
+   "task": "ap_lo",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 105.806743435096
+  },
+  {
+   "task": "ap_lo",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 107.00279270391911
+  },
+  {
+   "task": "ap_lo",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 107.53351835603826
+  },
+  {
+   "task": "ap_lo",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 108.67977479798719
+  },
+  {
+   "task": "ap_c",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 109.15602903487161
+  },
+  {
+   "task": "ap_c",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 109.25868415995501
+  },
+  {
+   "task": "ap_lo",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 110.95672786515206
+  },
+  {
+   "task": "F_sw_ep2",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 74.18061255500652
+  },
+  {
+   "task": "F_sw_ep2",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 76.1836319079157
+  },
+  {
+   "task": "ap_hi",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 81.26953763212077
+  },
+  {
+   "task": "F_sw_ep2",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 75.2181697068736
+  },
+  {
+   "task": "F_sw_ep2",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 78.42523159109987
+  },
+  {
+   "task": "F_sw_ep2",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 77.11486416496336
+  },
+  {
+   "task": "F_sw_ep2",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 83.29625423508696
+  },
+  {
+   "task": "F_sw_ep2",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 79.13051820895635
+  },
+  {
+   "task": "ap_hi",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 88.63671919284388
+  },
+  {
+   "task": "ap_hi",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 93.60094884689897
+  },
+  {
+   "task": "ap_hi",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 90.5398948979564
+  },
+  {
+   "task": "ap_hi",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 94.85785695305094
+  },
+  {
+   "task": "ap_hi",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 92.46981506212614
+  },
+  {
+   "task": "ap_hi",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 95.38271984807216
+  },
+  {
+   "task": "F_sw_ep2",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 84.19432601309381
+  },
+  {
+   "task": "ap_hi",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 90.65078210178763
+  },
+  {
+   "task": "F_sw_ep3",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 70.44834022410214
+  },
+  {
+   "task": "F_sw_ep3",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 74.62834065011702
+  },
+  {
+   "task": "F_sw_ep3",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 77.54063890897669
+  },
+  {
+   "task": "F_sw_ep3",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 73.00635304115713
+  },
+  {
+   "task": "F_sw_ep3",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 77.87026228802279
+  },
+  {
+   "task": "F_sw_ep5",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 72.9738727780059
+  },
+  {
+   "task": "F_sw_ep3",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 83.5025927820243
+  },
+  {
+   "task": "F_sw_ep5",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 77.45011676894501
+  },
+  {
+   "task": "F_sw_ep3",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 79.92078279308043
+  },
+  {
+   "task": "F_sw_ep3",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 82.78073146101087
+  },
+  {
+   "task": "F_sw_ep5",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 77.96343132085167
+  },
+  {
+   "task": "F_sw_ep5",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 80.9888892529998
+  },
+  {
+   "task": "F_sw_ep5",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 82.99733651592396
+  },
+  {
+   "task": "F_sw_ep5",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 82.15335049596615
+  },
+  {
+   "task": "F_sw_ep5",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 85.73597517795861
+  },
+  {
+   "task": "F_sw_ep5",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 85.66192117403261
+  },
+  {
+   "task": "F_sw_npc5",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 46.60949270101264
+  },
+  {
+   "task": "F_sw_npc5",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 48.06848526513204
+  },
+  {
+   "task": "F_sw_npc5",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 48.05968980398029
+  },
+  {
+   "task": "F_sw_npc5",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 49.5332474601455
+  },
+  {
+   "task": "F_sw_npc5",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 45.84617431508377
+  },
+  {
+   "task": "F_sw_npc5",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 48.292041529901326
+  },
+  {
+   "task": "F_sw_npc5",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 49.758927328977734
+  },
+  {
+   "task": "F_sw_npc5",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 47.93218859285116
+  },
+  {
+   "task": "F_sw_ep10",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 85.39159394497983
+  },
+  {
+   "task": "F_sw_ep10",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 83.39139678096399
+  },
+  {
+   "task": "ref_ncm",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 7.844338923925534
+  },
+  {
+   "task": "F_sw_ep10",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 79.36732325004414
+  },
+  {
+   "task": "F_sw_ep10",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 90.16602099104784
+  },
+  {
+   "task": "F_sw_ep10",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 85.00415026489645
+  },
+  {
+   "task": "F_sw_ep10",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 86.51561458106153
+  },
+  {
+   "task": "F_sw_ep10",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 86.39122931915335
+  },
+  {
+   "task": "ref_ncm",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 7.3293228258844465
+  },
+  {
+   "task": "ref_ncm",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 7.646597816841677
+  },
+  {
+   "task": "F_sw_ep10",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 88.68822135217488
+  },
+  {
+   "task": "ref_ncm",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 7.531592676183209
+  },
+  {
+   "task": "ref_ncm",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 7.458807023009285
+  },
+  {
+   "task": "ref_ncm",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 7.5514373779296875
+  },
+  {
+   "task": "ref_ncm",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 7.8042371137999
+  },
+  {
+   "task": "ref_ncm",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 7.239324125926942
+  },
+  {
+   "task": "ref_binproto",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 7.057489920873195
+  },
+  {
+   "task": "ref_binproto",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 6.834353599930182
+  },
+  {
+   "task": "ref_binproto",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 7.077429509954527
+  },
+  {
+   "task": "ref_binproto",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 6.4445976100396365
+  },
+  {
+   "task": "ref_binproto",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 6.633114157943055
+  },
+  {
+   "task": "ref_binproto",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 6.532432219013572
+  },
+  {
+   "task": "ref_binproto",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 6.84484136197716
+  },
+  {
+   "task": "ref_binproto",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 7.156478218035772
+  },
+  {
+   "task": "ref_ncm_cont",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 8.498981958022341
+  },
+  {
+   "task": "ref_ncm_cont",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 8.51814556401223
+  },
+  {
+   "task": "ref_ncm_cont",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 8.365086537087336
+  },
+  {
+   "task": "ref_ncm_cont",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 8.967837742064148
+  },
+  {
+   "task": "ref_ncm_cont",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 8.104172890074551
+  },
+  {
+   "task": "ref_ncm_cont",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 8.648132640868425
+  },
+  {
+   "task": "ref_ncm_cont",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 8.926853175042197
+  },
+  {
+   "task": "ref_ncm_cont",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 8.767061719903722
+  },
+  {
+   "task": "ref_multiproto10",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 8.046014527790248
+  },
+  {
+   "task": "ref_multiproto10",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 7.9114720481447875
+  },
+  {
+   "task": "ref_multiproto10",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 8.037413409911096
+  },
+  {
+   "task": "ref_multiproto10",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 7.859535266179591
+  },
+  {
+   "task": "ref_multiproto10",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 8.01139734312892
+  },
+  {
+   "task": "ref_multiproto10",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 7.661726356018335
+  },
+  {
+   "task": "ref_multiproto10",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 8.092105742078274
+  },
+  {
+   "task": "ref_multiproto10",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 8.175300284055993
+  },
+  {
+   "task": "ref_teen",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 7.657164980890229
+  },
+  {
+   "task": "ref_teen",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 8.267129150917754
+  },
+  {
+   "task": "ref_teen",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 7.823142024222761
+  },
+  {
+   "task": "ref_teen",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 7.413852139143273
+  },
+  {
+   "task": "ref_teen",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 8.388524399837479
+  },
+  {
+   "task": "ref_teen",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 8.618627486051992
+  },
+  {
+   "task": "ref_teen",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 8.156326009891927
+  },
+  {
+   "task": "ref_teen",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 8.17792224790901
+  },
+  {
+   "task": "ref_slda",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 7.9454701819922775
+  },
+  {
+   "task": "ref_slda",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 7.734657013090327
+  },
+  {
+   "task": "ref_slda",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 8.2315623620525
+  },
+  {
+   "task": "ref_slda",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 8.473013503011316
+  },
+  {
+   "task": "ref_slda",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 7.244269431801513
+  },
+  {
+   "task": "ref_slda",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 8.348968785023317
+  },
+  {
+   "task": "ref_slda",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 8.047104592900723
+  },
+  {
+   "task": "ref_slda",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 7.787255872040987
+  },
+  {
+   "task": "ref_fecam",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 7.573933138977736
+  },
+  {
+   "task": "ref_fecam",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 7.96008739201352
+  },
+  {
+   "task": "ref_fecam",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 8.238902420038357
+  },
+  {
+   "task": "ref_fecam",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 7.75241034780629
+  },
+  {
+   "task": "ref_fecam",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 7.49178105709143
+  },
+  {
+   "task": "ref_fecam",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 8.029536664951593
+  },
+  {
+   "task": "ref_fecam",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 7.726986207999289
+  },
+  {
+   "task": "ref_fecam",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 7.897982798051089
+  },
+  {
+   "task": "ref_ridge",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 8.48149891011417
+  },
+  {
+   "task": "ref_ridge",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 8.580173593014479
+  },
+  {
+   "task": "ref_ridge",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 7.887222395977005
+  },
+  {
+   "task": "ref_ridge",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 7.750013894867152
+  },
+  {
+   "task": "ref_ridge",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 8.14486296987161
+  },
+  {
+   "task": "ref_ridge",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 8.030915753915906
+  },
+  {
+   "task": "ref_ridge",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 8.388157753041014
+  },
+  {
+   "task": "ref_ridge",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 8.35308631695807
+  },
+  {
+   "task": "ref_logreg",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 8.021897284081206
+  },
+  {
+   "task": "ref_logreg",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 7.25277673616074
+  },
+  {
+   "task": "ref_logreg",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 8.638784348033369
+  },
+  {
+   "task": "ref_logreg",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 7.833076176932082
+  },
+  {
+   "task": "ref_logreg",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 8.676247206050903
+  },
+  {
+   "task": "ref_logreg",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 10.776613725116476
+  },
+  {
+   "task": "ref_logreg",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 9.972819294082
+  },
+  {
+   "task": "ref_logreg",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 10.607326927827671
+  },
+  {
+   "task": "ref_fecam_cont",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 9.772498104954138
+  },
+  {
+   "task": "ref_fecam_cont",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 12.229256825055927
+  },
+  {
+   "task": "ref_fecam_cont",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 10.452130077173933
+  },
+  {
+   "task": "ref_fecam_cont",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 11.726624634116888
+  },
+  {
+   "task": "ref_fecam_cont",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 10.95955256302841
+  },
+  {
+   "task": "ref_fecam_cont",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 10.379510360071436
+  },
+  {
+   "task": "ref_fecam_cont",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 10.764845759840682
+  },
+  {
+   "task": "ref_teen_default",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 8.754168347921222
+  },
+  {
+   "task": "ref_fecam_cont",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 11.275844817049801
+  },
+  {
+   "task": "ref_teen_default",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 8.14380553085357
+  },
+  {
+   "task": "ref_teen_default",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 7.8780693740118295
+  },
+  {
+   "task": "ref_teen_default",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 7.136406645877287
+  },
+  {
+   "task": "ref_teen_default",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 7.109148807125166
+  },
+  {
+   "task": "ref_teen_default",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 7.913466422120109
+  },
+  {
+   "task": "ref_teen_default",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 7.646896721096709
+  },
+  {
+   "task": "ref_teen_default",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 7.833293290110305
+  },
+  {
+   "task": "ref_slda_default",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 7.201345802983269
+  },
+  {
+   "task": "ref_slda_default",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 7.200185862137005
+  },
+  {
+   "task": "ref_slda_default",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 7.866081552114338
+  },
+  {
+   "task": "ref_slda_default",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 8.143630421953276
+  },
+  {
+   "task": "ref_slda_default",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 7.891695390222594
+  },
+  {
+   "task": "ref_slda_default",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 7.821010630810633
+  },
+  {
+   "task": "ref_slda_default",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 7.900414772797376
+  },
+  {
+   "task": "ref_fecam_default",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 7.421605664072558
+  },
+  {
+   "task": "ref_slda_default",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 8.404667021939531
+  },
+  {
+   "task": "ref_fecam_default",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 8.034447256941348
+  },
+  {
+   "task": "ref_fecam_default",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 8.07383016613312
+  },
+  {
+   "task": "ref_fecam_default",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 7.863845415180549
+  },
+  {
+   "task": "ref_fecam_default",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 7.677869152044877
+  },
+  {
+   "task": "ref_fecam_default",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 7.8084598269779235
+  },
+  {
+   "task": "ref_fecam_default",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 8.081326632993296
+  },
+  {
+   "task": "ref_ridge_default",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 7.885588241973892
+  },
+  {
+   "task": "ref_ridge_default",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 7.482861744938418
+  },
+  {
+   "task": "ref_fecam_default",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 8.456393444212154
+  },
+  {
+   "task": "ref_ridge_default",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 7.160133867058903
+  },
+  {
+   "task": "ref_ridge_default",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 7.986072742845863
+  },
+  {
+   "task": "ref_ridge_default",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 8.006454154849052
+  },
+  {
+   "task": "ref_ridge_default",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 8.656743973027915
+  },
+  {
+   "task": "F_sw_npc25",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 145.7671852009371
+  },
+  {
+   "task": "ref_ridge_default",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 7.868994365213439
+  },
+  {
+   "task": "ref_logreg_default",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 7.781693106982857
+  },
+  {
+   "task": "ref_ridge_default",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 8.225687632104382
+  },
+  {
+   "task": "ref_logreg_default",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 8.371850522933528
+  },
+  {
+   "task": "ref_logreg_default",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 7.930542937014252
+  },
+  {
+   "task": "ref_logreg_default",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 7.301252846838906
+  },
+  {
+   "task": "ref_logreg_default",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 7.52232908597216
+  },
+  {
+   "task": "ref_logreg_default",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 8.202436251100153
+  },
+  {
+   "task": "F_sw_npc25",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 145.86108692805283
+  },
+  {
+   "task": "ref_logreg_default",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 7.975762823829427
+  },
+  {
+   "task": "ref_logreg_default",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 8.357315585948527
+  },
+  {
+   "task": "F_sw_npc25",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 159.51086942688562
+  },
+  {
+   "task": "F_sw_npc25",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 154.85822803806514
+  },
+  {
+   "task": "ref_fecam_cont_default",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 9.487070242175832
+  },
+  {
+   "task": "ref_fecam_cont_default",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 9.648525919998065
+  },
+  {
+   "task": "F_sw_npc25",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 154.74090076098219
+  },
+  {
+   "task": "ref_fecam_cont_default",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 9.696124570211396
+  },
+  {
+   "task": "ref_fecam_cont_default",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 8.42057533399202
+  },
+  {
+   "task": "ref_fecam_cont_default",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 9.275186490966007
+  },
+  {
+   "task": "F_sw_npc25",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 162.38496494595893
+  },
+  {
+   "task": "ref_fecam_cont_default",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 8.564575825817883
+  },
+  {
+   "task": "F_sw_npc25",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 155.66707914113067
+  },
+  {
+   "task": "F_sw_npc25",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 155.29089127201587
+  },
+  {
+   "task": "ref_F_sw",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 6.686844951938838
+  },
+  {
+   "task": "ref_fecam_cont_default",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 9.039536627009511
+  },
+  {
+   "task": "ref_fecam_cont_default",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 9.387956446036696
+  },
+  {
+   "task": "ref_F_sw",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 6.869318641955033
+  },
+  {
+   "task": "ref_F_sw",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 7.506056339014322
+  },
+  {
+   "task": "ref_F_sw",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 6.963117200881243
+  },
+  {
+   "task": "ref_F_sw",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 6.9413503899704665
+  },
+  {
+   "task": "ref_F_sw",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 7.007645064033568
+  },
+  {
+   "task": "ref_F_sw",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 7.321817802963778
+  },
+  {
+   "task": "ref_F_sw",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 7.531744850799441
+  },
+  {
+   "task": "ref_F",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 7.10366209410131
+  },
+  {
+   "task": "ref_F",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 7.2076042029075325
+  },
+  {
+   "task": "ref_F",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 6.734818713041022
+  },
+  {
+   "task": "ref_F",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 7.182099103927612
+  },
+  {
+   "task": "ref_F",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 7.132477370090783
+  },
+  {
+   "task": "ref_F",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 7.349176111863926
+  },
+  {
+   "task": "ref_F",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 7.44566937815398
+  },
+  {
+   "task": "ref_F",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 7.450127551797777
+  },
+  {
+   "task": "ref_F1_sw",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 6.92057891190052
+  },
+  {
+   "task": "ref_F1_sw",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 6.703803217969835
+  },
+  {
+   "task": "ref_F1_sw",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 6.664307773113251
+  },
+  {
+   "task": "ref_F1_sw",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 7.023552274797112
+  },
+  {
+   "task": "ref_F1_sw",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 7.2921335159335285
+  },
+  {
+   "task": "ref_F1_sw",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 6.94373313896358
+  },
+  {
+   "task": "ref_F1_sw",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 7.398615635931492
+  },
+  {
+   "task": "ref_F1_sw",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 7.370594170875847
+  },
+  {
+   "task": "F_sw_wn",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 43.39860194316134
+  },
+  {
+   "task": "F_sw_wn",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 50.88618046394549
+  },
+  {
+   "task": "binproto_Wsep",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 8.456092039123178
+  },
+  {
+   "task": "binproto_Wsep",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 9.888293175958097
+  },
+  {
+   "task": "binproto_Wsep",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 8.800796851050109
+  },
+  {
+   "task": "binproto_Wsep",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 7.23763198684901
+  },
+  {
+   "task": "binproto_Wsep",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 8.847307882970199
+  },
+  {
+   "task": "F_sw_sep",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 84.64664518414065
+  },
+  {
+   "task": "binproto_Wsep",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 10.525519507937133
+  },
+  {
+   "task": "binproto_Wsep",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 8.842396782012656
+  },
+  {
+   "task": "F_sw_wn",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 84.49932393198833
+  },
+  {
+   "task": "binproto_Wsep",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 8.807017711922526
+  },
+  {
+   "task": "binproto_Wwn",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 9.087366803083569
+  },
+  {
+   "task": "F_sw_wn",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 89.02306616306305
+  },
+  {
+   "task": "binproto_Wwn",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 9.041836726944894
+  },
+  {
+   "task": "F_sw_sep",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 95.01120024500415
+  },
+  {
+   "task": "binproto_Wwn",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 10.183224729960784
+  },
+  {
+   "task": "binproto_Wwn",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 6.747437155107036
+  },
+  {
+   "task": "binproto_Wwn",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 8.792766143102199
+  },
+  {
+   "task": "F_sw_sep",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 102.82238511205651
+  },
+  {
+   "task": "binproto_Wwn",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 10.375868297880515
+  },
+  {
+   "task": "binproto_Wwn",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 11.049138970207423
+  },
+  {
+   "task": "binproto_Wwn",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 9.465299814008176
+  },
+  {
+   "task": "teen_sep",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 11.090029650833458
+  },
+  {
+   "task": "F_sw_wn",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 104.94017061381601
+  },
+  {
+   "task": "F_sw_wn",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 107.28499721782282
+  },
+  {
+   "task": "teen_sep",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 10.9566131089814
+  },
+  {
+   "task": "F_sw_wn",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 108.33168496401049
+  },
+  {
+   "task": "F_sw_wn",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 108.73496306897141
+  },
+  {
+   "task": "teen_sep",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 11.196452907053754
+  },
+  {
+   "task": "teen_sep",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 12.968059048987925
+  },
+  {
+   "task": "teen_sep",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 13.47494070418179
+  },
+  {
+   "task": "teen_sep",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 13.46595944906585
+  },
+  {
+   "task": "teen_sep",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 12.131956858094782
+  },
+  {
+   "task": "teen_sep",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 14.003868626896292
+  },
+  {
+   "task": "F_sw_sep",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 123.2777911410667
+  },
+  {
+   "task": "F_sw_sep",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 133.44396124919876
+  },
+  {
+   "task": "F_sw_sep",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 134.39074847800657
+  },
+  {
+   "task": "F_sw_sep",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 135.40504500293173
+  },
+  {
+   "task": "slda_sep",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 33.3668733779341
+  },
+  {
+   "task": "slda_sep",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 36.39696524199098
+  },
+  {
+   "task": "slda_sep",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 46.30458424799144
+  },
+  {
+   "task": "slda_sep",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 40.027931032003835
+  },
+  {
+   "task": "slda_sep",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 46.54814968490973
+  },
+  {
+   "task": "slda_sep",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 47.07052560406737
+  },
+  {
+   "task": "slda_sep",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 42.62278544297442
+  },
+  {
+   "task": "slda_sep",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 45.58406799682416
+  },
+  {
+   "task": "ridge_sep",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 9.154747144086286
+  },
+  {
+   "task": "ridge_sep",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 10.239418170182034
+  },
+  {
+   "task": "ridge_sep",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 9.272933091036975
+  },
+  {
+   "task": "ridge_sep",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 10.80630403291434
+  },
+  {
+   "task": "ridge_sep",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 10.60425562504679
+  },
+  {
+   "task": "ridge_sep",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 10.03131469199434
+  },
+  {
+   "task": "ridge_sep",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 9.052422654815018
+  },
+  {
+   "task": "ridge_sep",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 11.421086094109342
+  },
+  {
+   "task": "logreg_sep",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 15.473601268837228
+  },
+  {
+   "task": "logreg_sep",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 21.215208736015484
+  },
+  {
+   "task": "logreg_sep",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 19.584633223945275
+  },
+  {
+   "task": "logreg_sep",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 22.17125614103861
+  },
+  {
+   "task": "logreg_sep",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 24.460971697000787
+  },
+  {
+   "task": "logreg_sep",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 18.756300071021542
+  },
+  {
+   "task": "logreg_sep",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 11.59127786103636
+  },
+  {
+   "task": "fecam_sep",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 79.54294599592686
+  },
+  {
+   "task": "fecam_sep",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 74.02911292295903
+  },
+  {
+   "task": "F_sw_sep",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 201.98858846607618
+  },
+  {
+   "task": "fecam_sep",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 76.30079748015851
+  },
+  {
+   "task": "ap_chip",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 15.416360571049154
+  },
+  {
+   "task": "ap_chip",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 16.50681249704212
+  },
+  {
+   "task": "ap_chip",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 22.38084431621246
+  },
+  {
+   "task": "fecam_cont_sep",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 57.1256649219431
+  },
+  {
+   "task": "fecam_cont_sep",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 68.90815611206926
+  },
+  {
+   "task": "ap_chip",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 25.84999331785366
+  },
+  {
+   "task": "fecam_cont_sep",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 70.29240223113447
+  },
+  {
+   "task": "fecam_cont_sep",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 70.59053496201523
+  },
+  {
+   "task": "ap_chip",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 20.149933133041486
+  },
+  {
+   "task": "fecam_cont_sep",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 68.49396403413266
+  },
+  {
+   "task": "fecam_cont_sep",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 72.83153539593332
+  },
+  {
+   "task": "ap_chip",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 17.659641943871975
+  },
+  {
+   "task": "ap_chip",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 17.597103800158948
+  },
+  {
+   "task": "ap_chip",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 17.47382329311222
+  },
+  {
+   "task": "logreg_sep",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 177.16611409792677
+  },
+  {
+   "task": "fecam_ext_au",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 86.83265698305331
+  },
+  {
+   "task": "fecam_cont_sep",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 258.00439141108654
+  },
+  {
+   "task": "fecam_cont_sep",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 255.44534602598287
+  },
+  {
+   "task": "fecam_sep",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 358.67078369879164
+  },
+  {
+   "task": "fecam_sep",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 373.5723961771
+  },
+  {
+   "task": "fecam_sep",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 392.8289113829378
+  },
+  {
+   "task": "fecam_sep",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 371.91032075113617
+  },
+  {
+   "task": "fecam_sep",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 386.03416290017776
+  },
+  {
+   "task": "fecam_ext_au",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 73.81505278102122
+  },
+  {
+   "task": "fecam_ext_ha",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 373.02384444791824
+  },
+  {
+   "task": "fecam_ext_ha",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 373.51452896906994
+  },
+  {
+   "task": "fecam_ext_ha",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 375.77695808093995
+  },
+  {
+   "task": "fecam_ext_ha",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 391.3506920109503
+  },
+  {
+   "task": "fecam_ext_ha",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 393.6481869169511
+  },
+  {
+   "task": "fecam_ext_ha",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 385.1238177418709
+  },
+  {
+   "task": "fecam_ext_ha",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 388.35595223587006
+  },
+  {
+   "task": "fecam_ext_ha",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 391.5538612208329
+  },
+  {
+   "task": "fecam_cont_ext_ha",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 57.821459993952885
+  },
+  {
+   "task": "fecam_cont_ext_au",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 64.75719398399815
+  },
+  {
+   "task": "fecam_cont_ext_au",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 68.857407634845
+  },
+  {
+   "task": "fecam_cont_ext_au",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 62.83460775995627
+  },
+  {
+   "task": "fecam_cont_ext_ha",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 269.5052206211258
+  },
+  {
+   "task": "fecam_ext_au",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 373.40270621306263
+  },
+  {
+   "task": "fecam_ext_au",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 418.25059988582507
+  },
+  {
+   "task": "fecam_ext_au",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 405.55415389314294
+  },
+  {
+   "task": "fecam_cont_ext_ha",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 269.02194278594106
+  },
+  {
+   "task": "fecam_cont_ext_au",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 68.37856794102117
+  },
+  {
+   "task": "fecam_cont_ext_au",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 76.45658613694832
+  },
+  {
+   "task": "fecam_cont_ext_au",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 62.67343239788897
+  },
+  {
+   "task": "fecam_cont_ext_ha",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 248.8912364570424
+  },
+  {
+   "task": "fecam_ext_au",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 420.04953129193746
+  },
+  {
+   "task": "fecam_cont_ext_au",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 249.23405766906217
+  },
+  {
+   "task": "fecam_cont_ext_ha",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 282.3333463720046
+  },
+  {
+   "task": "fecam_ext_au",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 410.2871327728499
+  },
+  {
+   "task": "fecam_ext_au",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 427.52483421494253
+  },
+  {
+   "task": "fecam_cont_ext_ha",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 280.42889036401175
+  },
+  {
+   "task": "fecam_cont_ext_ha",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 289.8062778818421
+  },
+  {
+   "task": "slda_ext_ha",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 97.00127077219076
+  },
+  {
+   "task": "fecam_cont_ext_ha",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 302.89330033701845
+  },
+  {
+   "task": "slda_ext_ha",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 111.23820387804881
+  },
+  {
+   "task": "slda_ext_ha",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 125.20702626998536
+  },
+  {
+   "task": "slda_ext_ha",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 109.89674057508819
+  },
+  {
+   "task": "slda_ext_ha",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 118.52590530994348
+  },
+  {
+   "task": "slda_ext_ha",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 145.21093073114753
+  },
+  {
+   "task": "slda_ext_ha",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 115.39014194603078
+  },
+  {
+   "task": "ridge_ext_ha",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 43.40053612017073
+  },
+  {
+   "task": "ridge_ext_ha",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 44.78411319712177
+  },
+  {
+   "task": "ridge_ext_ha",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 47.88588246400468
+  },
+  {
+   "task": "slda_ext_ha",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 128.6486762878485
+  },
+  {
+   "task": "slda_ext_au",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 117.67733484087512
+  },
+  {
+   "task": "slda_ext_au",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 103.5124942320399
+  },
+  {
+   "task": "slda_ext_au",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 116.15765174198896
+  },
+  {
+   "task": "slda_ext_au",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 103.52623801096343
+  },
+  {
+   "task": "ridge_ext_ha",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 47.723579129902646
+  },
+  {
+   "task": "ridge_ext_ha",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 49.375491682905704
+  },
+  {
+   "task": "ridge_ext_ha",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 48.09425863600336
+  },
+  {
+   "task": "ridge_ext_ha",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 44.30387937487103
+  },
+  {
+   "task": "fecam_cont_ext_au",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 292.1165398210287
+  },
+  {
+   "task": "slda_ext_au",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 123.9626724368427
+  },
+  {
+   "task": "slda_ext_au",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 125.58685010415502
+  },
+  {
+   "task": "slda_ext_au",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 106.28350495896302
+  },
+  {
+   "task": "ridge_ext_ha",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 43.61564499186352
+  },
+  {
+   "task": "slda_ext_au",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 116.44068221584894
+  },
+  {
+   "task": "ridge_ext_au",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 45.614984194980934
+  },
+  {
+   "task": "ridge_ext_au",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 42.29139170702547
+  },
+  {
+   "task": "ridge_ext_au",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 44.39353997586295
+  },
+  {
+   "task": "ridge_ext_au",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 43.0992192979902
+  },
+  {
+   "task": "ridge_ext_au",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 46.02374240104109
+  },
+  {
+   "task": "ridge_ext_au",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 49.24296205397695
+  },
+  {
+   "task": "ridge_ext_au",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 43.571738201892
+  },
+  {
+   "task": "logreg_ext_au",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 21.57325203693472
+  },
+  {
+   "task": "ridge_ext_au",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 45.97080124891363
+  },
+  {
+   "task": "logreg_ext_au",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 22.172674576053396
+  },
+  {
+   "task": "logreg_ext_au",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 14.209369945107028
+  },
+  {
+   "task": "logreg_ext_au",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 17.744737511966377
+  },
+  {
+   "task": "logreg_ext_ha",
+   "fold": 4,
+   "status": "ok",
+   "wall_s": 92.53926952905022
+  },
+  {
+   "task": "logreg_ext_ha",
+   "fold": 2,
+   "status": "ok",
+   "wall_s": 106.13227082393132
+  },
+  {
+   "task": "logreg_ext_ha",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 105.49938624491915
+  },
+  {
+   "task": "logreg_ext_ha",
+   "fold": 1,
+   "status": "ok",
+   "wall_s": 114.27953635295853
+  },
+  {
+   "task": "logreg_ext_ha",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 121.16562322899699
+  },
+  {
+   "task": "logreg_ext_ha",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 106.68186472100206
+  },
+  {
+   "task": "logreg_ext_ha",
+   "fold": 5,
+   "status": "ok",
+   "wall_s": 119.99373040581122
+  },
+  {
+   "task": "logreg_ext_ha",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 116.1353491449263
+  },
+  {
+   "task": "logreg_ext_au",
+   "fold": 3,
+   "status": "ok",
+   "wall_s": 131.3618481280282
+  },
+  {
+   "task": "logreg_ext_au",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 183.2139733720105
+  },
+  {
+   "task": "logreg_ext_au",
+   "fold": 7,
+   "status": "ok",
+   "wall_s": 161.09173529292457
+  },
+  {
+   "task": "logreg_ext_au",
+   "fold": 6,
+   "status": "ok",
+   "wall_s": 163.32104880199768
+  }
+ ],
+ "total_s": 1743.4352383899968
+}

@@ -1,0 +1,14 @@
+{
+ "arm": "F",
+ "verdict": "PASS",
+ "n_keys": 42,
+ "reps": [
+  0,
+  1,
+  2
+ ],
+ "mismatches": [],
+ "original_sha256": "650aa6b361ef866d14fc1a04acdd0d20be60de6e77d171977133198cfe1d2dbc",
+ "replay_sha256": "b8910316742ee353add921be1f60506ee8e20e9b7a0052c3ada0fc6842362f11",
+ "protocol": "ADDENDUM_V7_M"
+}

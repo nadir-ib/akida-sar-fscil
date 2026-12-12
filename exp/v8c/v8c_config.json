@@ -1,0 +1,93 @@
+{
+ "addendum": "V8-C",
+ "status": "DRAFT - not frozen; every value below is fixed at the freeze and listed in FREEZE_V8C.sha256",
+ "protocol": "docs/paper/evidence/v8c/ADDENDUM_V8C.md",
+ "seeds": {
+  "partition": 20281201,
+  "class_draw": [
+   2028,
+   7
+  ],
+  "test_draw": [
+   2028,
+   30
+  ],
+  "seed_base": 20280,
+  "ft_seed": "1000 + 10 * fold + k, k in {0, 1}",
+  "bitcheck_pool_stream": 2021,
+  "bitcheck_train_stream": 2022
+ },
+ "backbones_per_fold": 2,
+ "test_pool": {
+  "source": "docs/paper/evidence/v8c_prep/candidate_lists.json",
+  "tier": "test30_v7_unread",
+  "exclude_flags": [
+   "near_dup"
+  ],
+  "cap_per_type": 176,
+  "weighting": "equal weight per type (each test image of type c weighs 1/n_c within its group)"
+ },
+ "cases": "5s,10s",
+ "repeats": 30,
+ "host_arms": [
+  "F_sw",
+  "F1_sw"
+ ],
+ "host_heads_run": "host_aug",
+ "chip_arms": [
+  "F"
+ ],
+ "bitcheck": {
+  "n_test": 1000,
+  "n_pool": 1000,
+  "n_train": 500
+ },
+ "F_sep": {
+  "status": "specified",
+  "mode": "reselect",
+  "chip": false,
+  "branch": "B",
+  "comparator": "binproto_sameW",
+  "margin": null,
+  "keys": [
+   "lc",
+   "npc",
+   "wf",
+   "ip",
+   "mp",
+   "pd"
+  ],
+  "fixed": null,
+  "note": "Main-session decision 1 Dec 2026 after P3-1 (p3.json P3_1): separation-selected configurations differ across folds (no single configuration), G = +0.10 (-0.26 to 0.47) against the registered rule, Delta1 = -1.13 (-1.60 to -0.67, 8/8) against the same-W binary prototype. F_sep is re-selected per V8-C backbone by the frozen P3-1 procedure (v8c_fsep.py select) and run as a SOFTWARE-ONLY arm (F_sep_sw; no chip). H7 (branch B): AUSUC(F_sep_sw) < AUSUC(binary prototype with the same W), one-sided; DESCRIPTIVE, outside the Holm family (pre-freeze decision: it repeats H3's comparison).",
+  "in_family": false,
+  "power_note": "H7 power (pessimistic, n = 116, one-sided 0.025) = 0.81. Main-session pre-freeze decision (1 Dec 2026, power only, no V8-C data seen): H7 is DESCRIPTIVE because it repeats H3's comparison (rule vs binary prototype, another rule configuration) and would cost H1 power."
+ },
+ "board": {
+  "ssh": "arduino@192.168.0.167",
+  "root": "~/radar/v8c",
+  "python": "~/radar-venv/bin/python",
+  "lock": "~/akida_lock.sh",
+  "lock_tag": "radar-clasification",
+  "taskset": "0-6"
+ },
+ "dry": {
+  "n_train": 12,
+  "n_val": 4,
+  "n_pool": 30,
+  "n_test": 6,
+  "folds": [
+   0,
+   1
+  ],
+  "backbones": [
+   0
+  ],
+  "repeats": 2,
+  "max_epochs": 1,
+  "bitcheck": {
+   "n_test": 40,
+   "n_pool": 40,
+   "n_train": 20
+  }
+ }
+}

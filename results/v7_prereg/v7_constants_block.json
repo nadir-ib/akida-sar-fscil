@@ -1,0 +1,116 @@
+{
+ "CONST": {
+  "N_TYPES": 40,
+  "N_FOLDS": 8,
+  "N_BASE": 35,
+  "N_NEW": 5,
+  "GROUP_SEED": 2027,
+  "CLASS_DRAW_SEED": [
+   2027,
+   7
+  ],
+  "VAL_MIN_FRAC_AZ": 0.2,
+  "VAL_MIN_FILES": 40,
+  "N_VAL": 40,
+  "N_TRAIN": 160,
+  "N_POOL": 200,
+  "N_TEST30": 400,
+  "N_TEST45": 400,
+  "POOL_MIN_AZ": 10,
+  "AZ_GRID": 5,
+  "GUARD_DEG": 5,
+  "SHOT_MIN_GAP_DEG": 10,
+  "N_COPIES": 4,
+  "SHIFT_PX": 8,
+  "FT_SHIFT_COPIES": 2,
+  "KS": [
+   1,
+   5,
+   10
+  ],
+  "PRIMARY_K": 5,
+  "R_PRIMARY": 30,
+  "R_OTHER": 10,
+  "CHANCE": 2.5,
+  "RHO0": 0.125,
+  "R0": 0.8,
+  "LEVEL": 0.95,
+  "S5A_MIN": 7.5,
+  "ALPHA_S5B": 0.025,
+  "LC": 0.1,
+  "NPC_F": 10,
+  "W_C10": 30,
+  "VENDOR_W_FACTOR": 1.2,
+  "CEIL_GRID": [
+   0.125,
+   0.25,
+   0.5,
+   0.75,
+   1.0
+  ],
+  "OCC_TARGET": 0.17,
+  "OCC_PER_CLASS": 50,
+  "HOLM_M": 4,
+  "ALPHA_HOLM": 0.05,
+  "TOST_DELTA": 2.0,
+  "HWSW_BAND": 0.9,
+  "RHO_GRID": [
+   0.0,
+   0.05,
+   0.1,
+   0.125,
+   0.2,
+   0.3
+  ],
+  "ROBUST_RHO_MAX": 0.2,
+  "IMPRECISE_HALF_WIDTH": 0.3,
+  "BOOT_B": 20000,
+  "N_CHIP_CHECK": 1000,
+  "SEED_BASE": 20270,
+  "OPT_DEFAULTS": {
+   "initial_plasticity": 1.0,
+   "min_plasticity": 0.10000000149011612,
+   "plasticity_decay": 0.25
+  },
+  "FT": {
+   "lr": 0.0001,
+   "batch": 32,
+   "max_epochs": 100,
+   "patience": 10,
+   "seed": 0
+  },
+  "RANPAC_M": 10000,
+  "MULTIPROTO_K": 10,
+  "MAX_SCORE": 2048,
+  "JOINT_SEED": 20370,
+  "CPU_AFFINITY": "0-3,6-31"
+ },
+ "STREAM": {
+  "shots": 6006,
+  "order": 6007,
+  "base_order": 7,
+  "present": 7001,
+  "init": 9009,
+  "init_alt": 9010,
+  "copies": 8808,
+  "pseudo": 5050,
+  "occ": 4040,
+  "ranpac": 3030,
+  "multiproto": 3131,
+  "chipcheck": 2020,
+  "fittime_init": 9999,
+  "fittime_sel": 9998
+ },
+ "MODE_CODE": {
+  "step": 0,
+  "seq": 1
+ },
+ "BOOT_SEED": [
+  2027,
+  4242
+ ],
+ "SHOT_MODES": [
+  "acq",
+  "file"
+ ]
+}

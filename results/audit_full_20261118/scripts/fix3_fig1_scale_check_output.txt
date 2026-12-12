@@ -1,0 +1,11 @@
+yazildi docs/paper/figures/v7_pipeline.pdf/.png
+yazildi docs/paper/figures/v7_pipeline.pdf/.png
+yazildi docs/paper/figures/v7_pipeline.pdf/.png
+yazildi docs/paper/figures/v7_pipeline.pdf/.png
+text strings and positions identical: True (37 texts)
+old px (1181, 1771) new (rescaled dpi) px (1181, 1771)
+mean abs grey diff (0-255): 0.002; share of pixels differing by >64: 0.00000
+old Page size:       425.197 x 283.465 pts
+old Type3 fonts: 0
+new Page size:       396.85 x 264.567 pts
+new Type3 fonts: 0

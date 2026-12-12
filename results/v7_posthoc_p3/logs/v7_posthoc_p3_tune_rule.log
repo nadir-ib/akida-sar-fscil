@@ -1,0 +1,17 @@
+fold 0: 0 errored configurations
+fold 1: 0 errored configurations
+fold 2: 0 errored configurations
+fold 3: 0 errored configurations
+fold 4: 0 errored configurations
+fold 5: 0 errored configurations
+fold 6: 0 errored configurations
+fold 7: 0 errored configurations
+0 sep {'lc': 0.1, 'npc': 10, 'wf': 1.5, 'ip': 0.25, 'mp': 0.001, 'pd': 0.1} | wn {'lc': 0.7, 'npc': 5, 'wf': 0.5, 'ip': 0.5, 'mp': 0.0, 'pd': 0.25}
+1 sep {'lc': 0.4, 'npc': 10, 'wf': 0.5, 'ip': 1.0, 'mp': 0.1, 'pd': 0.25} | wn {'lc': 0.85, 'npc': 1, 'wf': 1.5, 'ip': 1.0, 'mp': 0.1, 'pd': 0.25}
+2 sep {'lc': 0.4, 'npc': 20, 'wf': 0.5, 'ip': 0.5, 'mp': 0.1, 'pd': 0.25} | wn {'lc': 0.85, 'npc': 10, 'wf': 0.5, 'ip': 1.0, 'mp': 0.1, 'pd': 0.25}
+3 sep {'lc': 0.4, 'npc': 20, 'wf': 1.0, 'ip': 1.0, 'mp': 0.1, 'pd': 0.25} | wn {'lc': 0.85, 'npc': 1, 'wf': 1.0, 'ip': 1.0, 'mp': 0.1, 'pd': 0.25}
+4 sep {'lc': 0.4, 'npc': 5, 'wf': 0.5, 'ip': 1.0, 'mp': 0.1, 'pd': 0.25} | wn {'lc': 0.2, 'npc': 5, 'wf': 0.5, 'ip': 1.0, 'mp': 0.1, 'pd': 0.25}
+5 sep {'lc': 0.2, 'npc': 40, 'wf': 0.5, 'ip': 1.0, 'mp': 0.01, 'pd': 0.5} | wn {'lc': 0.7, 'npc': 5, 'wf': 1.5, 'ip': 0.5, 'mp': 0.1, 'pd': 0.25}
+6 sep {'lc': 0.4, 'npc': 20, 'wf': 1.5, 'ip': 0.25, 'mp': 0.001, 'pd': 0.1} | wn {'lc': 0.7, 'npc': 10, 'wf': 1.5, 'ip': 0.25, 'mp': 0.0, 'pd': 0.05}
+7 sep {'lc': 0.4, 'npc': 20, 'wf': 0.5, 'ip': 1.0, 'mp': 0.001, 'pd': 0.05} | wn {'lc': 0.05, 'npc': 5, 'wf': 0.5, 'ip': 1.0, 'mp': 0.3, 'pd': 0.25}
+runtime {'S1': 640.043016867945, 'S2': 711.670077058021, 'S3': 23.187632072949782, 'total': 1375.3032120431308, 'workers': 16, 'n_jobs': 1674}

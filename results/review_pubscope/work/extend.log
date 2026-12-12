@@ -1,0 +1,9 @@
+0 {'lc': 0.85, 'npc': 1, 'wf': 1.0, 'ip': 1.0, 'mp': 0.01, 'pd': 0.05} 0.283 base 0.373 new 0.233 rank 126 / 168 edge {'lc': False, 'ip': False, 'mp': False, 'pd': True} err 0
+1 {'lc': 0.85, 'npc': 20, 'wf': 1.0, 'ip': 1.0, 'mp': 0.01, 'pd': 0.25} 0.3531 base 0.424 new 0.303 rank 128 / 168 edge {'lc': False, 'ip': False, 'mp': False, 'pd': False} err 0
+2 {'lc': 1.0, 'npc': 1, 'wf': 0.5, 'ip': 1.0, 'mp': 0.1, 'pd': 0.25} 0.3815 base 0.33 new 0.452 rank 120 / 168 edge {'lc': True, 'ip': False, 'mp': False, 'pd': False} err 0
+3 {'lc': 0.85, 'npc': 10, 'wf': 1.0, 'ip': 1.0, 'mp': 0.01, 'pd': 0.25} 0.3218 base 0.456 new 0.25 rank 116 / 168 edge {'lc': False, 'ip': False, 'mp': False, 'pd': False} err 0
+4 {'lc': 0.7, 'npc': 20, 'wf': 0.5, 'ip': 1.0, 'mp': 0.01, 'pd': 0.25} 0.4221 base 0.383 new 0.472 rank 107 / 151 edge {'lc': False, 'ip': False, 'mp': False, 'pd': False} err 0
+5 {'lc': 0.7, 'npc': 5, 'wf': 1.0, 'ip': 1.0, 'mp': 0.01, 'pd': 0.1} 0.3272 base 0.355 new 0.304 rank 112 / 151 edge {'lc': False, 'ip': False, 'mp': False, 'pd': False} err 0
+6 {'lc': 0.7, 'npc': 1, 'wf': 1.0, 'ip': 0.5, 'mp': 0.001, 'pd': 0.05} 0.4226 base 0.388 new 0.469 rank 118 / 151 edge {'lc': False, 'ip': False, 'mp': False, 'pd': True} err 0
+7 {'lc': 0.85, 'npc': 20, 'wf': 1.0, 'ip': 1.0, 'mp': 0.01, 'pd': 0.25} 0.45 base 0.457 new 0.444 rank 119 / 168 edge {'lc': False, 'ip': False, 'mp': False, 'pd': False} err 0
+runtime {'stage1x': 66.54090915201232, 'stage2x': 132.30725407390855, 'total': 198.89750181301497, 'n_jobs_1x': 192, 'n_jobs_2x': 389}

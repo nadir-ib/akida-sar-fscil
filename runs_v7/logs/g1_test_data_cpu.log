@@ -1,0 +1,12 @@
+FAIL  S-1 pipeline on a synthetic tree: counts/order equal the manifest; a 1-byte manifest change aborts; pixel twin aborts  (27.0s)
+Traceback (most recent call last):
+  File "/home/umut/DEV/Radar-Classification/exp/v7_tests/harness.py", line 21, in run_all
+    fn(); print(f'PASS  {name}  ({time.perf_counter() - t0:.1f}s)', flush=True)
+    ^^^^
+  File "/home/umut/DEV/Radar-Classification/exp/v7_tests/test_data.py", line 152, in s1
+    p = run(args); assert p.returncode != 0 and 'pixel-identical' in p.stderr, (p.returncode, p.stderr[-500:])
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (-11, '')
+PASS  S-2 two 1-epoch fine-tunes on 1,120 synthetic images complete; trunk SHA match recorded (not a gate); R12 no re-run  (49.0s)
+PASS  A12 pilot mode: only s/epoch, epochs, peak RSS (+context) written, nothing accuracy-like, no backbone saved  (15.5s)
+2/3 passed

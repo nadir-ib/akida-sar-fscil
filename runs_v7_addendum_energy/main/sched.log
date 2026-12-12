@@ -1,0 +1,19 @@
+2026-11-12T11:58:53Z waiting until 2026-11-12T21:50:00Z
+2026-11-12T21:50:00Z quiet: closing firefox, stopping qwen3-8b
+2026-11-12T21:50:05Z firefox left: 0
+qwen3-8b
+2026-11-12T21:50:06Z llama-server running after stop: false
+2026-11-12T21:50:06Z llama-server was_running=true
+2026-11-12T21:50:06Z load gate: ok (0.10 0.05 0.02 1/703 104750)
+    PID %CPU COMMAND
+ 104752  100 ps
+   2016  1.8 arduino-router
+   2466  0.3 gnome-shell
+   2012  0.1 containerd
+   1646  0.1 dbus-daemon
+   1654  0.1 polkitd
+ 104634  0.1 kworker/0:0-events
+2026-11-12T23:16:08Z run finished: rc=0 sampler_alive_at_end=1 sampler_rc=0
+qwen3-8b
+2026-11-12T23:16:09Z qwen3-8b restarted
+2026-11-12T23:16:09Z end

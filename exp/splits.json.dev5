@@ -1,0 +1,212 @@
+{
+ "seed": 20260917,
+ "classes": [
+  "2s1",
+  "bmp2",
+  "btr70",
+  "m1",
+  "m2",
+  "m35",
+  "m548",
+  "m60",
+  "t72",
+  "zsu23"
+ ],
+ "n_known": 5,
+ "n_far": 2,
+ "superclass": {
+  "2s1": [
+   "tank",
+   "tracked"
+  ],
+  "bmp2": [
+   "tank",
+   "tracked"
+  ],
+  "btr70": [
+   "tank",
+   "wheeled"
+  ],
+  "m1": [
+   "tank",
+   "tracked"
+  ],
+  "m2": [
+   "tank",
+   "tracked"
+  ],
+  "m35": [
+   "truck",
+   "wheeled"
+  ],
+  "m548": [
+   "truck",
+   "tracked"
+  ],
+  "m60": [
+   "tank",
+   "tracked"
+  ],
+  "t72": [
+   "tank",
+   "tracked"
+  ],
+  "zsu23": [
+   "tank",
+   "tracked"
+  ]
+ },
+ "taxonomy_source": "Lewis et al., Proc. SPIE 10987, 109870H (2019), Sec. 4.2.3, Table 8 'Possible Super-Classes'",
+ "splits": [
+  {
+   "id": 0,
+   "known": [
+    "bmp2",
+    "m1",
+    "m2",
+    "m35",
+    "m60"
+   ],
+   "unknown": [
+    "2s1",
+    "btr70",
+    "m548",
+    "t72",
+    "zsu23"
+   ],
+   "near_unknown": [
+    "2s1",
+    "t72",
+    "zsu23"
+   ],
+   "far_unknown": [
+    "btr70",
+    "m548"
+   ],
+   "known_cells": [
+    "tank/tracked",
+    "truck/wheeled"
+   ]
+  },
+  {
+   "id": 1,
+   "known": [
+    "2s1",
+    "m2",
+    "m548",
+    "t72",
+    "zsu23"
+   ],
+   "unknown": [
+    "bmp2",
+    "btr70",
+    "m1",
+    "m35",
+    "m60"
+   ],
+   "near_unknown": [
+    "bmp2",
+    "m1",
+    "m60"
+   ],
+   "far_unknown": [
+    "btr70",
+    "m35"
+   ],
+   "known_cells": [
+    "tank/tracked",
+    "truck/tracked"
+   ]
+  },
+  {
+   "id": 2,
+   "known": [
+    "2s1",
+    "bmp2",
+    "m35",
+    "m60",
+    "t72"
+   ],
+   "unknown": [
+    "btr70",
+    "m1",
+    "m2",
+    "m548",
+    "zsu23"
+   ],
+   "near_unknown": [
+    "m1",
+    "m2",
+    "zsu23"
+   ],
+   "far_unknown": [
+    "btr70",
+    "m548"
+   ],
+   "known_cells": [
+    "tank/tracked",
+    "truck/wheeled"
+   ]
+  },
+  {
+   "id": 3,
+   "known": [
+    "btr70",
+    "m1",
+    "m2",
+    "m60",
+    "zsu23"
+   ],
+   "unknown": [
+    "2s1",
+    "bmp2",
+    "m35",
+    "m548",
+    "t72"
+   ],
+   "near_unknown": [
+    "2s1",
+    "bmp2",
+    "t72"
+   ],
+   "far_unknown": [
+    "m35",
+    "m548"
+   ],
+   "known_cells": [
+    "tank/tracked",
+    "tank/wheeled"
+   ]
+  },
+  {
+   "id": 4,
+   "known": [
+    "m1",
+    "m2",
+    "m548",
+    "t72",
+    "zsu23"
+   ],
+   "unknown": [
+    "2s1",
+    "bmp2",
+    "btr70",
+    "m35",
+    "m60"
+   ],
+   "near_unknown": [
+    "2s1",
+    "bmp2",
+    "m60"
+   ],
+   "far_unknown": [
+    "btr70",
+    "m35"
+   ],
+   "known_cells": [
+    "tank/tracked",
+    "truck/tracked"
+   ]
+  }
+ ]
+}

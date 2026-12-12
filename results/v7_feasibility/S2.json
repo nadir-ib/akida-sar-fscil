@@ -1,0 +1,45 @@
+{
+ "test": "S-2",
+ "n_train": 1120,
+ "n_train_aug": 3360,
+ "epochs": 1,
+ "TF_DETERMINISTIC_OPS": "1",
+ "runs": {
+  "a": {
+   "attempts": 1,
+   "trunk_weights_sha256": "ca59e25237b9f07bd9022920c3ae78714a73c808d329f95124310d592678dda7",
+   "trunk_file_sha256": "57b931e0813164b80daf1a46e5e08f0ae67db58a09fce38256378517bf48ae99",
+   "s_per_epoch": [
+    17.11
+   ],
+   "peak_rss_GB": 3.86,
+   "wall_s": 21.2,
+   "threads": {
+    "cpu_count": 32,
+    "intra_op": 0,
+    "inter_op": 0,
+    "OMP_NUM_THREADS": null,
+    "TF_DETERMINISTIC_OPS": "1"
+   }
+  },
+  "b": {
+   "attempts": 1,
+   "trunk_weights_sha256": "ed17e2d9392db53ea571930bbde36004f2366a11c176ff948642e45b594a8651",
+   "trunk_file_sha256": "5945cbd78c7f9f82b4c36d7a1ff41cb697864687de74740b79dd15ff0e1ace71",
+   "s_per_epoch": [
+    17.15
+   ],
+   "peak_rss_GB": 3.88,
+   "wall_s": 21.2,
+   "threads": {
+    "cpu_count": 32,
+    "intra_op": 0,
+    "inter_op": 0,
+    "OMP_NUM_THREADS": null,
+    "TF_DETERMINISTIC_OPS": "1"
+   }
+  }
+ },
+ "trunk_weights_identical": false,
+ "note": "synthetic data; records whether CPU fine-tuning is deterministic (S17 disclosure); not a gate"
+}

@@ -1,0 +1,176 @@
+{
+ "label": "POST HOC (DEV-008, after the claim audit)",
+ "A5": {
+  "F-F_sw|K1": {
+   "mean": -0.10138888888888897,
+   "ci95": [
+    -0.18440316077463928,
+    -0.018374617003138666
+   ],
+   "ref_alt_mean_abs": 0.05998263888888894,
+   "ref_eps_mean_abs": 0.005468749999999911,
+   "ci_excludes_0": true,
+   "criterion_met": true,
+   "note": "registered for F at K = 5 only; F_sw yardsticks reused for F1 and C10"
+  },
+  "F1-F1_sw|K1": {
+   "mean": -0.1784374999999977,
+   "ci95": [
+    -0.5835067678207517,
+    0.2266317678207564
+   ],
+   "ref_alt_mean_abs": 0.05998263888888894,
+   "ref_eps_mean_abs": 0.005468749999999911,
+   "ci_excludes_0": false,
+   "criterion_met": false,
+   "note": "registered for F at K = 5 only; F_sw yardsticks reused for F1 and C10"
+  },
+  "C10-C10_sw|K1": {
+   "mean": -0.13039583333333332,
+   "ci95": [
+    -0.25678002727355453,
+    -0.004011639393112082
+   ],
+   "ref_alt_mean_abs": 0.05998263888888894,
+   "ref_eps_mean_abs": 0.005468749999999911,
+   "ci_excludes_0": true,
+   "criterion_met": true,
+   "note": "registered for F at K = 5 only; F_sw yardsticks reused for F1 and C10"
+  },
+  "F-F_sw|K5": {
+   "mean": -0.029878472222221175,
+   "ci95": [
+    -0.3577990223540903,
+    0.29804207790964793
+   ],
+   "ref_alt_mean_abs": 0.20937499999999964,
+   "ref_eps_mean_abs": 0.016423611111110903,
+   "ci_excludes_0": false,
+   "criterion_met": false,
+   "note": "registered for F at K = 5 only; F_sw yardsticks reused for F1 and C10"
+  },
+  "F1-F1_sw|K5": {
+   "mean": -0.1450347222222218,
+   "ci95": [
+    -0.5688256063367207,
+    0.2787561618922771
+   ],
+   "ref_alt_mean_abs": 0.20937499999999964,
+   "ref_eps_mean_abs": 0.016423611111110903,
+   "ci_excludes_0": false,
+   "criterion_met": false,
+   "note": "registered for F at K = 5 only; F_sw yardsticks reused for F1 and C10"
+  },
+  "C10-C10_sw|K5": {
+   "mean": -0.8413869047619047,
+   "ci95": [
+    -1.592755356294758,
+    -0.09001845322905133
+   ],
+   "ref_alt_mean_abs": 0.20937499999999964,
+   "ref_eps_mean_abs": 0.016423611111110903,
+   "ci_excludes_0": true,
+   "criterion_met": true,
+   "note": "registered for F at K = 5 only; F_sw yardsticks reused for F1 and C10"
+  },
+  "F-F_sw|K10": {
+   "mean": -0.36538194444444416,
+   "ci95": [
+    -0.8191595355187364,
+    0.08839564662984817
+   ],
+   "ref_alt_mean_abs": 0.11314236111111198,
+   "ref_eps_mean_abs": 0.005434027777776684,
+   "ci_excludes_0": false,
+   "criterion_met": false,
+   "note": "registered for F at K = 5 only; F_sw yardsticks reused for F1 and C10"
+  },
+  "F1-F1_sw|K10": {
+   "mean": -0.09005208333333314,
+   "ci95": [
+    -0.4986302438802851,
+    0.3185260772136188
+   ],
+   "ref_alt_mean_abs": 0.11314236111111198,
+   "ref_eps_mean_abs": 0.005434027777776684,
+   "ci_excludes_0": false,
+   "criterion_met": false,
+   "note": "registered for F at K = 5 only; F_sw yardsticks reused for F1 and C10"
+  },
+  "C10-C10_sw|K10": {
+   "mean": -0.862817708333333,
+   "ci95": [
+    -1.3231273354677175,
+    -0.40250808119894843
+   ],
+   "ref_alt_mean_abs": 0.11314236111111198,
+   "ref_eps_mean_abs": 0.005434027777776684,
+   "ci_excludes_0": true,
+   "criterion_met": true,
+   "note": "registered for F at K = 5 only; F_sw yardsticks reused for F1 and C10"
+  }
+ },
+ "transfer": {
+  "gap_chip_minus_gap_ncm": {
+   "mean": 1.4214877183895933,
+   "ci95": [
+    -1.055784111868294,
+    3.8987595486474804
+   ],
+   "per_fold": [
+    5.914922003313794,
+    2.068486056719179,
+    0.7943206658488753,
+    0.5190901540860382,
+    -0.5598819193524447,
+    2.0406853253978223,
+    0.17926272701827556,
+    0.41501673408520606
+   ],
+   "n_neg": 1,
+   "n_pos": 7
+  },
+  "maxHA_chip_minus_ncm": {
+   "mean": -1.9317798694794428,
+   "ci95": [
+    -2.5405770072975553,
+    -1.32298273166133
+   ],
+   "per_fold": [
+    -1.043073717330529,
+    -2.213721371294156,
+    -1.8887101795246082,
+    -2.1633120693786907,
+    -1.3453300217382491,
+    -1.9756762712026585,
+    -2.4073726843271075,
+    -2.4170426410395436
+   ],
+   "n_neg": 8,
+   "n_pos": 0
+  }
+ },
+ "five_session": {
+  "AvgHA_chip_minus_F_sw": {
+   "per_fold": [
+    -0.15886474478078938,
+    -0.8028572118583686,
+    -0.37464982954723425,
+    -0.6093735451768652,
+    -0.13311850917426504,
+    -0.01686204400278868,
+    -0.3714544228022625,
+    -0.4588870344469509
+   ],
+   "mean": -0.36575841772369055,
+   "ci95": [
+    -0.6855061011376604,
+    -0.04601073430972075
+   ],
+   "n_folds": 8,
+   "n_neg": 8,
+   "n_pos": 0,
+   "n_zero": 0
+  }
+ }
+}

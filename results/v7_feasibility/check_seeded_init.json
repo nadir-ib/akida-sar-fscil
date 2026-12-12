@@ -1,0 +1,13 @@
+{
+ "W": 195,
+ "init_preserved_after_map": [
+  true,
+  true,
+  true
+ ],
+ "same_seed_weights_identical": true,
+ "same_seed_potentials_identical": true,
+ "diff_seed_weights_identical": false,
+ "neurons_changed_by_fit": 80,
+ "n_neurons": 80
+}

@@ -1,0 +1,17 @@
+fold 0: chip_new 14.614722 host_new 12.051667 chip_HA 20.647634 host_HA 18.224140
+fold 1: chip_new 9.253472 host_new 8.958333 chip_HA 15.106991 host_HA 14.860769
+fold 2: chip_new 13.195556 host_new 13.758333 chip_HA 19.546228 host_HA 20.355451
+fold 3: chip_new 10.394444 host_new 12.011667 chip_HA 16.482745 host_HA 18.648400
+fold 4: chip_new 9.277917 host_new 9.500000 chip_HA 15.114428 host_HA 15.531166
+fold 5: chip_new 16.480694 host_new 19.440000 chip_HA 23.151334 host_HA 26.158072
+fold 6: chip_new 11.484167 host_new 11.803333 chip_HA 17.999052 host_HA 18.516759
+fold 7: chip_new 9.390556 host_new 10.303333 chip_HA 15.375134 host_HA 16.694886
+score matrices inspected: 480
+fraction of rows with a tied max: chip min/max 0.017625 0.0316875  host min/max 0.0 0.0
+theta_new {'est': np.float64(0.952006952772543), 'LB': np.float64(0.7859520535803362), 'UB': np.float64(1.2115477496940814), 'kind': 'bounded', 'A': np.float64(78.28331398987542), 'grid_roots': [np.float64(0.7859520535803353), np.float64(1.2115477496940823)], 'half_width': np.float64(0.21279784805687263)}
+theta_HA {'est': np.float64(0.9568485061568143), 'LB': np.float64(0.8496760959496584), 'UB': np.float64(1.0965534383476936), 'kind': 'bounded', 'A': np.float64(241.27793455598368), 'grid_roots': [np.float64(0.8496760959496579), np.float64(1.0965534383476938)], 'half_width': np.float64(0.12343867119901758)}
+S5(a) LB = 5.683935 (threshold 7.5) holds=False; mean=9.728333 sd=3.304762 t=2.364624 infl=0.517549
+max |K5 json - K5 recomputed from scores| = 3.552713678800501e-15
+S5(b): mean K5-K1 = 10.218542, T = 7.4322, one-sided p = 7.270e-05, holds=True
+K1 per fold [2.36333333 1.13666667 2.55333333 1.89666667 1.63166667 3.355
+ 1.49333333 1.64833333]

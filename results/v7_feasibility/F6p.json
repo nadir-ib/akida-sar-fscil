@@ -1,0 +1,33 @@
+{
+ "check": "F6'",
+ "synthetic": true,
+ "loadavg_start": [
+  12.0390625,
+  17.4521484375,
+  11.7294921875
+ ],
+ "a": {
+  "n": 64,
+  "chunk": 16,
+  "images_identical": true,
+  "logits_identical": true,
+  "logits_max_abs_diff": 0.0,
+  "trunk_identical": true
+ },
+ "b": {
+  "n": 16800,
+  "dtype": "uint8",
+  "Xa_GB": 2.355194091796875,
+  "t_prep_s": 9.395111009973334,
+  "rss_after_prep_GB": 5.292762756347656,
+  "t_fit3steps_s": 5.223253566015046,
+  "rss_after_fit3_GB": 9.521453857421875,
+  "v6_float32_path_rss_GB": 34.28
+ },
+ "pass": true,
+ "loadavg_end": [
+  10.2861328125,
+  16.59765625,
+  11.5966796875
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "T1": {
+  "n_types": 40,
+  "mismatches": [],
+  "PASS": true,
+  "v8c_draw_differs_from_v7": true
+ },
+ "T2": {
+  "unit_weight_trials_equal": 20,
+  "n_trials": 20,
+  "equal_counts_typeweight_equal": true,
+  "PASS": true
+ },
+ "T2b": {
+  "n_points": 185,
+  "max_dev_bruteforce": 1.4210854715202004e-14,
+  "max_dev_type_mean": 1.7763568394002505e-15,
+  "PASS": true
+ },
+ "T3": {
+  "dev": 8.881784197001252e-16,
+  "PASS": true
+ },
+ "T4": {
+  "partition_differs": true,
+  "class_draw": [
+   2028,
+   7
+  ],
+  "seed_base": 20280,
+  "fold_seed_0": 20280,
+  "ft_seeds": [
+   1000,
+   1001,
+   1010,
+   1011,
+   1020,
+   1021,
+   1030,
+   1031,
+   1040,
+   1041,
+   1050,
+   1051,
+   1060,
+   1061,
+   1070,
+   1071
+  ],
+  "F_sep_status": "specified",
+  "PASS": true
+ },
+ "PASS": true
+}

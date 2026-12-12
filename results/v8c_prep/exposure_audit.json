@@ -1,0 +1,2216 @@
+{
+ "label": "V8-C prep exposure audit (read-only; names, pixel hashes and thumbnails; no model, score or prediction read)",
+ "universe": {
+  "n_images": 97375,
+  "n_types": 40,
+  "by_dep": {
+   "15": 22520,
+   "30": 24872,
+   "45": 24947,
+   "60": 25036
+  },
+  "exact_pixel_duplicate_groups": 0,
+  "other_splits": {
+   "EOC_scene/test": {
+    "n_files": 77791,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_scene/test_factory": {
+    "n_files": 31843,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_scene/test_urban": {
+    "n_files": 41901,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_scene/test_woodland": {
+    "n_files": 4047,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_scene/train": {
+    "n_files": 19584,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_pol/test": {
+    "n_files": 73014,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_pol/test_HV": {
+    "n_files": 24340,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_pol/test_VH": {
+    "n_files": 24338,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_pol/test_VV": {
+    "n_files": 24336,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_pol/train": {
+    "n_files": 24361,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_band/test": {
+    "n_files": 27763,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_band/train": {
+    "n_files": 27711,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_azimuth/test": {
+    "n_files": 78739,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_azimuth/test_120": {
+    "n_files": 16418,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_azimuth/test_180": {
+    "n_files": 16191,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_azimuth/test_240": {
+    "n_files": 15506,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_azimuth/test_300": {
+    "n_files": 14303,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_azimuth/test_60": {
+    "n_files": 16321,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "EOC_azimuth/train": {
+    "n_files": 18636,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "SOC_40classes/test": {
+    "n_files": 29284,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   },
+   "SOC_40classes/train": {
+    "n_files": 68091,
+    "n_sampled": 300,
+    "same_pixels": 300,
+    "different_pixels": 0,
+    "name_not_in_eoc_depression": 0
+   }
+  }
+ },
+ "names_in_artefacts_not_in_universe": [],
+ "n_names_not_in_universe": 0,
+ "synthetic_artefacts_skipped": {
+  "n": 17298,
+  "n_real_collisions_total": 16,
+  "examples": [
+   {
+    "path": "runs_v7/tmp/synth_root/data/EOC_depression/train/Chang'an_CS75_Plus/KU_HV_15_0_388492.xml",
+    "n_names": 1,
+    "n_real_collisions": 0
+   },
+   {
+    "path": "runs_v7/tmp/synth_root/data/EOC_depression/train/Chang'an_CS75_Plus/X_VV_15_100_083137.xml",
+    "n_names": 1,
+    "n_real_collisions": 0
+   },
+   {
+    "path": "runs_v7/tmp/synth_root/data/EOC_depression/train/Chang'an_CS75_Plus/KU_VH_15_170_106737.xml",
+    "n_names": 1,
+    "n_real_collisions": 0
+   },
+   {
+    "path": "runs_v7/tmp/synth_root/data/EOC_depression/train/Chang'an_CS75_Plus/KU_HV_15_75_203153.xml",
+    "n_names": 1,
+    "n_real_collisions": 0
+   },
+   {
+    "path": "runs_v7/tmp/synth_root/data/EOC_depression/train/Chang'an_CS75_Plus/KU_HV_15_155_201079.xml",
+    "n_names": 1,
+    "n_real_collisions": 0
+   },
+   {
+    "path": "runs_v7/tmp/synth_root/data/EOC_depression/train/Chang'an_CS75_Plus/X_HH_15_300_807810.xml",
+    "n_names": 1,
+    "n_real_collisions": 0
+   },
+   {
+    "path": "runs_v7/tmp/synth_root/data/EOC_depression/train/Chang'an_CS75_Plus/X_VV_15_140_751694.xml",
+    "n_names": 1,
+    "n_real_collisions": 0
+   },
+   {
+    "path": "runs_v7/tmp/synth_root/data/EOC_depression/train/Chang'an_CS75_Plus/X_HH_15_120_400911.xml",
+    "n_names": 1,
+    "n_real_collisions": 0
+   },
+   {
+    "path": "runs_v7/tmp/synth_root/data/EOC_depression/train/Chang'an_CS75_Plus/X_VV_15_240_516256.xml",
+    "n_names": 1,
+    "n_real_collisions": 0
+   },
+   {
+    "path": "runs_v7/tmp/synth_root/data/EOC_depression/train/Chang'an_CS75_Plus/KU_HV_15_120_333322.xml",
+    "n_names": 1,
+    "n_real_collisions": 0
+   }
+  ]
+ },
+ "sources": {
+  "V4 EOC": {
+   "run_record": true,
+   "n_artefacts": 6,
+   "artefacts": [
+    "runs_atrnet/ATR_EOC_s0/manifest.json",
+    "runs_atrnet/ATR_EOC_s1/manifest.json",
+    "runs_atrnet/ATR_EOC_s2/manifest.json",
+    "runs_atrnet/ATR_EOC_s3/manifest.json",
+    "runs_atrnet/ATR_EOC_s4/manifest.json",
+    "runs_atrnet/ATR_EOC_s5/manifest.json"
+   ],
+   "n_names": 18000,
+   "by_dep": {
+    "15": 6000,
+    "30": 12000,
+    "45": 0,
+    "60": 0
+   }
+  },
+  "V4 SOC": {
+   "run_record": true,
+   "n_artefacts": 5,
+   "artefacts": [
+    "runs_atrnet/ATR_SOC_s1/manifest.json",
+    "runs_atrnet/ATR_SOC_s2/manifest.json",
+    "runs_atrnet/ATR_SOC_s3/manifest.json",
+    "runs_atrnet/ATR_SOC_s4/manifest.json",
+    "runs_atrnet/ATR_SOC_s5/manifest.json"
+   ],
+   "n_names": 15000,
+   "by_dep": {
+    "15": 3404,
+    "30": 3860,
+    "45": 3871,
+    "60": 3865
+   }
+  },
+  "V5 EOC (re-derived)": {
+   "run_record": true,
+   "n_artefacts": 1,
+   "artefacts": [
+    "re-derived from exp/novel_data.py"
+   ],
+   "n_names": 9152,
+   "by_dep": {
+    "15": 3641,
+    "30": 5511,
+    "45": 0,
+    "60": 0
+   }
+  },
+  "V5 SOC (re-derived)": {
+   "run_record": true,
+   "n_artefacts": 1,
+   "artefacts": [
+    "re-derived from exp/novel_data.py"
+   ],
+   "n_names": 10473,
+   "by_dep": {
+    "15": 2387,
+    "30": 2702,
+    "45": 2631,
+    "60": 2753
+   }
+  },
+  "V6 B2 pretraining (atrnet_pretrain.py)": {
+   "run_record": true,
+   "n_artefacts": 1,
+   "artefacts": [
+    "runs_v6/B2_screen_EOC40/manifest.json"
+   ],
+   "n_names": 14365,
+   "by_dep": {
+    "15": 14365,
+    "30": 0,
+    "45": 0,
+    "60": 0
+   }
+  },
+  "V6 EOC folds": {
+   "run_record": true,
+   "n_artefacts": 8,
+   "artefacts": [
+    "runs_v6/atr/EOC_f0/manifest.json",
+    "runs_v6/atr/EOC_f1/manifest.json",
+    "runs_v6/atr/EOC_f2/manifest.json",
+    "runs_v6/atr/EOC_f3/manifest.json",
+    "runs_v6/atr/EOC_f4/manifest.json",
+    "runs_v6/atr/EOC_f5/manifest.json",
+    "runs_v6/atr/EOC_f6/manifest.json",
+    "runs_v6/atr/EOC_f7/manifest.json"
+   ],
+   "n_names": 34389,
+   "by_dep": {
+    "15": 13013,
+    "30": 21376,
+    "45": 0,
+    "60": 0
+   }
+  },
+  "V6 SOC folds": {
+   "run_record": true,
+   "n_artefacts": 8,
+   "artefacts": [
+    "runs_v6/atr/SOC_f0/manifest.json",
+    "runs_v6/atr/SOC_f1/manifest.json",
+    "runs_v6/atr/SOC_f2/manifest.json",
+    "runs_v6/atr/SOC_f3/manifest.json",
+    "runs_v6/atr/SOC_f4/manifest.json",
+    "runs_v6/atr/SOC_f5/manifest.json",
+    "runs_v6/atr/SOC_f6/manifest.json",
+    "runs_v6/atr/SOC_f7/manifest.json"
+   ],
+   "n_names": 37995,
+   "by_dep": {
+    "15": 8792,
+    "30": 9695,
+    "45": 9717,
+    "60": 9791
+   }
+  },
+  "V7 JOINT manifest": {
+   "run_record": true,
+   "n_artefacts": 1,
+   "artefacts": [
+    "runs_v7/manifests/JOINT.json"
+   ],
+   "n_names": 24000,
+   "by_dep": {
+    "15": 8000,
+    "30": 16000,
+    "45": 0,
+    "60": 0
+   }
+  },
+  "V7 fold manifests": {
+   "run_record": true,
+   "n_artefacts": 8,
+   "artefacts": [
+    "runs_v7/manifests/EOC_f0.json",
+    "runs_v7/manifests/EOC_f1.json",
+    "runs_v7/manifests/EOC_f2.json",
+    "runs_v7/manifests/EOC_f3.json",
+    "runs_v7/manifests/EOC_f4.json",
+    "runs_v7/manifests/EOC_f5.json",
+    "runs_v7/manifests/EOC_f6.json",
+    "runs_v7/manifests/EOC_f7.json"
+   ],
+   "n_names": 44988,
+   "by_dep": {
+    "15": 12988,
+    "30": 16000,
+    "45": 16000,
+    "60": 0
+   }
+  },
+  "V7 tmp (tests / g1 stats copies)": {
+   "run_record": true,
+   "n_artefacts": 144,
+   "artefacts": [
+    "runs_v7/tmp/dataA_3em5wh_9/EOC_f0.json",
+    "runs_v7/tmp/dataA_3em5wh_9/EOC_f1.json",
+    "runs_v7/tmp/dataA_3em5wh_9/EOC_f2.json",
+    "runs_v7/tmp/dataA_3em5wh_9/EOC_f3.json",
+    "runs_v7/tmp/dataA_3em5wh_9/EOC_f4.json",
+    "runs_v7/tmp/dataA_3em5wh_9/EOC_f5.json",
+    "runs_v7/tmp/dataA_3em5wh_9/EOC_f6.json",
+    "runs_v7/tmp/dataA_3em5wh_9/EOC_f7.json",
+    "runs_v7/tmp/dataA_3em5wh_9/JOINT.json",
+    "runs_v7/tmp/dataA_3khh4d_r/EOC_f0.json",
+    "runs_v7/tmp/dataA_3khh4d_r/EOC_f1.json",
+    "runs_v7/tmp/dataA_3khh4d_r/EOC_f2.json"
+   ],
+   "n_names": 44988,
+   "by_dep": {
+    "15": 12988,
+    "30": 16000,
+    "45": 16000,
+    "60": 0
+   }
+  },
+  "V7-J joint addendum": {
+   "run_record": true,
+   "n_artefacts": 1,
+   "artefacts": [
+    "runs_v7_addendum/joint/VERIFY_REPORT.md"
+   ],
+   "n_names": 2,
+   "by_dep": {
+    "15": 2,
+    "30": 0,
+    "45": 0,
+    "60": 0
+   }
+  },
+  "evidence files (listing)": {
+   "run_record": false,
+   "n_artefacts": 3,
+   "artefacts": [
+    "docs/paper/evidence/review_google/C_joint.md",
+    "docs/paper/evidence/review_google/C_joint_s2a.json",
+    "docs/paper/evidence/review_google/scripts/c_joint_s2a_overlap.py"
+   ],
+   "n_names": 1,
+   "by_dep": {
+    "15": 1,
+    "30": 0,
+    "45": 0,
+    "60": 0
+   }
+  },
+  "exp scripts/files (listing)": {
+   "run_record": false,
+   "n_artefacts": 2,
+   "artefacts": [
+    "exp/atrnet_census.py",
+    "exp/v7_common.py"
+   ],
+   "n_names": 2,
+   "by_dep": {
+    "15": 2,
+    "30": 0,
+    "45": 0,
+    "60": 0
+   }
+  },
+  "reanalysis A (V6 arrays)": {
+   "run_record": true,
+   "n_artefacts": 16,
+   "artefacts": [
+    "runs_reanalysis_A/arrays/atr/EOC_f0/manifest.json",
+    "runs_reanalysis_A/arrays/atr/EOC_f1/manifest.json",
+    "runs_reanalysis_A/arrays/atr/EOC_f2/manifest.json",
+    "runs_reanalysis_A/arrays/atr/EOC_f3/manifest.json",
+    "runs_reanalysis_A/arrays/atr/EOC_f4/manifest.json",
+    "runs_reanalysis_A/arrays/atr/EOC_f5/manifest.json",
+    "runs_reanalysis_A/arrays/atr/EOC_f6/manifest.json",
+    "runs_reanalysis_A/arrays/atr/EOC_f7/manifest.json",
+    "runs_reanalysis_A/arrays/atr/SOC_f0/manifest.json",
+    "runs_reanalysis_A/arrays/atr/SOC_f1/manifest.json",
+    "runs_reanalysis_A/arrays/atr/SOC_f2/manifest.json",
+    "runs_reanalysis_A/arrays/atr/SOC_f3/manifest.json"
+   ],
+   "n_names": 58790,
+   "by_dep": {
+    "15": 16635,
+    "30": 22647,
+    "45": 9717,
+    "60": 9791
+   }
+  }
+ },
+ "exposure_by_dep": {
+  "15": {
+   "n": 22520,
+   "exposed_run": 21873,
+   "exposed_list": 21873,
+   "exposed_v7": 12988,
+   "exposed_prior_run": 21203
+  },
+  "30": {
+   "n": 24872,
+   "exposed_run": 24566,
+   "exposed_list": 24566,
+   "exposed_v7": 16000,
+   "exposed_prior_run": 24184
+  },
+  "45": {
+   "n": 24947,
+   "exposed_run": 20308,
+   "exposed_list": 20308,
+   "exposed_v7": 16000,
+   "exposed_prior_run": 12425
+  },
+  "60": {
+   "n": 25036,
+   "exposed_run": 12520,
+   "exposed_list": 12520,
+   "exposed_v7": 0,
+   "exposed_prior_run": 12520
+  }
+ },
+ "test60_listed_by": {
+  "V6 SOC folds": 9791,
+  "reanalysis A (V6 arrays)": 9791,
+  "V4 SOC": 3865,
+  "V5 SOC (re-derived)": 2753
+ },
+ "test45_listed_by": {
+  "V6 SOC folds": 9717,
+  "reanalysis A (V6 arrays)": 9717,
+  "V4 SOC": 3871,
+  "V7 fold manifests": 16000,
+  "V7 tmp (tests / g1 stats copies)": 16000,
+  "V5 SOC (re-derived)": 2631
+ },
+ "near_duplicates": {
+  "method": "32x32 BOX thumbnails of the uint8 image, z-scored; Pearson r within type; candidates = 30-deg images not in tier RUN; compared with every RUN-exposed 30-deg image and 15-deg image of the same type",
+  "reference_maxr_exposed30_vs_exposed30": {
+   "n": 16000,
+   "median": 0.6348440051078796,
+   "p95": 0.8721901774406433,
+   "p99": 0.9359759342670442,
+   "max": 0.995459794998169
+  },
+  "fresh30_maxr_exp30": {
+   "median": 0.6347124576568604,
+   "p95": 0.8379765897989273,
+   "p99": 0.9099772006273269,
+   "max": 0.9721359014511108
+  },
+  "fresh30_maxr_exp30_same_azimuth": {
+   "median": 0.5088971853256226,
+   "n_with_same_az_exposed": 306
+  },
+  "fresh30_maxr_exp15": {
+   "median": 0.5696330070495605,
+   "p99": 0.8769812196493149,
+   "max": 0.9042049646377563
+  }
+ },
+ "tier_v7_unread_30": {
+  "definition": "30-deg EOC_depression images never listed by any V7 run artefact (fold manifests, JOINT, tmp copies, addenda)",
+  "earlier_reads": {
+   "V4 EOC": 4082,
+   "V4 SOC": 1349,
+   "V5 EOC (re-derived)": 1822,
+   "V5 SOC (re-derived)": 886,
+   "V6 B2 pretraining (atrnet_pretrain.py)": 0,
+   "V6 EOC folds": 7382,
+   "V6 SOC folds": 3305,
+   "reanalysis A (V6 arrays)": 7913
+  },
+  "earlier_roles": {
+   "n": 8872,
+   "read_as_EOC_test_V4_V6": 8062,
+   "read_as_EOC_new_class_test_V5": 1822,
+   "read_in_SOC_training_roles_V4_V6": 1627,
+   "read_as_SOC_test_V4_V6": 2236,
+   "read_in_V5_SOC": 886,
+   "not_in_V4_V6_SOC_training_roles_nor_V5_SOC": 6443,
+   "never_read_by_any_run": 306
+  },
+  "near_dup": {
+   "reference_maxr_v7test30_vs_v7test30": {
+    "median": 0.5931276082992554,
+    "p95": 0.8504905968904491,
+    "p99": 0.9230986589193345,
+    "max": 0.995459794998169
+   },
+   "cand_maxr_vs_v7test30": {
+    "median": 0.5859369039535522,
+    "p95": 0.8372296035289762,
+    "p99": 0.9137623322010038,
+    "max": 0.9947018623352051
+   },
+   "cand_maxr_vs_all15": {
+    "median": 0.5771968364715576,
+    "p95": 0.8029935508966444,
+    "p99": 0.8636713361740112,
+    "max": 0.9225728511810303
+   },
+   "n_cand_above_ref_p99": 72,
+   "ref_p99": 0.9230986589193345,
+   "n_cand_maxr_ge_0p95": 36,
+   "n_cand_maxr15_ge_0p95": 0
+  },
+  "siblings": {
+   "n_cand_with_same_type_az_band_pol_in_v7test30": 4532,
+   "n_cand_with_same_type_az_in_v7test30": 8739,
+   "n_cand": 8872
+  },
+  "per_type": {
+   "Buick_Excelle_GT": {
+    "n": 127,
+    "no_sibling_key": 85,
+    "az_not_in_v7test30": 0
+   },
+   "Buick_GL8": {
+    "n": 216,
+    "no_sibling_key": 122,
+    "az_not_in_v7test30": 4
+   },
+   "CNHTC_HOWO": {
+    "n": 176,
+    "no_sibling_key": 107,
+    "az_not_in_v7test30": 0
+   },
+   "Chang'an_CS75_Plus": {
+    "n": 464,
+    "no_sibling_key": 166,
+    "az_not_in_v7test30": 16
+   },
+   "Chang'an_Starlight_4500": {
+    "n": 272,
+    "no_sibling_key": 133,
+    "az_not_in_v7test30": 4
+   },
+   "Changfeng_Cheetah_CFA6473C": {
+    "n": 16,
+    "no_sibling_key": 9,
+    "az_not_in_v7test30": 0
+   },
+   "Changlin_8228-5": {
+    "n": 176,
+    "no_sibling_key": 87,
+    "az_not_in_v7test30": 4
+   },
+   "Chery_Arrizo 5": {
+    "n": 176,
+    "no_sibling_key": 106,
+    "az_not_in_v7test30": 4
+   },
+   "Chery_qq3": {
+    "n": 212,
+    "no_sibling_key": 98,
+    "az_not_in_v7test30": 0
+   },
+   "Chevrolet_Blazer_1998": {
+    "n": 44,
+    "no_sibling_key": 21,
+    "az_not_in_v7test30": 0
+   },
+   "Dongfeng_Duolika": {
+    "n": 132,
+    "no_sibling_key": 68,
+    "az_not_in_v7test30": 0
+   },
+   "Dongfeng_EQ6608LTV": {
+    "n": 460,
+    "no_sibling_key": 174,
+    "az_not_in_v7test30": 16
+   },
+   "Dongfeng_Forthing_Lingzhi": {
+    "n": 352,
+    "no_sibling_key": 145,
+    "az_not_in_v7test30": 8
+   },
+   "Dongfeng_Tianjin_DFH2200B": {
+    "n": 176,
+    "no_sibling_key": 100,
+    "az_not_in_v7test30": 0
+   },
+   "Dongfeng_Tianjin_KR230": {
+    "n": 176,
+    "no_sibling_key": 96,
+    "az_not_in_v7test30": 0
+   },
+   "FAW_J6P": {
+    "n": 176,
+    "no_sibling_key": 94,
+    "az_not_in_v7test30": 0
+   },
+   "FAW_Jiabao_T51": {
+    "n": 152,
+    "no_sibling_key": 85,
+    "az_not_in_v7test30": 0
+   },
+   "Foton_BJ1045V9JB5-54": {
+    "n": 204,
+    "no_sibling_key": 119,
+    "az_not_in_v7test30": 0
+   },
+   "Great_Wall_Voleex_C50": {
+    "n": 417,
+    "no_sibling_key": 192,
+    "az_not_in_v7test30": 5
+   },
+   "Great_Wall_poer": {
+    "n": 368,
+    "no_sibling_key": 179,
+    "az_not_in_v7test30": 4
+   },
+   "Hawtai_EV160B": {
+    "n": 368,
+    "no_sibling_key": 179,
+    "az_not_in_v7test30": 8
+   },
+   "Hongqi_CA7180A3E": {
+    "n": 209,
+    "no_sibling_key": 101,
+    "az_not_in_v7test30": 0
+   },
+   "Hongqi_h5": {
+    "n": 176,
+    "no_sibling_key": 104,
+    "az_not_in_v7test30": 0
+   },
+   "Huanghai_N1": {
+    "n": 148,
+    "no_sibling_key": 99,
+    "az_not_in_v7test30": 0
+   },
+   "Hyundai_HLF25_II": {
+    "n": 168,
+    "no_sibling_key": 93,
+    "az_not_in_v7test30": 0
+   },
+   "JAC_Junling": {
+    "n": 252,
+    "no_sibling_key": 116,
+    "az_not_in_v7test30": 4
+   },
+   "JINBEI_SY5033XJH": {
+    "n": 332,
+    "no_sibling_key": 137,
+    "az_not_in_v7test30": 8
+   },
+   "Jeep_Patriot": {
+    "n": 176,
+    "no_sibling_key": 95,
+    "az_not_in_v7test30": 0
+   },
+   "Lincoln_MKC": {
+    "n": 136,
+    "no_sibling_key": 64,
+    "az_not_in_v7test30": 0
+   },
+   "Lveco_Proud_2009": {
+    "n": 368,
+    "no_sibling_key": 172,
+    "az_not_in_v7test30": 8
+   },
+   "MAXUS_V80": {
+    "n": 164,
+    "no_sibling_key": 85,
+    "az_not_in_v7test30": 0
+   },
+   "Mitsubishi_Outlander_2003": {
+    "n": 266,
+    "no_sibling_key": 130,
+    "az_not_in_v7test30": 4
+   },
+   "SDLG_ZL40F": {
+    "n": 396,
+    "no_sibling_key": 127,
+    "az_not_in_v7test30": 8
+   },
+   "SHACMAN_DeLong_M3000": {
+    "n": 29,
+    "no_sibling_key": 20,
+    "az_not_in_v7test30": 0
+   },
+   "SHACMAN_DeLong_X3000": {
+    "n": 176,
+    "no_sibling_key": 118,
+    "az_not_in_v7test30": 0
+   },
+   "WAW_Aochi_1800": {
+    "n": 176,
+    "no_sibling_key": 94,
+    "az_not_in_v7test30": 12
+   },
+   "WAW_Aochi_Hongrui": {
+    "n": 312,
+    "no_sibling_key": 121,
+    "az_not_in_v7test30": 4
+   },
+   "Wuling_Rongguang_V": {
+    "n": 176,
+    "no_sibling_key": 96,
+    "az_not_in_v7test30": 4
+   },
+   "Yangzi_YZK6590XCA": {
+    "n": 176,
+    "no_sibling_key": 93,
+    "az_not_in_v7test30": 0
+   },
+   "Yutong_ZK6120HY1": {
+    "n": 176,
+    "no_sibling_key": 110,
+    "az_not_in_v7test30": 8
+   }
+  },
+  "n_near_dup_flagged": 72,
+  "per_type_after_near_dup_exclusion": {
+   "Buick_Excelle_GT": 126,
+   "Buick_GL8": 215,
+   "CNHTC_HOWO": 175,
+   "Chang'an_CS75_Plus": 463,
+   "Chang'an_Starlight_4500": 272,
+   "Changfeng_Cheetah_CFA6473C": 15,
+   "Changlin_8228-5": 176,
+   "Chery_Arrizo 5": 176,
+   "Chery_qq3": 210,
+   "Chevrolet_Blazer_1998": 44,
+   "Dongfeng_Duolika": 131,
+   "Dongfeng_EQ6608LTV": 458,
+   "Dongfeng_Forthing_Lingzhi": 352,
+   "Dongfeng_Tianjin_DFH2200B": 175,
+   "Dongfeng_Tianjin_KR230": 175,
+   "FAW_J6P": 175,
+   "FAW_Jiabao_T51": 152,
+   "Foton_BJ1045V9JB5-54": 203,
+   "Great_Wall_Voleex_C50": 415,
+   "Great_Wall_poer": 367,
+   "Hawtai_EV160B": 368,
+   "Hongqi_CA7180A3E": 209,
+   "Hongqi_h5": 175,
+   "Huanghai_N1": 148,
+   "Hyundai_HLF25_II": 168,
+   "JAC_Junling": 251,
+   "JINBEI_SY5033XJH": 331,
+   "Jeep_Patriot": 176,
+   "Lincoln_MKC": 135,
+   "Lveco_Proud_2009": 366,
+   "MAXUS_V80": 164,
+   "Mitsubishi_Outlander_2003": 265,
+   "SDLG_ZL40F": 393,
+   "SHACMAN_DeLong_M3000": 28,
+   "SHACMAN_DeLong_X3000": 139,
+   "WAW_Aochi_1800": 176,
+   "WAW_Aochi_Hongrui": 307,
+   "Wuling_Rongguang_V": 176,
+   "Yangzi_YZK6590XCA": 176,
+   "Yutong_ZK6120HY1": 174
+  }
+ },
+ "other_depressions": {
+  "45": {
+   "totals": {
+    "n": 24947,
+    "never_read_by_any_run": 4639,
+    "unread_by_v7": 8947
+   },
+   "min_over_types": {
+    "n": 468,
+    "never_read_by_any_run": 24,
+    "unread_by_v7": 68
+   },
+   "per_type": {
+    "Buick_Excelle_GT": {
+     "n": 576,
+     "never_read_by_any_run": 72,
+     "unread_by_v7": 176
+    },
+    "Buick_GL8": {
+     "n": 657,
+     "never_read_by_any_run": 130,
+     "unread_by_v7": 257
+    },
+    "CNHTC_HOWO": {
+     "n": 576,
+     "never_read_by_any_run": 79,
+     "unread_by_v7": 176
+    },
+    "Chang'an_CS75_Plus": {
+     "n": 864,
+     "never_read_by_any_run": 284,
+     "unread_by_v7": 464
+    },
+    "Chang'an_Starlight_4500": {
+     "n": 672,
+     "never_read_by_any_run": 137,
+     "unread_by_v7": 272
+    },
+    "Changfeng_Cheetah_CFA6473C": {
+     "n": 468,
+     "never_read_by_any_run": 32,
+     "unread_by_v7": 68
+    },
+    "Changlin_8228-5": {
+     "n": 576,
+     "never_read_by_any_run": 76,
+     "unread_by_v7": 176
+    },
+    "Chery_Arrizo 5": {
+     "n": 576,
+     "never_read_by_any_run": 70,
+     "unread_by_v7": 176
+    },
+    "Chery_qq3": {
+     "n": 663,
+     "never_read_by_any_run": 127,
+     "unread_by_v7": 263
+    },
+    "Chevrolet_Blazer_1998": {
+     "n": 468,
+     "never_read_by_any_run": 38,
+     "unread_by_v7": 68
+    },
+    "Dongfeng_Duolika": {
+     "n": 480,
+     "never_read_by_any_run": 35,
+     "unread_by_v7": 80
+    },
+    "Dongfeng_EQ6608LTV": {
+     "n": 864,
+     "never_read_by_any_run": 287,
+     "unread_by_v7": 464
+    },
+    "Dongfeng_Forthing_Lingzhi": {
+     "n": 744,
+     "never_read_by_any_run": 188,
+     "unread_by_v7": 344
+    },
+    "Dongfeng_Tianjin_DFH2200B": {
+     "n": 576,
+     "never_read_by_any_run": 85,
+     "unread_by_v7": 176
+    },
+    "Dongfeng_Tianjin_KR230": {
+     "n": 548,
+     "never_read_by_any_run": 50,
+     "unread_by_v7": 148
+    },
+    "FAW_J6P": {
+     "n": 524,
+     "never_read_by_any_run": 52,
+     "unread_by_v7": 124
+    },
+    "FAW_Jiabao_T51": {
+     "n": 576,
+     "never_read_by_any_run": 88,
+     "unread_by_v7": 176
+    },
+    "Foton_BJ1045V9JB5-54": {
+     "n": 576,
+     "never_read_by_any_run": 68,
+     "unread_by_v7": 176
+    },
+    "Great_Wall_Voleex_C50": {
+     "n": 864,
+     "never_read_by_any_run": 294,
+     "unread_by_v7": 464
+    },
+    "Great_Wall_poer": {
+     "n": 672,
+     "never_read_by_any_run": 140,
+     "unread_by_v7": 272
+    },
+    "Hawtai_EV160B": {
+     "n": 672,
+     "never_read_by_any_run": 152,
+     "unread_by_v7": 272
+    },
+    "Hongqi_CA7180A3E": {
+     "n": 645,
+     "never_read_by_any_run": 145,
+     "unread_by_v7": 245
+    },
+    "Hongqi_h5": {
+     "n": 576,
+     "never_read_by_any_run": 80,
+     "unread_by_v7": 176
+    },
+    "Huanghai_N1": {
+     "n": 572,
+     "never_read_by_any_run": 69,
+     "unread_by_v7": 172
+    },
+    "Hyundai_HLF25_II": {
+     "n": 560,
+     "never_read_by_any_run": 78,
+     "unread_by_v7": 160
+    },
+    "JAC_Junling": {
+     "n": 672,
+     "never_read_by_any_run": 171,
+     "unread_by_v7": 272
+    },
+    "JINBEI_SY5033XJH": {
+     "n": 768,
+     "never_read_by_any_run": 189,
+     "unread_by_v7": 368
+    },
+    "Jeep_Patriot": {
+     "n": 572,
+     "never_read_by_any_run": 84,
+     "unread_by_v7": 172
+    },
+    "Lincoln_MKC": {
+     "n": 576,
+     "never_read_by_any_run": 64,
+     "unread_by_v7": 176
+    },
+    "Lveco_Proud_2009": {
+     "n": 672,
+     "never_read_by_any_run": 152,
+     "unread_by_v7": 272
+    },
+    "MAXUS_V80": {
+     "n": 576,
+     "never_read_by_any_run": 100,
+     "unread_by_v7": 176
+    },
+    "Mitsubishi_Outlander_2003": {
+     "n": 672,
+     "never_read_by_any_run": 123,
+     "unread_by_v7": 272
+    },
+    "SDLG_ZL40F": {
+     "n": 864,
+     "never_read_by_any_run": 280,
+     "unread_by_v7": 464
+    },
+    "SHACMAN_DeLong_M3000": {
+     "n": 479,
+     "never_read_by_any_run": 31,
+     "unread_by_v7": 79
+    },
+    "SHACMAN_DeLong_X3000": {
+     "n": 479,
+     "never_read_by_any_run": 24,
+     "unread_by_v7": 79
+    },
+    "WAW_Aochi_1800": {
+     "n": 576,
+     "never_read_by_any_run": 82,
+     "unread_by_v7": 176
+    },
+    "WAW_Aochi_Hongrui": {
+     "n": 768,
+     "never_read_by_any_run": 204,
+     "unread_by_v7": 368
+    },
+    "Wuling_Rongguang_V": {
+     "n": 576,
+     "never_read_by_any_run": 82,
+     "unread_by_v7": 176
+    },
+    "Yangzi_YZK6590XCA": {
+     "n": 576,
+     "never_read_by_any_run": 106,
+     "unread_by_v7": 176
+    },
+    "Yutong_ZK6120HY1": {
+     "n": 576,
+     "never_read_by_any_run": 91,
+     "unread_by_v7": 176
+    }
+   }
+  },
+  "60": {
+   "totals": {
+    "n": 25036,
+    "never_read_by_any_run": 12516,
+    "unread_by_v7": 25036
+   },
+   "min_over_types": {
+    "n": 480,
+    "never_read_by_any_run": 162,
+    "unread_by_v7": 480
+   },
+   "per_type": {
+    "Buick_Excelle_GT": {
+     "n": 576,
+     "never_read_by_any_run": 286,
+     "unread_by_v7": 576
+    },
+    "Buick_GL8": {
+     "n": 672,
+     "never_read_by_any_run": 369,
+     "unread_by_v7": 672
+    },
+    "CNHTC_HOWO": {
+     "n": 576,
+     "never_read_by_any_run": 279,
+     "unread_by_v7": 576
+    },
+    "Chang'an_CS75_Plus": {
+     "n": 864,
+     "never_read_by_any_run": 514,
+     "unread_by_v7": 864
+    },
+    "Chang'an_Starlight_4500": {
+     "n": 672,
+     "never_read_by_any_run": 280,
+     "unread_by_v7": 672
+    },
+    "Changfeng_Cheetah_CFA6473C": {
+     "n": 480,
+     "never_read_by_any_run": 194,
+     "unread_by_v7": 480
+    },
+    "Changlin_8228-5": {
+     "n": 576,
+     "never_read_by_any_run": 275,
+     "unread_by_v7": 576
+    },
+    "Chery_Arrizo 5": {
+     "n": 576,
+     "never_read_by_any_run": 224,
+     "unread_by_v7": 576
+    },
+    "Chery_qq3": {
+     "n": 631,
+     "never_read_by_any_run": 329,
+     "unread_by_v7": 631
+    },
+    "Chevrolet_Blazer_1998": {
+     "n": 480,
+     "never_read_by_any_run": 238,
+     "unread_by_v7": 480
+    },
+    "Dongfeng_Duolika": {
+     "n": 480,
+     "never_read_by_any_run": 210,
+     "unread_by_v7": 480
+    },
+    "Dongfeng_EQ6608LTV": {
+     "n": 864,
+     "never_read_by_any_run": 524,
+     "unread_by_v7": 864
+    },
+    "Dongfeng_Forthing_Lingzhi": {
+     "n": 764,
+     "never_read_by_any_run": 443,
+     "unread_by_v7": 764
+    },
+    "Dongfeng_Tianjin_DFH2200B": {
+     "n": 576,
+     "never_read_by_any_run": 283,
+     "unread_by_v7": 576
+    },
+    "Dongfeng_Tianjin_KR230": {
+     "n": 573,
+     "never_read_by_any_run": 213,
+     "unread_by_v7": 573
+    },
+    "FAW_J6P": {
+     "n": 576,
+     "never_read_by_any_run": 196,
+     "unread_by_v7": 576
+    },
+    "FAW_Jiabao_T51": {
+     "n": 576,
+     "never_read_by_any_run": 271,
+     "unread_by_v7": 576
+    },
+    "Foton_BJ1045V9JB5-54": {
+     "n": 576,
+     "never_read_by_any_run": 292,
+     "unread_by_v7": 576
+    },
+    "Great_Wall_Voleex_C50": {
+     "n": 864,
+     "never_read_by_any_run": 493,
+     "unread_by_v7": 864
+    },
+    "Great_Wall_poer": {
+     "n": 672,
+     "never_read_by_any_run": 370,
+     "unread_by_v7": 672
+    },
+    "Hawtai_EV160B": {
+     "n": 672,
+     "never_read_by_any_run": 372,
+     "unread_by_v7": 672
+    },
+    "Hongqi_CA7180A3E": {
+     "n": 625,
+     "never_read_by_any_run": 377,
+     "unread_by_v7": 625
+    },
+    "Hongqi_h5": {
+     "n": 576,
+     "never_read_by_any_run": 265,
+     "unread_by_v7": 576
+    },
+    "Huanghai_N1": {
+     "n": 576,
+     "never_read_by_any_run": 210,
+     "unread_by_v7": 576
+    },
+    "Hyundai_HLF25_II": {
+     "n": 576,
+     "never_read_by_any_run": 285,
+     "unread_by_v7": 576
+    },
+    "JAC_Junling": {
+     "n": 672,
+     "never_read_by_any_run": 408,
+     "unread_by_v7": 672
+    },
+    "JINBEI_SY5033XJH": {
+     "n": 768,
+     "never_read_by_any_run": 370,
+     "unread_by_v7": 768
+    },
+    "Jeep_Patriot": {
+     "n": 564,
+     "never_read_by_any_run": 252,
+     "unread_by_v7": 564
+    },
+    "Lincoln_MKC": {
+     "n": 576,
+     "never_read_by_any_run": 205,
+     "unread_by_v7": 576
+    },
+    "Lveco_Proud_2009": {
+     "n": 672,
+     "never_read_by_any_run": 379,
+     "unread_by_v7": 672
+    },
+    "MAXUS_V80": {
+     "n": 576,
+     "never_read_by_any_run": 338,
+     "unread_by_v7": 576
+    },
+    "Mitsubishi_Outlander_2003": {
+     "n": 664,
+     "never_read_by_any_run": 292,
+     "unread_by_v7": 664
+    },
+    "SDLG_ZL40F": {
+     "n": 864,
+     "never_read_by_any_run": 530,
+     "unread_by_v7": 864
+    },
+    "SHACMAN_DeLong_M3000": {
+     "n": 480,
+     "never_read_by_any_run": 208,
+     "unread_by_v7": 480
+    },
+    "SHACMAN_DeLong_X3000": {
+     "n": 480,
+     "never_read_by_any_run": 162,
+     "unread_by_v7": 480
+    },
+    "WAW_Aochi_1800": {
+     "n": 575,
+     "never_read_by_any_run": 255,
+     "unread_by_v7": 575
+    },
+    "WAW_Aochi_Hongrui": {
+     "n": 768,
+     "never_read_by_any_run": 440,
+     "unread_by_v7": 768
+    },
+    "Wuling_Rongguang_V": {
+     "n": 576,
+     "never_read_by_any_run": 238,
+     "unread_by_v7": 576
+    },
+    "Yangzi_YZK6590XCA": {
+     "n": 576,
+     "never_read_by_any_run": 347,
+     "unread_by_v7": 576
+    },
+    "Yutong_ZK6120HY1": {
+     "n": 576,
+     "never_read_by_any_run": 300,
+     "unread_by_v7": 576
+    }
+   }
+  }
+ },
+ "per_type": {
+  "Buick_Excelle_GT": {
+   "n30": 527,
+   "v7_test30": 400,
+   "exposed30_run": 527,
+   "exposed30_run_prior_to_v7": 526,
+   "fresh30_run": 0,
+   "fresh30_list": 0,
+   "fresh30_unread_by_v7_only": 127,
+   "fresh30_n_az": 0,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": null,
+   "n15": 424,
+   "v7_15_used": 304,
+   "exposed15_run": 424,
+   "fresh15_run": 0,
+   "fresh15_list": 0,
+   "fresh15_unread_by_v7_only": 120,
+   "fresh15_n_az": 0
+  },
+  "Buick_GL8": {
+   "n30": 616,
+   "v7_test30": 400,
+   "exposed30_run": 612,
+   "exposed30_run_prior_to_v7": 605,
+   "fresh30_run": 4,
+   "fresh30_list": 4,
+   "fresh30_unread_by_v7_only": 216,
+   "fresh30_n_az": 4,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.583118736743927,
+   "n15": 608,
+   "v7_15_used": 337,
+   "exposed15_run": 597,
+   "fresh15_run": 11,
+   "fresh15_list": 11,
+   "fresh15_unread_by_v7_only": 271,
+   "fresh15_n_az": 11
+  },
+  "CNHTC_HOWO": {
+   "n30": 576,
+   "v7_test30": 400,
+   "exposed30_run": 574,
+   "exposed30_run_prior_to_v7": 570,
+   "fresh30_run": 2,
+   "fresh30_list": 2,
+   "fresh30_unread_by_v7_only": 176,
+   "fresh30_n_az": 2,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.7428966760635376,
+   "n15": 528,
+   "v7_15_used": 317,
+   "exposed15_run": 520,
+   "fresh15_run": 8,
+   "fresh15_list": 8,
+   "fresh15_unread_by_v7_only": 211,
+   "fresh15_n_az": 7
+  },
+  "Chang'an_CS75_Plus": {
+   "n30": 864,
+   "v7_test30": 400,
+   "exposed30_run": 819,
+   "exposed30_run_prior_to_v7": 783,
+   "fresh30_run": 45,
+   "fresh30_list": 45,
+   "fresh30_unread_by_v7_only": 464,
+   "fresh30_n_az": 31,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 1,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.6114467978477478,
+   "n15": 700,
+   "v7_15_used": 345,
+   "exposed15_run": 662,
+   "fresh15_run": 38,
+   "fresh15_list": 38,
+   "fresh15_unread_by_v7_only": 355,
+   "fresh15_n_az": 23
+  },
+  "Chang'an_Starlight_4500": {
+   "n30": 672,
+   "v7_test30": 400,
+   "exposed30_run": 671,
+   "exposed30_run_prior_to_v7": 664,
+   "fresh30_run": 1,
+   "fresh30_list": 1,
+   "fresh30_unread_by_v7_only": 272,
+   "fresh30_n_az": 1,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.5005925297737122,
+   "n15": 561,
+   "v7_15_used": 329,
+   "exposed15_run": 552,
+   "fresh15_run": 9,
+   "fresh15_list": 9,
+   "fresh15_unread_by_v7_only": 232,
+   "fresh15_n_az": 8
+  },
+  "Changfeng_Cheetah_CFA6473C": {
+   "n30": 416,
+   "v7_test30": 400,
+   "exposed30_run": 416,
+   "exposed30_run_prior_to_v7": 416,
+   "fresh30_run": 0,
+   "fresh30_list": 0,
+   "fresh30_unread_by_v7_only": 16,
+   "fresh30_n_az": 0,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": null,
+   "n15": 325,
+   "v7_15_used": 279,
+   "exposed15_run": 325,
+   "fresh15_run": 0,
+   "fresh15_list": 0,
+   "fresh15_unread_by_v7_only": 46,
+   "fresh15_n_az": 0
+  },
+  "Changlin_8228-5": {
+   "n30": 576,
+   "v7_test30": 400,
+   "exposed30_run": 574,
+   "exposed30_run_prior_to_v7": 571,
+   "fresh30_run": 2,
+   "fresh30_list": 2,
+   "fresh30_unread_by_v7_only": 176,
+   "fresh30_n_az": 2,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.6501549482345581,
+   "n15": 529,
+   "v7_15_used": 328,
+   "exposed15_run": 518,
+   "fresh15_run": 11,
+   "fresh15_list": 11,
+   "fresh15_unread_by_v7_only": 201,
+   "fresh15_n_az": 10
+  },
+  "Chery_Arrizo 5": {
+   "n30": 576,
+   "v7_test30": 400,
+   "exposed30_run": 574,
+   "exposed30_run_prior_to_v7": 574,
+   "fresh30_run": 2,
+   "fresh30_list": 2,
+   "fresh30_unread_by_v7_only": 176,
+   "fresh30_n_az": 2,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.6124420166015625,
+   "n15": 396,
+   "v7_15_used": 298,
+   "exposed15_run": 396,
+   "fresh15_run": 0,
+   "fresh15_list": 0,
+   "fresh15_unread_by_v7_only": 98,
+   "fresh15_n_az": 0
+  },
+  "Chery_qq3": {
+   "n30": 612,
+   "v7_test30": 400,
+   "exposed30_run": 606,
+   "exposed30_run_prior_to_v7": 601,
+   "fresh30_run": 6,
+   "fresh30_list": 6,
+   "fresh30_unread_by_v7_only": 212,
+   "fresh30_n_az": 6,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.5307492613792419,
+   "n15": 546,
+   "v7_15_used": 323,
+   "exposed15_run": 533,
+   "fresh15_run": 13,
+   "fresh15_list": 13,
+   "fresh15_unread_by_v7_only": 223,
+   "fresh15_n_az": 11
+  },
+  "Chevrolet_Blazer_1998": {
+   "n30": 444,
+   "v7_test30": 400,
+   "exposed30_run": 444,
+   "exposed30_run_prior_to_v7": 444,
+   "fresh30_run": 0,
+   "fresh30_list": 0,
+   "fresh30_unread_by_v7_only": 44,
+   "fresh30_n_az": 0,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": null,
+   "n15": 416,
+   "v7_15_used": 300,
+   "exposed15_run": 416,
+   "fresh15_run": 0,
+   "fresh15_list": 0,
+   "fresh15_unread_by_v7_only": 116,
+   "fresh15_n_az": 0
+  },
+  "Dongfeng_Duolika": {
+   "n30": 532,
+   "v7_test30": 400,
+   "exposed30_run": 532,
+   "exposed30_run_prior_to_v7": 528,
+   "fresh30_run": 0,
+   "fresh30_list": 0,
+   "fresh30_unread_by_v7_only": 132,
+   "fresh30_n_az": 0,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": null,
+   "n15": 492,
+   "v7_15_used": 322,
+   "exposed15_run": 487,
+   "fresh15_run": 5,
+   "fresh15_list": 5,
+   "fresh15_unread_by_v7_only": 170,
+   "fresh15_n_az": 5
+  },
+  "Dongfeng_EQ6608LTV": {
+   "n30": 860,
+   "v7_test30": 400,
+   "exposed30_run": 821,
+   "exposed30_run_prior_to_v7": 780,
+   "fresh30_run": 39,
+   "fresh30_list": 39,
+   "fresh30_unread_by_v7_only": 460,
+   "fresh30_n_az": 22,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.6524979472160339,
+   "n15": 793,
+   "v7_15_used": 335,
+   "exposed15_run": 719,
+   "fresh15_run": 74,
+   "fresh15_list": 74,
+   "fresh15_unread_by_v7_only": 458,
+   "fresh15_n_az": 34
+  },
+  "Dongfeng_Forthing_Lingzhi": {
+   "n30": 752,
+   "v7_test30": 400,
+   "exposed30_run": 739,
+   "exposed30_run_prior_to_v7": 718,
+   "fresh30_run": 13,
+   "fresh30_list": 13,
+   "fresh30_unread_by_v7_only": 352,
+   "fresh30_n_az": 11,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.6169474124908447,
+   "n15": 669,
+   "v7_15_used": 338,
+   "exposed15_run": 639,
+   "fresh15_run": 30,
+   "fresh15_list": 30,
+   "fresh15_unread_by_v7_only": 331,
+   "fresh15_n_az": 22
+  },
+  "Dongfeng_Tianjin_DFH2200B": {
+   "n30": 576,
+   "v7_test30": 400,
+   "exposed30_run": 575,
+   "exposed30_run_prior_to_v7": 573,
+   "fresh30_run": 1,
+   "fresh30_list": 1,
+   "fresh30_unread_by_v7_only": 176,
+   "fresh30_n_az": 1,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.6763820052146912,
+   "n15": 532,
+   "v7_15_used": 315,
+   "exposed15_run": 520,
+   "fresh15_run": 12,
+   "fresh15_list": 12,
+   "fresh15_unread_by_v7_only": 217,
+   "fresh15_n_az": 11
+  },
+  "Dongfeng_Tianjin_KR230": {
+   "n30": 576,
+   "v7_test30": 400,
+   "exposed30_run": 576,
+   "exposed30_run_prior_to_v7": 576,
+   "fresh30_run": 0,
+   "fresh30_list": 0,
+   "fresh30_unread_by_v7_only": 176,
+   "fresh30_n_az": 0,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": null,
+   "n15": 564,
+   "v7_15_used": 330,
+   "exposed15_run": 564,
+   "fresh15_run": 0,
+   "fresh15_list": 0,
+   "fresh15_unread_by_v7_only": 234,
+   "fresh15_n_az": 0
+  },
+  "FAW_J6P": {
+   "n30": 576,
+   "v7_test30": 400,
+   "exposed30_run": 576,
+   "exposed30_run_prior_to_v7": 575,
+   "fresh30_run": 0,
+   "fresh30_list": 0,
+   "fresh30_unread_by_v7_only": 176,
+   "fresh30_n_az": 0,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": null,
+   "n15": 536,
+   "v7_15_used": 326,
+   "exposed15_run": 534,
+   "fresh15_run": 2,
+   "fresh15_list": 2,
+   "fresh15_unread_by_v7_only": 210,
+   "fresh15_n_az": 2
+  },
+  "FAW_Jiabao_T51": {
+   "n30": 552,
+   "v7_test30": 400,
+   "exposed30_run": 552,
+   "exposed30_run_prior_to_v7": 546,
+   "fresh30_run": 0,
+   "fresh30_list": 0,
+   "fresh30_unread_by_v7_only": 152,
+   "fresh30_n_az": 0,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": null,
+   "n15": 516,
+   "v7_15_used": 314,
+   "exposed15_run": 507,
+   "fresh15_run": 9,
+   "fresh15_list": 9,
+   "fresh15_unread_by_v7_only": 202,
+   "fresh15_n_az": 8
+  },
+  "Foton_BJ1045V9JB5-54": {
+   "n30": 604,
+   "v7_test30": 400,
+   "exposed30_run": 598,
+   "exposed30_run_prior_to_v7": 592,
+   "fresh30_run": 6,
+   "fresh30_list": 6,
+   "fresh30_unread_by_v7_only": 204,
+   "fresh30_n_az": 6,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.723639965057373,
+   "n15": 610,
+   "v7_15_used": 334,
+   "exposed15_run": 590,
+   "fresh15_run": 20,
+   "fresh15_list": 20,
+   "fresh15_unread_by_v7_only": 276,
+   "fresh15_n_az": 16
+  },
+  "Great_Wall_Voleex_C50": {
+   "n30": 817,
+   "v7_test30": 400,
+   "exposed30_run": 774,
+   "exposed30_run_prior_to_v7": 737,
+   "fresh30_run": 43,
+   "fresh30_list": 43,
+   "fresh30_unread_by_v7_only": 417,
+   "fresh30_n_az": 28,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 1,
+   "fresh30_maxr_exp30_ge_0p90": 1,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.5570780038833618,
+   "n15": 689,
+   "v7_15_used": 345,
+   "exposed15_run": 656,
+   "fresh15_run": 33,
+   "fresh15_list": 33,
+   "fresh15_unread_by_v7_only": 344,
+   "fresh15_n_az": 24
+  },
+  "Great_Wall_poer": {
+   "n30": 768,
+   "v7_test30": 400,
+   "exposed30_run": 745,
+   "exposed30_run_prior_to_v7": 721,
+   "fresh30_run": 23,
+   "fresh30_list": 23,
+   "fresh30_unread_by_v7_only": 368,
+   "fresh30_n_az": 20,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 1,
+   "fresh30_maxr_exp30_ge_0p90": 1,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.6460581421852112,
+   "n15": 567,
+   "v7_15_used": 329,
+   "exposed15_run": 556,
+   "fresh15_run": 11,
+   "fresh15_list": 11,
+   "fresh15_unread_by_v7_only": 238,
+   "fresh15_n_az": 9
+  },
+  "Hawtai_EV160B": {
+   "n30": 768,
+   "v7_test30": 400,
+   "exposed30_run": 748,
+   "exposed30_run_prior_to_v7": 723,
+   "fresh30_run": 20,
+   "fresh30_list": 20,
+   "fresh30_unread_by_v7_only": 368,
+   "fresh30_n_az": 14,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.5750116109848022,
+   "n15": 571,
+   "v7_15_used": 333,
+   "exposed15_run": 554,
+   "fresh15_run": 17,
+   "fresh15_list": 17,
+   "fresh15_unread_by_v7_only": 238,
+   "fresh15_n_az": 16
+  },
+  "Hongqi_CA7180A3E": {
+   "n30": 609,
+   "v7_test30": 400,
+   "exposed30_run": 604,
+   "exposed30_run_prior_to_v7": 596,
+   "fresh30_run": 5,
+   "fresh30_list": 5,
+   "fresh30_unread_by_v7_only": 209,
+   "fresh30_n_az": 5,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.6321080327033997,
+   "n15": 612,
+   "v7_15_used": 335,
+   "exposed15_run": 592,
+   "fresh15_run": 20,
+   "fresh15_list": 20,
+   "fresh15_unread_by_v7_only": 277,
+   "fresh15_n_az": 17
+  },
+  "Hongqi_h5": {
+   "n30": 576,
+   "v7_test30": 400,
+   "exposed30_run": 574,
+   "exposed30_run_prior_to_v7": 569,
+   "fresh30_run": 2,
+   "fresh30_list": 2,
+   "fresh30_unread_by_v7_only": 176,
+   "fresh30_n_az": 2,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.40667539834976196,
+   "n15": 408,
+   "v7_15_used": 296,
+   "exposed15_run": 408,
+   "fresh15_run": 0,
+   "fresh15_list": 0,
+   "fresh15_unread_by_v7_only": 112,
+   "fresh15_n_az": 0
+  },
+  "Huanghai_N1": {
+   "n30": 548,
+   "v7_test30": 400,
+   "exposed30_run": 547,
+   "exposed30_run_prior_to_v7": 547,
+   "fresh30_run": 1,
+   "fresh30_list": 1,
+   "fresh30_unread_by_v7_only": 148,
+   "fresh30_n_az": 1,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.47885453701019287,
+   "n15": 453,
+   "v7_15_used": 311,
+   "exposed15_run": 451,
+   "fresh15_run": 2,
+   "fresh15_list": 2,
+   "fresh15_unread_by_v7_only": 142,
+   "fresh15_n_az": 2
+  },
+  "Hyundai_HLF25_II": {
+   "n30": 568,
+   "v7_test30": 400,
+   "exposed30_run": 568,
+   "exposed30_run_prior_to_v7": 564,
+   "fresh30_run": 0,
+   "fresh30_list": 0,
+   "fresh30_unread_by_v7_only": 168,
+   "fresh30_n_az": 0,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": null,
+   "n15": 547,
+   "v7_15_used": 329,
+   "exposed15_run": 536,
+   "fresh15_run": 11,
+   "fresh15_list": 11,
+   "fresh15_unread_by_v7_only": 218,
+   "fresh15_n_az": 11
+  },
+  "JAC_Junling": {
+   "n30": 652,
+   "v7_test30": 400,
+   "exposed30_run": 642,
+   "exposed30_run_prior_to_v7": 625,
+   "fresh30_run": 10,
+   "fresh30_list": 10,
+   "fresh30_unread_by_v7_only": 252,
+   "fresh30_n_az": 9,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.671910285949707,
+   "n15": 586,
+   "v7_15_used": 329,
+   "exposed15_run": 571,
+   "fresh15_run": 15,
+   "fresh15_list": 15,
+   "fresh15_unread_by_v7_only": 257,
+   "fresh15_n_az": 13
+  },
+  "JINBEI_SY5033XJH": {
+   "n30": 732,
+   "v7_test30": 400,
+   "exposed30_run": 728,
+   "exposed30_run_prior_to_v7": 718,
+   "fresh30_run": 4,
+   "fresh30_list": 4,
+   "fresh30_unread_by_v7_only": 332,
+   "fresh30_n_az": 4,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.4795915484428406,
+   "n15": 671,
+   "v7_15_used": 350,
+   "exposed15_run": 654,
+   "fresh15_run": 17,
+   "fresh15_list": 17,
+   "fresh15_unread_by_v7_only": 321,
+   "fresh15_n_az": 14
+  },
+  "Jeep_Patriot": {
+   "n30": 576,
+   "v7_test30": 400,
+   "exposed30_run": 572,
+   "exposed30_run_prior_to_v7": 568,
+   "fresh30_run": 4,
+   "fresh30_list": 4,
+   "fresh30_unread_by_v7_only": 176,
+   "fresh30_n_az": 4,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.5466840267181396,
+   "n15": 364,
+   "v7_15_used": 292,
+   "exposed15_run": 363,
+   "fresh15_run": 1,
+   "fresh15_list": 1,
+   "fresh15_unread_by_v7_only": 72,
+   "fresh15_n_az": 1
+  },
+  "Lincoln_MKC": {
+   "n30": 536,
+   "v7_test30": 400,
+   "exposed30_run": 536,
+   "exposed30_run_prior_to_v7": 535,
+   "fresh30_run": 0,
+   "fresh30_list": 0,
+   "fresh30_unread_by_v7_only": 136,
+   "fresh30_n_az": 0,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": null,
+   "n15": 560,
+   "v7_15_used": 330,
+   "exposed15_run": 554,
+   "fresh15_run": 6,
+   "fresh15_list": 6,
+   "fresh15_unread_by_v7_only": 230,
+   "fresh15_n_az": 6
+  },
+  "Lveco_Proud_2009": {
+   "n30": 768,
+   "v7_test30": 400,
+   "exposed30_run": 750,
+   "exposed30_run_prior_to_v7": 727,
+   "fresh30_run": 18,
+   "fresh30_list": 18,
+   "fresh30_unread_by_v7_only": 368,
+   "fresh30_n_az": 16,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.6179177761077881,
+   "n15": 722,
+   "v7_15_used": 353,
+   "exposed15_run": 685,
+   "fresh15_run": 37,
+   "fresh15_list": 37,
+   "fresh15_unread_by_v7_only": 369,
+   "fresh15_n_az": 29
+  },
+  "MAXUS_V80": {
+   "n30": 564,
+   "v7_test30": 400,
+   "exposed30_run": 561,
+   "exposed30_run_prior_to_v7": 552,
+   "fresh30_run": 3,
+   "fresh30_list": 3,
+   "fresh30_unread_by_v7_only": 164,
+   "fresh30_n_az": 3,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.5078268647193909,
+   "n15": 612,
+   "v7_15_used": 326,
+   "exposed15_run": 588,
+   "fresh15_run": 24,
+   "fresh15_list": 24,
+   "fresh15_unread_by_v7_only": 286,
+   "fresh15_n_az": 19
+  },
+  "Mitsubishi_Outlander_2003": {
+   "n30": 666,
+   "v7_test30": 400,
+   "exposed30_run": 663,
+   "exposed30_run_prior_to_v7": 661,
+   "fresh30_run": 3,
+   "fresh30_list": 3,
+   "fresh30_unread_by_v7_only": 266,
+   "fresh30_n_az": 3,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.6793167591094971,
+   "n15": 610,
+   "v7_15_used": 335,
+   "exposed15_run": 601,
+   "fresh15_run": 9,
+   "fresh15_list": 9,
+   "fresh15_unread_by_v7_only": 275,
+   "fresh15_n_az": 8
+  },
+  "SDLG_ZL40F": {
+   "n30": 796,
+   "v7_test30": 400,
+   "exposed30_run": 771,
+   "exposed30_run_prior_to_v7": 741,
+   "fresh30_run": 25,
+   "fresh30_list": 25,
+   "fresh30_unread_by_v7_only": 396,
+   "fresh30_n_az": 18,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 2,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.7468708157539368,
+   "n15": 809,
+   "v7_15_used": 347,
+   "exposed15_run": 732,
+   "fresh15_run": 77,
+   "fresh15_list": 77,
+   "fresh15_unread_by_v7_only": 462,
+   "fresh15_n_az": 36
+  },
+  "SHACMAN_DeLong_M3000": {
+   "n30": 429,
+   "v7_test30": 400,
+   "exposed30_run": 429,
+   "exposed30_run_prior_to_v7": 429,
+   "fresh30_run": 0,
+   "fresh30_list": 0,
+   "fresh30_unread_by_v7_only": 29,
+   "fresh30_n_az": 0,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": null,
+   "n15": 424,
+   "v7_15_used": 296,
+   "exposed15_run": 423,
+   "fresh15_run": 1,
+   "fresh15_list": 1,
+   "fresh15_unread_by_v7_only": 128,
+   "fresh15_n_az": 1
+  },
+  "SHACMAN_DeLong_X3000": {
+   "n30": 576,
+   "v7_test30": 400,
+   "exposed30_run": 575,
+   "exposed30_run_prior_to_v7": 575,
+   "fresh30_run": 1,
+   "fresh30_list": 1,
+   "fresh30_unread_by_v7_only": 176,
+   "fresh30_n_az": 1,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.8614567518234253,
+   "n15": 572,
+   "v7_15_used": 328,
+   "exposed15_run": 568,
+   "fresh15_run": 4,
+   "fresh15_list": 4,
+   "fresh15_unread_by_v7_only": 244,
+   "fresh15_n_az": 4
+  },
+  "WAW_Aochi_1800": {
+   "n30": 576,
+   "v7_test30": 400,
+   "exposed30_run": 575,
+   "exposed30_run_prior_to_v7": 571,
+   "fresh30_run": 1,
+   "fresh30_list": 1,
+   "fresh30_unread_by_v7_only": 176,
+   "fresh30_n_az": 1,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.6878330111503601,
+   "n15": 404,
+   "v7_15_used": 301,
+   "exposed15_run": 404,
+   "fresh15_run": 0,
+   "fresh15_list": 0,
+   "fresh15_unread_by_v7_only": 103,
+   "fresh15_n_az": 0
+  },
+  "WAW_Aochi_Hongrui": {
+   "n30": 712,
+   "v7_test30": 400,
+   "exposed30_run": 694,
+   "exposed30_run_prior_to_v7": 666,
+   "fresh30_run": 18,
+   "fresh30_list": 18,
+   "fresh30_unread_by_v7_only": 312,
+   "fresh30_n_az": 11,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 1,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.7155126333236694,
+   "n15": 816,
+   "v7_15_used": 354,
+   "exposed15_run": 753,
+   "fresh15_run": 63,
+   "fresh15_list": 63,
+   "fresh15_unread_by_v7_only": 462,
+   "fresh15_n_az": 30
+  },
+  "Wuling_Rongguang_V": {
+   "n30": 576,
+   "v7_test30": 400,
+   "exposed30_run": 576,
+   "exposed30_run_prior_to_v7": 576,
+   "fresh30_run": 0,
+   "fresh30_list": 0,
+   "fresh30_unread_by_v7_only": 176,
+   "fresh30_n_az": 0,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": null,
+   "n15": 498,
+   "v7_15_used": 321,
+   "exposed15_run": 497,
+   "fresh15_run": 1,
+   "fresh15_list": 1,
+   "fresh15_unread_by_v7_only": 177,
+   "fresh15_n_az": 1
+  },
+  "Yangzi_YZK6590XCA": {
+   "n30": 576,
+   "v7_test30": 400,
+   "exposed30_run": 573,
+   "exposed30_run_prior_to_v7": 570,
+   "fresh30_run": 3,
+   "fresh30_list": 3,
+   "fresh30_unread_by_v7_only": 176,
+   "fresh30_n_az": 3,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.6108731627464294,
+   "n15": 620,
+   "v7_15_used": 335,
+   "exposed15_run": 599,
+   "fresh15_run": 21,
+   "fresh15_list": 21,
+   "fresh15_unread_by_v7_only": 285,
+   "fresh15_n_az": 19
+  },
+  "Yutong_ZK6120HY1": {
+   "n30": 576,
+   "v7_test30": 400,
+   "exposed30_run": 575,
+   "exposed30_run_prior_to_v7": 571,
+   "fresh30_run": 1,
+   "fresh30_list": 1,
+   "fresh30_unread_by_v7_only": 176,
+   "fresh30_n_az": 1,
+   "fresh30_az_not_in_exposed30": 0,
+   "fresh30_maxr_exp30_ge_0p95": 0,
+   "fresh30_maxr_exp30_ge_0p90": 0,
+   "fresh30_maxr_exp15_ge_0p95": 0,
+   "fresh30_maxr_exp30_median": 0.7702529430389404,
+   "n15": 660,
+   "v7_15_used": 339,
+   "exposed15_run": 625,
+   "fresh15_run": 35,
+   "fresh15_list": 35,
+   "fresh15_unread_by_v7_only": 321,
+   "fresh15_n_az": 28
+  }
+ },
+ "totals": {
+  "n30": 24872,
+  "v7_test30": 16000,
+  "exposed30_run": 24566,
+  "exposed30_run_prior_to_v7": 24184,
+  "fresh30_run": 306,
+  "fresh30_list": 306,
+  "fresh30_unread_by_v7_only": 8872,
+  "fresh30_n_az": 232,
+  "fresh30_az_not_in_exposed30": 0,
+  "fresh30_maxr_exp30_ge_0p95": 2,
+  "fresh30_maxr_exp30_ge_0p90": 6,
+  "fresh30_maxr_exp15_ge_0p95": 0,
+  "n15": 22520,
+  "v7_15_used": 12988,
+  "exposed15_run": 21873,
+  "fresh15_run": 647,
+  "fresh15_list": 647,
+  "fresh15_unread_by_v7_only": 9532,
+  "fresh15_n_az": 456
+ },
+ "min_over_types": {
+  "n30": 416,
+  "v7_test30": 400,
+  "exposed30_run": 416,
+  "exposed30_run_prior_to_v7": 416,
+  "fresh30_run": 0,
+  "fresh30_list": 0,
+  "fresh30_unread_by_v7_only": 16,
+  "fresh30_n_az": 0,
+  "fresh30_az_not_in_exposed30": 0,
+  "fresh30_maxr_exp30_ge_0p95": 0,
+  "fresh30_maxr_exp30_ge_0p90": 0,
+  "fresh30_maxr_exp15_ge_0p95": 0,
+  "n15": 325,
+  "v7_15_used": 279,
+  "exposed15_run": 325,
+  "fresh15_run": 0,
+  "fresh15_list": 0,
+  "fresh15_unread_by_v7_only": 46,
+  "fresh15_n_az": 0
+ },
+ "median_over_types": {
+  "n30": 576.0,
+  "v7_test30": 400.0,
+  "exposed30_run": 575.5,
+  "exposed30_run_prior_to_v7": 575.0,
+  "fresh30_run": 2.0,
+  "fresh30_list": 2.0,
+  "fresh30_unread_by_v7_only": 176.0,
+  "fresh30_n_az": 2.0,
+  "fresh30_az_not_in_exposed30": 0.0,
+  "fresh30_maxr_exp30_ge_0p95": 0.0,
+  "fresh30_maxr_exp30_ge_0p90": 0.0,
+  "fresh30_maxr_exp15_ge_0p95": 0.0,
+  "n15": 562.5,
+  "v7_15_used": 329.0,
+  "exposed15_run": 554.0,
+  "fresh15_run": 11.0,
+  "fresh15_list": 11.0,
+  "fresh15_unread_by_v7_only": 233.0,
+  "fresh15_n_az": 9.5
+ },
+ "wall_s": 6.5
+}

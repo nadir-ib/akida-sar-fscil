@@ -1,0 +1,38 @@
+{
+ "script": "fscil_chip_v7.py",
+ "script_sha": "c66c239b6f721d0da8047864800a29a8d5d3a3e744f90c09db464894e3dd9aee",
+ "argv": [
+  "data/f_clite.npz",
+  "--arm",
+  "F",
+  "--repeats",
+  "3",
+  "--out-dir",
+  "/home/arduino/radar/r2_out"
+ ],
+ "versions": {
+  "akida": "2.19.3",
+  "cnn2snn": null,
+  "tensorflow": null,
+  "numpy": "2.5.4",
+  "scipy": null,
+  "scikit-learn": null
+ },
+ "wall_s": 230.46,
+ "loadavg": [
+  1.642578125,
+  1.36376953125,
+  0.7548828125
+ ],
+ "cpu_affinity": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "freeze_sha256": null
+}

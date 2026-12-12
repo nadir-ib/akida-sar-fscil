@@ -1,0 +1,24 @@
+{
+ "script": "exp/v7_feasibility/f7_extract_crash.py",
+ "script_sha": "d007839cfa8718b33e45981b992c487461922efbea3959c85c6be661087723c3",
+ "argv": [
+  "exp/v7_feasibility/f7_extract_crash.py",
+  "20",
+  "--avoid-cpus",
+  "4,5"
+ ],
+ "versions": {
+  "akida": "2.19.3",
+  "cnn2snn": "2.19.3",
+  "tensorflow": "2.19.1",
+  "numpy": "2.1.3",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.0"
+ },
+ "wall_s": 0.0,
+ "loadavg": [
+  1.1279296875,
+  1.2578125,
+  2.115234375
+ ]
+}

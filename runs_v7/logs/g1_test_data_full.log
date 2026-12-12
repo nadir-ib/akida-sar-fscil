@@ -1,0 +1,22 @@
+PASS  U14 manifests: real root twice byte-identical; no .tif and no test XML opened; injected twins raise  (4.5s)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1791473074.348957 1728825 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1791473074.351476 1728825 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1791473074.357693 1728825 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473074.357702 1728825 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473074.357703 1728825 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473074.357703 1728825 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+PASS  U15 chunked uint8 prep: images and logits identical to the V6 float32 prep path (64 synthetic images)  (3.5s)
+PASS  S-1 pipeline on a synthetic tree: counts/order equal the manifest; a 1-byte manifest change aborts; pixel twin aborts  (24.4s)
+PASS  S-2 two 1-epoch fine-tunes on 1,120 synthetic images complete; trunk SHA match recorded (not a gate); R12 no re-run  (43.0s)
+PASS  A12 pilot mode: only s/epoch, epochs, peak RSS (+context) written, nothing accuracy-like, no backbone saved  (13.1s)
+PASS  A12 post-freeze guard: a backbone older than the freeze file fails, newer passes  (0.0s)
+PASS  S-3 extraction on a small synthetic fold through the real chip: occ grid, choose, full features, continuous; shapes, binary, passes  (144.0s)
+PASS  extract part checkpoint: reused when the key matches, recomputed otherwise  (0.0s)
+PASS  A11.7 choose: all 5 grid files required; closest to 0.17; tie -> smaller ceiling  (0.0s)
+PASS  T-P1 real root before the freeze: test_30/test_45 loads raise, the pipeline exits != 0, zero images opened  (2.2s)
+PASS  pool overlap (names only): per-role counts sum to manifest sizes; no earlier manifest lists a test_45 file  (2.6s)
+PASS  static: no print of an accuracy-like quantity in the G1 data scripts  (0.0s)
+PASS  S-6 joint reference on the synthetic tree (1 epoch, real chip): completes; slices partition the 40 classes  (2416.1s)
+13/13 passed

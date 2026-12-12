@@ -1,0 +1,420 @@
+{
+ "folds": {
+  "0": {
+   "heads": {
+    "teen": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "slda": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "fecam": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "ridge": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "logreg": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "fecam_cont": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    }
+   }
+  },
+  "1": {
+   "heads": {
+    "teen": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "slda": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "fecam": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "ridge": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "logreg": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "fecam_cont": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    }
+   }
+  },
+  "2": {
+   "heads": {
+    "teen": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "slda": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "fecam": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "ridge": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "logreg": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "fecam_cont": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    }
+   }
+  },
+  "3": {
+   "heads": {
+    "teen": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "slda": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "fecam": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "ridge": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "logreg": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "fecam_cont": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    }
+   }
+  },
+  "4": {
+   "heads": {
+    "teen": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "slda": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "fecam": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "ridge": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "logreg": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "fecam_cont": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    }
+   }
+  },
+  "5": {
+   "heads": {
+    "teen": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "slda": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "fecam": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "ridge": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "logreg": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "fecam_cont": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    }
+   }
+  },
+  "6": {
+   "heads": {
+    "teen": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "slda": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "fecam": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "ridge": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "logreg": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "fecam_cont": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    }
+   }
+  },
+  "7": {
+   "heads": {
+    "teen": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "slda": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "fecam": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "ridge": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "logreg": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    },
+    "fecam_cont": {
+     "p31_au_choice": 1.0,
+     "v7_chosen": 1.0,
+     "p34b_ha_choice": 2.0,
+     "p34b_au_choice": 1.0,
+     "p34b_ha_choice_on_edge": false,
+     "p34b_au_choice_on_edge": true
+    }
+   }
+  }
+ }
+}

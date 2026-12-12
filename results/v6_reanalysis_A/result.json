@@ -1,0 +1,1324 @@
+{
+ "what": "Reanalysis A (FROZEN_PROTOCOL_V7 \u00a718): host-side V6 numbers re-computed under taskset -c 0-3,6-31",
+ "date": "2026-10-22",
+ "python": "/home/umut/DEV/neuromorphic/venv/bin/python (akida 2.19.3, cnn2snn 2.19.3, tensorflow 2.19.1, numpy 2.1.3; same packages as V6, installed 10 Sep 2026)",
+ "affinity": "every python process launched under taskset -c 0-3,6-31; CUDA_VISIBLE_DEVICES=-1; no akida device, no ak.map",
+ "A_data_arrays": {
+  "tolerance": "bit-exact (np.array_equal on every array; manifest file lists identical)",
+  "runs": {
+   "EOC_f0": true,
+   "EOC_f1": true,
+   "EOC_f2": true,
+   "EOC_f3": true,
+   "EOC_f4": true,
+   "EOC_f5": true,
+   "EOC_f6": true,
+   "EOC_f7": true,
+   "MSTAR_fscil": true,
+   "SOC_f0": true,
+   "SOC_f1": true,
+   "SOC_f2": true,
+   "SOC_f3": true,
+   "SOC_f4": true,
+   "SOC_f5": true,
+   "SOC_f6": true,
+   "SOC_f7": true
+  },
+  "n_runs": 17,
+  "n_pass": 17
+ },
+ "B_features": {
+  "tolerance": "bit-exact on every saved array (Ftr, Fnp, Fte, Fnp_aug, labels) and exact float equality of the 12 C-lite occupancy values per run",
+  "backend": "Akida software backend (V6 used the AKD1000 chip for this forward pass); identical code otherwise",
+  "runs": {
+   "EOC_f0": {
+    "all_equal": true,
+    "files": {
+     "f_b1_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "Fnp_aug": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b1_1.0": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b0_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     }
+    },
+    "occupancy_equal": true,
+    "seconds": 106
+   },
+   "EOC_f1": {
+    "all_equal": true,
+    "files": {
+     "f_b1_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "Fnp_aug": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b1_1.0": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b0_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     }
+    },
+    "occupancy_equal": true,
+    "seconds": 115
+   },
+   "EOC_f2": {
+    "all_equal": true,
+    "files": {
+     "f_b1_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "Fnp_aug": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b1_1.0": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b0_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     }
+    },
+    "occupancy_equal": true,
+    "seconds": 137
+   },
+   "EOC_f3": {
+    "all_equal": true,
+    "files": {
+     "f_b1_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "Fnp_aug": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b1_1.0": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b0_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     }
+    },
+    "occupancy_equal": true,
+    "seconds": 105
+   },
+   "EOC_f4": {
+    "all_equal": true,
+    "files": {
+     "f_b1_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "Fnp_aug": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b1_1.0": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b0_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     }
+    },
+    "occupancy_equal": true,
+    "seconds": 117
+   },
+   "EOC_f5": {
+    "all_equal": true,
+    "files": {
+     "f_b1_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "Fnp_aug": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b1_1.0": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b0_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     }
+    },
+    "occupancy_equal": true,
+    "seconds": 107
+   },
+   "EOC_f6": {
+    "all_equal": true,
+    "files": {
+     "f_b1_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "Fnp_aug": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b1_1.0": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b0_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     }
+    },
+    "occupancy_equal": true,
+    "seconds": 107
+   },
+   "EOC_f7": {
+    "all_equal": true,
+    "files": {
+     "f_b1_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "Fnp_aug": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b1_1.0": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b0_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     }
+    },
+    "occupancy_equal": true,
+    "seconds": 138
+   },
+   "MSTAR_fscil": {
+    "all_equal": true,
+    "files": {
+     "f_b1_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "Fnp_aug": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b1_1.0": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b0_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     }
+    },
+    "occupancy_equal": true,
+    "seconds": 112
+   },
+   "SOC_f0": {
+    "all_equal": true,
+    "files": {
+     "f_b1_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "Fnp_aug": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b1_1.0": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b0_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     }
+    },
+    "occupancy_equal": true,
+    "seconds": 108
+   },
+   "SOC_f1": {
+    "all_equal": true,
+    "files": {
+     "f_b1_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "Fnp_aug": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b1_1.0": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b0_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     }
+    },
+    "occupancy_equal": true,
+    "seconds": 122
+   },
+   "SOC_f2": {
+    "all_equal": true,
+    "files": {
+     "f_b1_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "Fnp_aug": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b1_1.0": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b0_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     }
+    },
+    "occupancy_equal": true,
+    "seconds": 140
+   },
+   "SOC_f3": {
+    "all_equal": true,
+    "files": {
+     "f_b1_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "Fnp_aug": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b1_1.0": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b0_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     }
+    },
+    "occupancy_equal": true,
+    "seconds": 130
+   },
+   "SOC_f4": {
+    "all_equal": true,
+    "files": {
+     "f_b1_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "Fnp_aug": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b1_1.0": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b0_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     }
+    },
+    "occupancy_equal": true,
+    "seconds": 107
+   },
+   "SOC_f5": {
+    "all_equal": true,
+    "files": {
+     "f_b1_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "Fnp_aug": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b1_1.0": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b0_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     }
+    },
+    "occupancy_equal": true,
+    "seconds": 107
+   },
+   "SOC_f6": {
+    "all_equal": true,
+    "files": {
+     "f_b1_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "Fnp_aug": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b1_1.0": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b0_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     }
+    },
+    "occupancy_equal": true,
+    "seconds": 109
+   },
+   "SOC_f7": {
+    "all_equal": true,
+    "files": {
+     "f_b1_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "Fnp_aug": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b1_1.0": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     },
+     "f_b0_clite": {
+      "all_equal": true,
+      "n_diff": {
+       "Ftr": 0,
+       "Fnp": 0,
+       "Fte": 0,
+       "ytr": 0,
+       "ynp": 0,
+       "yte": 0
+      }
+     }
+    },
+    "occupancy_equal": true,
+    "seconds": 114
+   }
+  },
+  "n_runs": 17,
+  "n_pass": 17
+ },
+ "C_host_heads": {
+  "tolerance": "exact equality of every leaf of the JSON (all per-repeat, per-session values and summaries)",
+  "files": {
+   "EOC_f0/host": {
+    "leaves": 1118,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "preedit",
+    "pass_": true
+   },
+   "EOC_f0/host_aug": {
+    "leaves": 1118,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "preedit",
+    "pass_": true
+   },
+   "EOC_f0/host_w30": {
+    "leaves": 245,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f1/host": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f1/host_aug": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f1/host_w30": {
+    "leaves": 245,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f2/host": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f2/host_aug": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f2/host_w30": {
+    "leaves": 245,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f3/host": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f3/host_aug": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f3/host_w30": {
+    "leaves": 245,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f4/host": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f4/host_aug": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f4/host_w30": {
+    "leaves": 245,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f5/host": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f5/host_aug": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f5/host_w30": {
+    "leaves": 245,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f6/host": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f6/host_aug": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f6/host_w30": {
+    "leaves": 245,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f7/host": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f7/host_aug": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "EOC_f7/host_w30": {
+    "leaves": 245,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "MSTAR_fscil/host": {
+    "leaves": 1240,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "MSTAR_fscil/host_aug": {
+    "leaves": 1240,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f0/host": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f0/host_aug": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f0/host_w30": {
+    "leaves": 245,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f1/host": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f1/host_aug": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f1/host_w30": {
+    "leaves": 245,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f2/host": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f2/host_aug": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f2/host_w30": {
+    "leaves": 245,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f3/host": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f3/host_aug": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f3/host_w30": {
+    "leaves": 245,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f4/host": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f4/host_aug": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f4/host_w30": {
+    "leaves": 245,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f5/host": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f5/host_aug": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f5/host_w30": {
+    "leaves": 245,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f6/host": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f6/host_aug": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f6/host_w30": {
+    "leaves": 245,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f7/host": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f7/host_aug": {
+    "leaves": 1198,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   },
+   "SOC_f7/host_w30": {
+    "leaves": 245,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": 0,
+    "code": "v6",
+    "pass_": true
+   }
+  },
+  "n_files": 50,
+  "n_pass": 50
+ },
+ "D_aggregates": {
+  "tolerance": "exact equality of every leaf; chip JSONs are the saved V6 files, host JSONs the re-computed ones",
+  "files": {
+   "summary_EOC.json": {
+    "leaves": 427,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": [],
+    "pass_": true
+   },
+   "summary_SOC.json": {
+    "leaves": 427,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": [],
+    "pass_": true
+   },
+   "mstar.json": {
+    "leaves": 317,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "struct": [],
+    "pass_": true
+   },
+   "host_w30_summary.json": {
+    "leaves": 256,
+    "n_diff": 0,
+    "max_abs": 0.0,
+    "pass_": true
+   }
+  }
+ },
+ "E_forking_path_retention": {
+  "tolerance": "|recomputed - quoted| <= 0.005 for 2-decimal quotes (FROZEN_PROTOCOL_V7 \u00a718), <= 0.0005 for 3-decimal quotes (arena/synthesis/VERIFY.md B1); recomputed host input must equal saved host input exactly",
+  "values": {
+   "K5_c10": {
+    "recomputed": 0.5828,
+    "from_saved_files": 0.5828,
+    "quoted_V7_s18": 0.58,
+    "quoted_VERIFY_md": 0.583,
+    "pass_": true,
+    "chip_input": "F.json new-class accuracy: unseeded, unpinned chip run, not re-verifiable (arithmetic re-checked only)"
+   },
+   "K5_c2.5": {
+    "recomputed": 0.8004,
+    "from_saved_files": 0.8004,
+    "quoted_V7_s18": 0.8,
+    "quoted_VERIFY_md": null,
+    "pass_": true,
+    "chip_input": "F.json new-class accuracy: unseeded, unpinned chip run, not re-verifiable (arithmetic re-checked only)"
+   },
+   "K5_c0": {
+    "recomputed": 0.83,
+    "from_saved_files": 0.83,
+    "quoted_V7_s18": 0.83,
+    "quoted_VERIFY_md": null,
+    "pass_": true,
+    "chip_input": "F.json new-class accuracy: unseeded, unpinned chip run, not re-verifiable (arithmetic re-checked only)"
+   },
+   "meanK5_10_c10": {
+    "recomputed": 0.7352,
+    "from_saved_files": 0.7352,
+    "quoted_V7_s18": 0.74,
+    "quoted_VERIFY_md": 0.735,
+    "pass_": true,
+    "chip_input": "F.json new-class accuracy: unseeded, unpinned chip run, not re-verifiable (arithmetic re-checked only)"
+   },
+   "meanK1_5_10_c10": {
+    "recomputed": 0.4594,
+    "from_saved_files": 0.4594,
+    "quoted_V7_s18": 0.46,
+    "quoted_VERIFY_md": 0.459,
+    "pass_": true,
+    "chip_input": "F.json new-class accuracy: unseeded, unpinned chip run, not re-verifiable (arithmetic re-checked only)"
+   },
+   "K10_c10": {
+    "recomputed": 0.8388,
+    "from_saved_files": 0.8388,
+    "quoted_V7_s18": 0.84,
+    "quoted_VERIFY_md": 0.839,
+    "pass_": true,
+    "chip_input": "F.json new-class accuracy: unseeded, unpinned chip run, not re-verifiable (arithmetic re-checked only)"
+   }
+  },
+  "detail": {
+   "saved_host": {
+    "K5_c10": {
+     "theta": 0.5827971646673936,
+     "chip_new_mean": 14.0081875,
+     "host_ncm_aug_new_mean": 16.8775
+    },
+    "K5_c2.5": {
+     "theta": 0.8004303599374021,
+     "chip_new_mean": 14.0081875,
+     "host_ncm_aug_new_mean": 16.8775
+    },
+    "K5_c0": {
+     "theta": 0.8299918530588061,
+     "chip_new_mean": 14.0081875,
+     "host_ncm_aug_new_mean": 16.8775
+    },
+    "K10_c10": {
+     "theta": 0.838792037586548,
+     "chip_new_mean": 18.4801875,
+     "host_ncm_aug_new_mean": 20.11
+    },
+    "meanK5_10_c10": {
+     "theta": 0.7351508462104488,
+     "chip_new_mean": 16.2441875,
+     "host_ncm_aug_new_mean": 18.49375
+    },
+    "meanK1_5_10_c10": {
+     "theta": 0.45937594553706496,
+     "chip_new_mean": 12.530395833333333,
+     "host_ncm_aug_new_mean": 15.508333333333333
+    }
+   },
+   "recomputed_host": {
+    "K5_c10": {
+     "theta": 0.5827971646673936,
+     "chip_new_mean": 14.0081875,
+     "host_ncm_aug_new_mean": 16.8775
+    },
+    "K5_c2.5": {
+     "theta": 0.8004303599374021,
+     "chip_new_mean": 14.0081875,
+     "host_ncm_aug_new_mean": 16.8775
+    },
+    "K5_c0": {
+     "theta": 0.8299918530588061,
+     "chip_new_mean": 14.0081875,
+     "host_ncm_aug_new_mean": 16.8775
+    },
+    "K10_c10": {
+     "theta": 0.838792037586548,
+     "chip_new_mean": 18.4801875,
+     "host_ncm_aug_new_mean": 20.11
+    },
+    "meanK5_10_c10": {
+     "theta": 0.7351508462104488,
+     "chip_new_mean": 16.2441875,
+     "host_ncm_aug_new_mean": 18.49375
+    },
+    "meanK1_5_10_c10": {
+     "theta": 0.45937594553706496,
+     "chip_new_mean": 12.530395833333333,
+     "host_ncm_aug_new_mean": 15.508333333333333
+    }
+   }
+  }
+ },
+ "F_chip_arithmetic": {
+  "note": "arm F new-class accuracy recomputed from saved chip scores (F_preds.npz); argmax exact, tie_random within 4 Monte Carlo SE of its exact expectation; checks arithmetic only, the chip scores are unseeded/unpinned/not re-verifiable",
+  "summary": {
+   "n": 160,
+   "argmax_equal": 160,
+   "tie_within_4se": 160,
+   "max_abs_tie_dev": 0.0009916666666666685
+  }
+ },
+ "code_sha256_16": {
+  "exp/atrnet_pipeline_v6.py": "8b227017b88b9793",
+  "exp/extract_features_v6.py": "be6096dafd57307e",
+  "exp/host_baselines.py": "92743d4bf6f1cc7c",
+  "exp/mstar_aggregate.py": "18c2f152564e56e1",
+  "exp/mstar_data.py": "58dcef6c63d7bf92",
+  "exp/novel_data.py": "de202250bafd2e06",
+  "exp/reanalysis_A/build_result.py": "076bfd9b4c4744ad",
+  "exp/reanalysis_A/chip_arith_check.py": "12dba825cffa2414",
+  "exp/reanalysis_A/compare_arrays.py": "1e59d429e2fe0621",
+  "exp/reanalysis_A/host_baselines_preedit.py": "394faaa7a7498197",
+  "exp/reanalysis_A/host_baselines_v6.py": "2c098aaf18becd61",
+  "exp/reanalysis_A/jsondiff.py": "c6a93edd8a436ca1",
+  "exp/reanalysis_A/mstar_aggregate_ra.py": "179f33aae24ec999",
+  "exp/reanalysis_A/probe_sw_backend.py": "7fa4dc9246371cb2",
+  "exp/reanalysis_A/reextract_features.py": "bf7c3b9185aea6de",
+  "exp/reanalysis_A/retention_v6.py": "eb4bca9b836d4cba",
+  "exp/reanalysis_A/run_all.sh": "b661954630ac0b10",
+  "exp/reanalysis_A/v6_aggregate_ra.py": "eb464381caa6b34b",
+  "exp/v6_aggregate.py": "27c31786fe2e21c4"
+ },
+ "overall_pass": true
+}

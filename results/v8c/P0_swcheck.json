@@ -1,0 +1,95 @@
+{
+ "check": "P0: software backend vs saved V7 AKD1500 features, 15-degree rows only",
+ "n_per_fold": 1000,
+ "folds": {
+  "0": {
+   "ceil": 0.5,
+   "n_train": 800,
+   "n_val": 200,
+   "n_rows_differing": 0,
+   "n_bits_differing": 0,
+   "PASS": true,
+   "ms_per_img_sw": 19.35,
+   "wall_s": 30.1,
+   "model_sha256": "ce9322f5987d899d1feb9714560abfd9dec9f712ba05cf0667e836baae3a2f0a"
+  },
+  "1": {
+   "ceil": 0.75,
+   "n_train": 800,
+   "n_val": 200,
+   "n_rows_differing": 0,
+   "n_bits_differing": 0,
+   "PASS": true,
+   "ms_per_img_sw": 24.8,
+   "wall_s": 41.2,
+   "model_sha256": "9a61c46dd6d8cdf08bfbeaad830e17f6082431e4510ccfa6ed2276a327b8746b"
+  },
+  "2": {
+   "ceil": 0.75,
+   "n_train": 800,
+   "n_val": 200,
+   "n_rows_differing": 0,
+   "n_bits_differing": 0,
+   "PASS": true,
+   "ms_per_img_sw": 18.75,
+   "wall_s": 27.2,
+   "model_sha256": "922ac5a7e40e320b29b859d64dfbfd68ed30a5a77913207b05414b93acf4fcda"
+  },
+  "3": {
+   "ceil": 0.75,
+   "n_train": 800,
+   "n_val": 200,
+   "n_rows_differing": 0,
+   "n_bits_differing": 0,
+   "PASS": true,
+   "ms_per_img_sw": 18.11,
+   "wall_s": 25.6,
+   "model_sha256": "649876052c7fa818c87edf25556d3762fc284bdf448c06b3d2fb86e4f58a0f7c"
+  },
+  "4": {
+   "ceil": 0.75,
+   "n_train": 800,
+   "n_val": 200,
+   "n_rows_differing": 0,
+   "n_bits_differing": 0,
+   "PASS": true,
+   "ms_per_img_sw": 18.38,
+   "wall_s": 25.6,
+   "model_sha256": "01f1dd10664171a2e8cdf31ebee4ff38661c93c07d142b29f7d93c50beb1064a"
+  },
+  "5": {
+   "ceil": 0.75,
+   "n_train": 800,
+   "n_val": 200,
+   "n_rows_differing": 0,
+   "n_bits_differing": 0,
+   "PASS": true,
+   "ms_per_img_sw": 18.8,
+   "wall_s": 26.9,
+   "model_sha256": "41146fc46322f9005ded1d88491f23d78f94c40cfdfe3b98f7bf82552c1af365"
+  },
+  "6": {
+   "ceil": 0.75,
+   "n_train": 800,
+   "n_val": 200,
+   "n_rows_differing": 0,
+   "n_bits_differing": 0,
+   "PASS": true,
+   "ms_per_img_sw": 25.78,
+   "wall_s": 34.2,
+   "model_sha256": "ef866bdb3e16b2bdcf198a437b2cea01582c61b501e364f36695a5fe15d3bc0e"
+  },
+  "7": {
+   "ceil": 0.75,
+   "n_train": 800,
+   "n_val": 200,
+   "n_rows_differing": 0,
+   "n_bits_differing": 0,
+   "PASS": true,
+   "ms_per_img_sw": 20.73,
+   "wall_s": 36.4,
+   "model_sha256": "fe0c6900849b13577b7e26492b3294679e9f5c79130d7136e454eff9221d082d"
+  }
+ },
+ "PASS": true
+}

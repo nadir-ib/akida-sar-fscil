@@ -1,0 +1,22 @@
+selftest: frontier == brute-force offset on 30 tie-rich weighted matrices; AUSUC perfect=100.0000 all-tied=0.2857
+selftest: corrected t and Holm known answers OK
+EOC_f0_s0 matrices 540
+EOC_f0_s1 matrices 540
+EOC_f1_s0 matrices 540
+EOC_f1_s1 matrices 540
+EOC_f2_s0 matrices 540
+EOC_f2_s1 matrices 540
+EOC_f3_s0 matrices 540
+EOC_f3_s1 matrices 540
+EOC_f4_s0 matrices 540
+EOC_f4_s1 matrices 540
+EOC_f5_s0 matrices 540
+EOC_f5_s1 matrices 540
+EOC_f6_s0 matrices 540
+EOC_f6_s1 matrices 540
+EOC_f7_s0 matrices 540
+EOC_f7_s1 matrices 540
+H6 {'mean': -8.169825322429844, 'lo': -12.165156454662512, 'hi': -4.174494190197177, 'p_less': 0.0009439790155404518, 'n_neg': 8, 'holm_rejected': True}
+H1 {'mean': -1.9914212461873468, 'lo': -2.7931969749362704, 'hi': -1.1896455174384233, 'p_less': 0.00030798101935116003, 'n_neg': 8, 'holm_rejected': True}
+H3 {'mean': -4.042556878692471, 'lo': -6.6137762055377785, 'hi': -1.471337551847164, 'p_less': 0.003739129245357867, 'n_neg': 8, 'holm_rejected': True}
+H5 {'gate_LB': 7.933850409065479, 'gate_holds': True, 'theta_new': {'kind': 'bounded', 'LB': 0.8528223971704576, 'UB': 1.028289444833372, 'est': np.float64(0.9102772164194819)}, 'theta_HA': {'kind': 'bounded', 'LB': 0.8851785009123688, 'UB': 1.0115590654890505, 'est': np.float64(0.9331248172278469)}, 'region': 'A'}

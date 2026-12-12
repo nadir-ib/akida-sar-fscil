@@ -1,0 +1,26 @@
+{
+ "theta=0.6 rho_true=0.0": {
+  "coverage_rho0_0125": 0.991,
+  "coverage_rho0_0": 0.96,
+  "n_unbounded": 0,
+  "n_redrawn": 7
+ },
+ "theta=0.6 rho_true=0.125": {
+  "coverage_rho0_0125": 0.95,
+  "coverage_rho0_0": 0.873,
+  "n_unbounded": 1,
+  "n_redrawn": 3
+ },
+ "theta=1.0 rho_true=0.0": {
+  "coverage_rho0_0125": 0.987,
+  "coverage_rho0_0": 0.937,
+  "n_unbounded": 0,
+  "n_redrawn": 6
+ },
+ "theta=1.0 rho_true=0.125": {
+  "coverage_rho0_0125": 0.955,
+  "coverage_rho0_0": 0.872,
+  "n_unbounded": 0,
+  "n_redrawn": 4
+ }
+}

@@ -1,0 +1,60 @@
+
+### 2026-10-15 11:31:46 arrays try 1: taskset -c 0-3,6-31 timeout 14400 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/atrnet_pipeline_v7.py 3
+[EOC_f3] arrays written: Xtr 5600 Xva 1400 Xnp 1000 Xte 16000 Xte45 16000
+
+### 2026-10-15 11:32:10 finetune try 1: taskset -c 0-3,6-31 timeout 28800 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/pt_finetune_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f3 --require-freeze
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1792053131.536349 2986613 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1792053131.539001 2986613 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1792053131.545597 2986613 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792053131.545607 2986613 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792053131.545608 2986613 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792053131.545609 2986613 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+epoch 1 79s
+epoch 2 76s
+epoch 3 76s
+epoch 4 76s
+epoch 5 75s
+epoch 6 76s
+epoch 7 76s
+epoch 8 75s
+epoch 9 76s
+epoch 10 76s
+epoch 11 75s
+epoch 12 99s
+epoch 13 132s
+epoch 14 102s
+epoch 15 91s
+epoch 16 106s
+epoch 17 107s
+epoch 18 106s
+epoch 19 98s
+epoch 20 106s
+epoch 21 106s
+epoch 22 97s
+epoch 23 107s
+epoch 24 106s
+epoch 25 103s
+epoch 26 105s
+epoch 27 92s
+epoch 28 75s
+epoch 29 80s
+epoch 30 80s
+epoch 31 80s
+epoch 32 81s
+epoch 33 80s
+epoch 34 80s
+epoch 35 80s
+epoch 36 80s
+epoch 37 81s
+epoch 38 80s
+epoch 39 80s
+epoch 40 80s
+epoch 41 80s
+epoch 42 80s
+epoch 43 80s
+/home/umut/DEV/neuromorphic/venv/lib/python3.12/site-packages/tf_keras/src/engine/training.py:3098: UserWarning: You are saving your model as an HDF5 file via `model.save()`. This file format is considered legacy. We recommend using instead the native TF-Keras format, e.g. `model.save('my_model.keras')`.
+  saving_api.save_model(
+WARNING:tensorflow:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+[EOC_f3] B1ft saved: 43 epochs

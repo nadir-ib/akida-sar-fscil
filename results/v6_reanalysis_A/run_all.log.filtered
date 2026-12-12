@@ -1,0 +1,89 @@
+START 2026-10-22T23:07:56+03:00 affinity: 
+pid 2068740's current affinity list: 0-3,6-31
+runs_v6/atr/EOC_f0 ALL_EQUAL True config_equal True
+runs_v6/atr/EOC_f1 ALL_EQUAL True config_equal True
+runs_v6/atr/EOC_f2 ALL_EQUAL True config_equal True
+runs_v6/atr/EOC_f3 ALL_EQUAL True config_equal True
+runs_v6/atr/EOC_f4 ALL_EQUAL True config_equal True
+runs_v6/atr/EOC_f5 ALL_EQUAL True config_equal True
+runs_v6/atr/EOC_f6 ALL_EQUAL True config_equal True
+runs_v6/atr/EOC_f7 ALL_EQUAL True config_equal True
+runs_v6/mstar/MSTAR_fscil ALL_EQUAL True config_equal True
+runs_v6/atr/SOC_f0 ALL_EQUAL True config_equal True
+runs_v6/atr/SOC_f1 ALL_EQUAL True config_equal True
+runs_v6/atr/SOC_f2 ALL_EQUAL True config_equal True
+runs_v6/atr/SOC_f3 ALL_EQUAL True config_equal True
+runs_v6/atr/SOC_f4 ALL_EQUAL True config_equal True
+runs_v6/atr/SOC_f5 ALL_EQUAL True config_equal True
+runs_v6/atr/SOC_f6 ALL_EQUAL True config_equal True
+runs_v6/atr/SOC_f7 ALL_EQUAL True config_equal True
+STAGE_A_DONE 2026-10-22T23:10:09+03:00
+EOC_f1 ALL_EQUAL=True occ_equal=True 115s
+EOC_f2 ALL_EQUAL=True occ_equal=True 137s
+EOC_f3 ALL_EQUAL=True occ_equal=True 105s
+EOC_f4 ALL_EQUAL=True occ_equal=True 117s
+EOC_f5 ALL_EQUAL=True occ_equal=True 107s
+EOC_f6 ALL_EQUAL=True occ_equal=True 107s
+EOC_f7 ALL_EQUAL=True occ_equal=True 138s
+MSTAR_fscil ALL_EQUAL=True occ_equal=True 112s
+SOC_f0 ALL_EQUAL=True occ_equal=True 108s
+SOC_f1 ALL_EQUAL=True occ_equal=True 122s
+SOC_f2 ALL_EQUAL=True occ_equal=True 140s
+SOC_f3 ALL_EQUAL=True occ_equal=True 130s
+SOC_f4 ALL_EQUAL=True occ_equal=True 107s
+SOC_f5 ALL_EQUAL=True occ_equal=True 107s
+SOC_f6 ALL_EQUAL=True occ_equal=True 109s
+SOC_f7 ALL_EQUAL=True occ_equal=True 114s
+STAGE_B_DONE 2026-10-22T23:42:00+03:00
+EOC_f0 host code=host_baselines_preedit.py leaves 1118 ndiff 0 max 0.0 struct 0
+EOC_f0 host_aug code=host_baselines_preedit.py leaves 1118 ndiff 0 max 0.0 struct 0
+EOC_f0 host_w30 code=host_baselines_v6.py leaves 245 ndiff 0 max 0.0 struct 0
+EOC_f1 host code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+EOC_f1 host_aug code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+EOC_f1 host_w30 code=host_baselines_v6.py leaves 245 ndiff 0 max 0.0 struct 0
+EOC_f2 host code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+EOC_f2 host_aug code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+EOC_f2 host_w30 code=host_baselines_v6.py leaves 245 ndiff 0 max 0.0 struct 0
+EOC_f3 host code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+EOC_f3 host_aug code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+EOC_f3 host_w30 code=host_baselines_v6.py leaves 245 ndiff 0 max 0.0 struct 0
+EOC_f4 host code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+EOC_f4 host_aug code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+EOC_f4 host_w30 code=host_baselines_v6.py leaves 245 ndiff 0 max 0.0 struct 0
+EOC_f5 host code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+EOC_f5 host_aug code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+EOC_f5 host_w30 code=host_baselines_v6.py leaves 245 ndiff 0 max 0.0 struct 0
+EOC_f6 host code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+EOC_f6 host_aug code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+EOC_f6 host_w30 code=host_baselines_v6.py leaves 245 ndiff 0 max 0.0 struct 0
+EOC_f7 host code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+EOC_f7 host_aug code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+EOC_f7 host_w30 code=host_baselines_v6.py leaves 245 ndiff 0 max 0.0 struct 0
+MSTAR_fscil host code=host_baselines_v6.py leaves 1240 ndiff 0 max 0.0 struct 0
+MSTAR_fscil host_aug code=host_baselines_v6.py leaves 1240 ndiff 0 max 0.0 struct 0
+SOC_f0 host code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+SOC_f0 host_aug code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+SOC_f0 host_w30 code=host_baselines_v6.py leaves 245 ndiff 0 max 0.0 struct 0
+SOC_f1 host code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+SOC_f1 host_aug code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+SOC_f1 host_w30 code=host_baselines_v6.py leaves 245 ndiff 0 max 0.0 struct 0
+SOC_f2 host code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+SOC_f2 host_aug code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+SOC_f2 host_w30 code=host_baselines_v6.py leaves 245 ndiff 0 max 0.0 struct 0
+SOC_f3 host code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+SOC_f3 host_aug code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+SOC_f3 host_w30 code=host_baselines_v6.py leaves 245 ndiff 0 max 0.0 struct 0
+SOC_f4 host code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+SOC_f4 host_aug code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+SOC_f4 host_w30 code=host_baselines_v6.py leaves 245 ndiff 0 max 0.0 struct 0
+SOC_f5 host code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+SOC_f5 host_aug code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+SOC_f5 host_w30 code=host_baselines_v6.py leaves 245 ndiff 0 max 0.0 struct 0
+SOC_f6 host code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+SOC_f6 host_aug code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+SOC_f6 host_w30 code=host_baselines_v6.py leaves 245 ndiff 0 max 0.0 struct 0
+SOC_f7 host code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+SOC_f7 host_aug code=host_baselines_v6.py leaves 1198 ndiff 0 max 0.0 struct 0
+SOC_f7 host_w30 code=host_baselines_v6.py leaves 245 ndiff 0 max 0.0 struct 0
+STAGE_C_DONE 2026-10-22T23:45:49+03:00
+STAGE_D_DONE 2026-10-22T23:45:52+03:00

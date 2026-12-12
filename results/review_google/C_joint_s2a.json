@@ -1,0 +1,112 @@
+{
+ "label": "post hoc reviewer check S2a, read-only",
+ "name_format": "BAND_POL_DEP_AZ_ID.tif (v7_common.NAME_RE), e.g. KU_HH_15_110_249295.tif; azimuth = integer degrees",
+ "azimuth_semantics": "exact integer equality of the annotated target azimuth (file name == XML <target_azimuth_angle>); all values on the 5-degree grid; no binning is applied in the overlap count",
+ "xml_checked": 22705,
+ "xml_name_mismatch": 0,
+ "xml_mismatch_examples": [],
+ "totals": {
+  "kept": 4988,
+  "shared": 3475,
+  "nearest_pol_only": 2185,
+  "nearest_same_band_pol": 1098,
+  "nearest_band_only": 108,
+  "nearest_both": 84
+ },
+ "per_fold": {
+  "0": {
+   "kept": 610,
+   "shared": 424,
+   "nearest_pol_only": 273,
+   "nearest_same_band_pol": 138,
+   "nearest_band_only": 6,
+   "nearest_both": 7
+  },
+  "1": {
+   "kept": 629,
+   "shared": 447,
+   "nearest_pol_only": 285,
+   "nearest_same_band_pol": 116,
+   "nearest_both": 24,
+   "nearest_band_only": 22
+  },
+  "2": {
+   "kept": 637,
+   "shared": 465,
+   "nearest_pol_only": 286,
+   "nearest_band_only": 21,
+   "nearest_same_band_pol": 147,
+   "nearest_both": 11
+  },
+  "3": {
+   "kept": 635,
+   "shared": 436,
+   "nearest_same_band_pol": 148,
+   "nearest_pol_only": 271,
+   "nearest_both": 4,
+   "nearest_band_only": 13
+  },
+  "4": {
+   "kept": 703,
+   "shared": 465,
+   "nearest_same_band_pol": 171,
+   "nearest_pol_only": 262,
+   "nearest_both": 15,
+   "nearest_band_only": 17
+  },
+  "5": {
+   "kept": 628,
+   "shared": 414,
+   "nearest_same_band_pol": 135,
+   "nearest_pol_only": 259,
+   "nearest_both": 10,
+   "nearest_band_only": 10
+  },
+  "6": {
+   "kept": 527,
+   "shared": 383,
+   "nearest_pol_only": 266,
+   "nearest_same_band_pol": 101,
+   "nearest_both": 7,
+   "nearest_band_only": 9
+  },
+  "7": {
+   "kept": 619,
+   "shared": 441,
+   "nearest_pol_only": 283,
+   "nearest_same_band_pol": 142,
+   "nearest_both": 6,
+   "nearest_band_only": 10
+  }
+ },
+ "shared_if_train_or_val_counted": 4480,
+ "nearest_counterpart_definition": "per shared file, the closest JOINT-train same-azimuth counterpart in the order same band+pol (other id) < pol only differs < band only differs < both differ",
+ "files_with_at_least_one_counterpart_of_kind": {
+  "pol_only": 3239,
+  "both": 2565,
+  "band_only": 1644,
+  "same_band_pol": 1098
+ },
+ "counterpart_pairs_scene": {
+  "diff_scene": 6851,
+  "same_scene": 10866
+ },
+ "counterpart_pairs_same_instance_id": 0,
+ "max_pearson_r_to_same_az_counterparts": {
+  "min": -0.15089651488278538,
+  "p50": 0.20661524770990156,
+  "p95": 0.6123978928985897,
+  "p99": 0.7577889394173124,
+  "max": 0.9417823578778934
+ },
+ "max_pearson_r_to_same_az_same_band_pol_counterparts": {
+  "min": -0.22424059158421836,
+  "p50": 0.02338129205512071,
+  "p95": 0.324684846910396,
+  "p99": 0.45629462967118856,
+  "max": 0.7827524597947206
+ },
+ "n_with_same_band_pol_counterpart": 1098,
+ "frac_r_ge_0p95": 0.0,
+ "frac_r_ge_0p99": 0.0
+}

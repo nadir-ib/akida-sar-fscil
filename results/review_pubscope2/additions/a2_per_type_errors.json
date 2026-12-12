@@ -1,0 +1,2754 @@
+{
+ "label": "Per-type differences and new->base mass are registered descriptive analyses (\u00a711.5) not reported in the paper; absorber breakdown, chip-NCM agreement and the F_sw reference are post hoc",
+ "settings": "K5 step, final session, test_30, acq shots, R = 30, exact tie credit over all 40 classes; fold CI = corrected t, rho0 = 0.125, n = 8",
+ "per_type": [
+  {
+   "fold": 0,
+   "type": "SDLG_ZL40F",
+   "subclass": "Shovel_Loader",
+   "shares_subclass_with_base": false,
+   "chip_F_new": 11.646527777777798,
+   "ncm_new": 10.725000000000005,
+   "F_sw_new": 10.811111111111117,
+   "diff_chip_minus_ncm": 0.9215277777777933,
+   "chip_to_base": 80.74166666666665,
+   "ncm_to_base": 83.43333333333335,
+   "chip_to_other_new": 7.611805555555562,
+   "ncm_to_other_new": 5.841666666666671,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Changlin_8228-5",
+     "subclass": "Road_Roller",
+     "mass": 33.783333333333324
+    },
+    {
+     "base_type": "JAC_Junling",
+     "subclass": "Light_PV",
+     "mass": 17.197916666666654
+    },
+    {
+     "base_type": "CNHTC_HOWO",
+     "subclass": "Mixer_Truck",
+     "mass": 8.425694444444444
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Changlin_8228-5",
+     "subclass": "Road_Roller",
+     "mass": 34.66666666666667
+    },
+    {
+     "base_type": "JAC_Junling",
+     "subclass": "Light_PV",
+     "mass": 29.575000000000014
+    },
+    {
+     "base_type": "CNHTC_HOWO",
+     "subclass": "Mixer_Truck",
+     "mass": 8.899999999999999
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.963850534441548,
+   "image_level_same_base_class": 56.81458333333333,
+   "image_level_same_base_class_if_independent_given_type": 17.878386226851852,
+   "both_to_base": 72.55902777777779,
+   "chip_vs_F_sw_same_base_class": 60.943749999999994
+  },
+  {
+   "fold": 0,
+   "type": "Wuling_Rongguang_V",
+   "subclass": "Small_Bus",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 3.494444444444441,
+   "ncm_new": 1.7166666666666657,
+   "F_sw_new": 3.705555555555555,
+   "diff_chip_minus_ncm": 1.7777777777777755,
+   "chip_to_base": 92.8736111111111,
+   "ncm_to_base": 96.04166666666666,
+   "chip_to_other_new": 3.6319444444444424,
+   "ncm_to_other_new": 2.2416666666666667,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Dongfeng_Forthing_Lingzhi",
+     "subclass": "Small_Bus",
+     "mass": 10.35
+    },
+    {
+     "base_type": "JINBEI_SY5033XJH",
+     "subclass": "Ambulance",
+     "mass": 7.158333333333335
+    },
+    {
+     "base_type": "Hawtai_EV160B",
+     "subclass": "Mini_Car",
+     "mass": 6.730555555555556
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Dongfeng_Forthing_Lingzhi",
+     "subclass": "Small_Bus",
+     "mass": 12.625
+    },
+    {
+     "base_type": "Chang'an_Starlight_4500",
+     "subclass": "Small_Bus",
+     "mass": 10.383333333333331
+    },
+    {
+     "base_type": "JINBEI_SY5033XJH",
+     "subclass": "Ambulance",
+     "mass": 7.4833333333333325
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9462197760830273,
+   "image_level_same_base_class": 55.00416666666668,
+   "image_level_same_base_class_if_independent_given_type": 4.768999999999999,
+   "both_to_base": 90.47361111111113,
+   "chip_vs_F_sw_same_base_class": 60.90902777777778
+  },
+  {
+   "fold": 0,
+   "type": "Jeep_Patriot",
+   "subclass": "Compact_SUV",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 3.3659722222222186,
+   "ncm_new": 1.2416666666666665,
+   "F_sw_new": 3.4249999999999963,
+   "diff_chip_minus_ncm": 2.1243055555555523,
+   "chip_to_base": 91.97083333333335,
+   "ncm_to_base": 96.46666666666665,
+   "chip_to_other_new": 4.663194444444445,
+   "ncm_to_other_new": 2.291666666666666,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Mitsubishi_Outlander_2003",
+     "subclass": "Compact_SUV",
+     "mass": 9.076388888888896
+    },
+    {
+     "base_type": "WAW_Aochi_Hongrui",
+     "subclass": "Medium_TT",
+     "mass": 9.045833333333336
+    },
+    {
+     "base_type": "Hawtai_EV160B",
+     "subclass": "Mini_Car",
+     "mass": 7.450000000000003
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Chang'an_Starlight_4500",
+     "subclass": "Small_Bus",
+     "mass": 12.058333333333334
+    },
+    {
+     "base_type": "Mitsubishi_Outlander_2003",
+     "subclass": "Compact_SUV",
+     "mass": 11.091666666666665
+    },
+    {
+     "base_type": "Hawtai_EV160B",
+     "subclass": "Mini_Car",
+     "mass": 8.125
+    }
+   ],
+   "top1_absorber_same": false,
+   "absorber_profile_cosine": 0.9167035242561686,
+   "image_level_same_base_class": 52.261805555555554,
+   "image_level_same_base_class_if_independent_given_type": 4.884169502314816,
+   "both_to_base": 89.78611111111111,
+   "chip_vs_F_sw_same_base_class": 60.228472222222216
+  },
+  {
+   "fold": 0,
+   "type": "Dongfeng_Duolika",
+   "subclass": "Medium_TT",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 20.64999999999998,
+   "ncm_new": 11.500000000000009,
+   "F_sw_new": 20.14583333333332,
+   "diff_chip_minus_ncm": 9.14999999999997,
+   "chip_to_base": 73.45902777777779,
+   "ncm_to_base": 81.06666666666665,
+   "chip_to_other_new": 5.890972222222224,
+   "ncm_to_other_new": 7.433333333333343,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Changlin_8228-5",
+     "subclass": "Road_Roller",
+     "mass": 12.527083333333334
+    },
+    {
+     "base_type": "WAW_Aochi_Hongrui",
+     "subclass": "Medium_TT",
+     "mass": 11.85208333333334
+    },
+    {
+     "base_type": "Lveco_Proud_2009",
+     "subclass": "ECV",
+     "mass": 10.854166666666668
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Changlin_8228-5",
+     "subclass": "Road_Roller",
+     "mass": 13.941666666666663
+    },
+    {
+     "base_type": "JAC_Junling",
+     "subclass": "Light_PV",
+     "mass": 13.774999999999995
+    },
+    {
+     "base_type": "Lveco_Proud_2009",
+     "subclass": "ECV",
+     "mass": 13.266666666666662
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9743903839464105,
+   "image_level_same_base_class": 51.01458333333333,
+   "image_level_same_base_class_if_independent_given_type": 7.1208894097222215,
+   "both_to_base": 66.17847222222221,
+   "chip_vs_F_sw_same_base_class": 52.36736111111111
+  },
+  {
+   "fold": 0,
+   "type": "SHACMAN_DeLong_X3000",
+   "subclass": "Heavy_ST",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 33.91666666666668,
+   "ncm_new": 35.074999999999974,
+   "F_sw_new": 32.22777777777776,
+   "diff_chip_minus_ncm": -1.1583333333332946,
+   "chip_to_base": 62.84097222222219,
+   "ncm_to_base": 60.941666666666684,
+   "chip_to_other_new": 3.2423611111111086,
+   "ncm_to_other_new": 3.9833333333333334,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Dongfeng_Tianjin_KR230",
+     "subclass": "Heavy_ST",
+     "mass": 34.43611111111109
+    },
+    {
+     "base_type": "CNHTC_HOWO",
+     "subclass": "Mixer_Truck",
+     "mass": 11.880555555555548
+    },
+    {
+     "base_type": "WAW_Aochi_Hongrui",
+     "subclass": "Medium_TT",
+     "mass": 5.3604166666666675
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Dongfeng_Tianjin_KR230",
+     "subclass": "Heavy_ST",
+     "mass": 30.658333333333353
+    },
+    {
+     "base_type": "CNHTC_HOWO",
+     "subclass": "Mixer_Truck",
+     "mass": 10.491666666666665
+    },
+    {
+     "base_type": "JAC_Junling",
+     "subclass": "Light_PV",
+     "mass": 8.933333333333334
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9869983123302429,
+   "image_level_same_base_class": 41.176388888888894,
+   "image_level_same_base_class_if_independent_given_type": 12.534805613425926,
+   "both_to_base": 47.65694444444445,
+   "chip_vs_F_sw_same_base_class": 49.80555555555556
+  },
+  {
+   "fold": 1,
+   "type": "Lveco_Proud_2009",
+   "subclass": "ECV",
+   "shares_subclass_with_base": false,
+   "chip_F_new": 9.652083333333339,
+   "ncm_new": 9.549999999999995,
+   "F_sw_new": 9.734722222222228,
+   "diff_chip_minus_ncm": 0.10208333333334291,
+   "chip_to_base": 84.7236111111111,
+   "ncm_to_base": 86.11666666666665,
+   "chip_to_other_new": 5.624305555555553,
+   "ncm_to_other_new": 4.333333333333332,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Yangzi_YZK6590XCA",
+     "subclass": "Medium_Bus",
+     "mass": 13.377777777777771
+    },
+    {
+     "base_type": "Dongfeng_EQ6608LTV",
+     "subclass": "Medium_Bus",
+     "mass": 11.18472222222222
+    },
+    {
+     "base_type": "JAC_Junling",
+     "subclass": "Light_PV",
+     "mass": 6.022222222222222
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Yangzi_YZK6590XCA",
+     "subclass": "Medium_Bus",
+     "mass": 14.249999999999998
+    },
+    {
+     "base_type": "Dongfeng_EQ6608LTV",
+     "subclass": "Medium_Bus",
+     "mass": 12.70833333333333
+    },
+    {
+     "base_type": "JAC_Junling",
+     "subclass": "Light_PV",
+     "mass": 11.191666666666666
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9590001949289588,
+   "image_level_same_base_class": 56.856249999999996,
+   "image_level_same_base_class_if_independent_given_type": 5.4337207754629615,
+   "both_to_base": 77.60902777777778,
+   "chip_vs_F_sw_same_base_class": 62.264583333333334
+  },
+  {
+   "fold": 1,
+   "type": "Huanghai_N1",
+   "subclass": "Pickup",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 9.719444444444441,
+   "ncm_new": 8.725000000000003,
+   "F_sw_new": 9.593055555555557,
+   "diff_chip_minus_ncm": 0.994444444444438,
+   "chip_to_base": 82.63333333333335,
+   "ncm_to_base": 84.14999999999998,
+   "chip_to_other_new": 7.6472222222222275,
+   "ncm_to_other_new": 7.125000000000005,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Chang'an_Starlight_4500",
+     "subclass": "Small_Bus",
+     "mass": 13.970833333333339
+    },
+    {
+     "base_type": "Great_Wall_poer",
+     "subclass": "Pickup",
+     "mass": 12.159722222222221
+    },
+    {
+     "base_type": "FAW_Jiabao_T51",
+     "subclass": "Light_DT",
+     "mass": 11.180555555555564
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Chang'an_Starlight_4500",
+     "subclass": "Small_Bus",
+     "mass": 16.599999999999994
+    },
+    {
+     "base_type": "Great_Wall_poer",
+     "subclass": "Pickup",
+     "mass": 13.749999999999996
+    },
+    {
+     "base_type": "FAW_Jiabao_T51",
+     "subclass": "Light_DT",
+     "mass": 13.483333333333333
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9833118215916518,
+   "image_level_same_base_class": 59.35694444444445,
+   "image_level_same_base_class_if_independent_given_type": 7.448310300925927,
+   "both_to_base": 74.35277777777779,
+   "chip_vs_F_sw_same_base_class": 61.35972222222221
+  },
+  {
+   "fold": 1,
+   "type": "Buick_Excelle_GT",
+   "subclass": "Medium_Car",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 7.891666666666677,
+   "ncm_new": 6.866666666666673,
+   "F_sw_new": 7.788888888888898,
+   "diff_chip_minus_ncm": 1.0250000000000037,
+   "chip_to_base": 88.14305555555556,
+   "ncm_to_base": 89.65833333333333,
+   "chip_to_other_new": 3.9652777777777746,
+   "ncm_to_other_new": 3.4749999999999988,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Hawtai_EV160B",
+     "subclass": "Mini_Car",
+     "mass": 13.076388888888896
+    },
+    {
+     "base_type": "Great_Wall_Voleex_C50",
+     "subclass": "Large_Car",
+     "mass": 10.619444444444445
+    },
+    {
+     "base_type": "Jeep_Patriot",
+     "subclass": "Compact_SUV",
+     "mass": 9.513888888888895
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Hawtai_EV160B",
+     "subclass": "Mini_Car",
+     "mass": 12.608333333333336
+    },
+    {
+     "base_type": "Jeep_Patriot",
+     "subclass": "Compact_SUV",
+     "mass": 11.166666666666663
+    },
+    {
+     "base_type": "Mitsubishi_Outlander_2003",
+     "subclass": "Compact_SUV",
+     "mass": 10.641666666666664
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9949772986882495,
+   "image_level_same_base_class": 64.425,
+   "image_level_same_base_class_if_independent_given_type": 6.857476620370371,
+   "both_to_base": 81.84444444444445,
+   "chip_vs_F_sw_same_base_class": 65.70902777777778
+  },
+  {
+   "fold": 1,
+   "type": "MAXUS_V80",
+   "subclass": "Medium_Bus",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 13.216666666666669,
+   "ncm_new": 15.26666666666667,
+   "F_sw_new": 14.06527777777779,
+   "diff_chip_minus_ncm": -2.0500000000000016,
+   "chip_to_base": 81.74305555555556,
+   "ncm_to_base": 80.87499999999999,
+   "chip_to_other_new": 5.040277777777774,
+   "ncm_to_other_new": 3.858333333333333,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "JINBEI_SY5033XJH",
+     "subclass": "Ambulance",
+     "mass": 23.54722222222221
+    },
+    {
+     "base_type": "Wuling_Rongguang_V",
+     "subclass": "Small_Bus",
+     "mass": 13.916666666666675
+    },
+    {
+     "base_type": "Dongfeng_Forthing_Lingzhi",
+     "subclass": "Small_Bus",
+     "mass": 11.887499999999998
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "JINBEI_SY5033XJH",
+     "subclass": "Ambulance",
+     "mass": 18.94999999999999
+    },
+    {
+     "base_type": "Dongfeng_Forthing_Lingzhi",
+     "subclass": "Small_Bus",
+     "mass": 17.283333333333335
+    },
+    {
+     "base_type": "Wuling_Rongguang_V",
+     "subclass": "Small_Bus",
+     "mass": 9.724999999999998
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9620867909993827,
+   "image_level_same_base_class": 56.48472222222222,
+   "image_level_same_base_class_if_independent_given_type": 8.87477858796296,
+   "both_to_base": 72.20416666666667,
+   "chip_vs_F_sw_same_base_class": 61.59861111111111
+  },
+  {
+   "fold": 1,
+   "type": "Hongqi_CA7180A3E",
+   "subclass": "Large_Car",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 5.78750000000001,
+   "ncm_new": 4.38333333333333,
+   "F_sw_new": 5.926388888888896,
+   "diff_chip_minus_ncm": 1.4041666666666799,
+   "chip_to_base": 88.27083333333334,
+   "ncm_to_base": 90.09166666666665,
+   "chip_to_other_new": 5.941666666666664,
+   "ncm_to_other_new": 5.524999999999999,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Mitsubishi_Outlander_2003",
+     "subclass": "Compact_SUV",
+     "mass": 11.825000000000003
+    },
+    {
+     "base_type": "Buick_GL8",
+     "subclass": "Small_Bus",
+     "mass": 11.11111111111111
+    },
+    {
+     "base_type": "Wuling_Rongguang_V",
+     "subclass": "Small_Bus",
+     "mass": 9.752777777777778
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Mitsubishi_Outlander_2003",
+     "subclass": "Compact_SUV",
+     "mass": 14.824999999999996
+    },
+    {
+     "base_type": "Buick_GL8",
+     "subclass": "Small_Bus",
+     "mass": 10.575
+    },
+    {
+     "base_type": "Wuling_Rongguang_V",
+     "subclass": "Small_Bus",
+     "mass": 8.799999999999999
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9813517781859051,
+   "image_level_same_base_class": 61.1375,
+   "image_level_same_base_class_if_independent_given_type": 6.310027893518518,
+   "both_to_base": 82.53611111111111,
+   "chip_vs_F_sw_same_base_class": 64.47986111111112
+  },
+  {
+   "fold": 2,
+   "type": "Yutong_ZK6120HY1",
+   "subclass": "Large_Bus",
+   "shares_subclass_with_base": false,
+   "chip_F_new": 19.35972222222223,
+   "ncm_new": 18.25,
+   "F_sw_new": 19.406944444444452,
+   "diff_chip_minus_ncm": 1.1097222222222314,
+   "chip_to_base": 72.9138888888889,
+   "ncm_to_base": 74.15833333333333,
+   "chip_to_other_new": 7.726388888888897,
+   "ncm_to_other_new": 7.591666666666674,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Dongfeng_Duolika",
+     "subclass": "Medium_TT",
+     "mass": 12.254166666666672
+    },
+    {
+     "base_type": "Lveco_Proud_2009",
+     "subclass": "ECV",
+     "mass": 12.245833333333335
+    },
+    {
+     "base_type": "Changlin_8228-5",
+     "subclass": "Road_Roller",
+     "mass": 8.565277777777778
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Lveco_Proud_2009",
+     "subclass": "ECV",
+     "mass": 16.4
+    },
+    {
+     "base_type": "Dongfeng_Duolika",
+     "subclass": "Medium_TT",
+     "mass": 10.766666666666666
+    },
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 10.358333333333327
+    }
+   ],
+   "top1_absorber_same": false,
+   "absorber_profile_cosine": 0.9752988833567584,
+   "image_level_same_base_class": 47.423611111111114,
+   "image_level_same_base_class_if_independent_given_type": 5.665194328703704,
+   "both_to_base": 62.87361111111112,
+   "chip_vs_F_sw_same_base_class": 52.425
+  },
+  {
+   "fold": 2,
+   "type": "Great_Wall_Voleex_C50",
+   "subclass": "Large_Car",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 9.095833333333355,
+   "ncm_new": 9.716666666666677,
+   "F_sw_new": 8.829166666666676,
+   "diff_chip_minus_ncm": -0.6208333333333232,
+   "chip_to_base": 81.13055555555555,
+   "ncm_to_base": 82.25833333333333,
+   "chip_to_other_new": 9.773611111111121,
+   "ncm_to_other_new": 8.025,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Chang'an_CS75_Plus",
+     "subclass": "Medium_SUV",
+     "mass": 15.49722222222222
+    },
+    {
+     "base_type": "Buick_Excelle_GT",
+     "subclass": "Medium_Car",
+     "mass": 10.8125
+    },
+    {
+     "base_type": "Hongqi_h5",
+     "subclass": "Large_Car",
+     "mass": 7.419444444444443
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Chang'an_CS75_Plus",
+     "subclass": "Medium_SUV",
+     "mass": 12.88333333333333
+    },
+    {
+     "base_type": "Mitsubishi_Outlander_2003",
+     "subclass": "Compact_SUV",
+     "mass": 12.26666666666667
+    },
+    {
+     "base_type": "Buick_Excelle_GT",
+     "subclass": "Medium_Car",
+     "mass": 7.883333333333333
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9496091606763792,
+   "image_level_same_base_class": 48.94305555555555,
+   "image_level_same_base_class_if_independent_given_type": 5.570419097222222,
+   "both_to_base": 71.65277777777779,
+   "chip_vs_F_sw_same_base_class": 52.62291666666666
+  },
+  {
+   "fold": 2,
+   "type": "Chery_Arrizo 5",
+   "subclass": "Medium_Car",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 5.413888888888892,
+   "ncm_new": 4.8750000000000036,
+   "F_sw_new": 5.465277777777786,
+   "diff_chip_minus_ncm": 0.5388888888888888,
+   "chip_to_base": 85.34069444444444,
+   "ncm_to_base": 85.85833333333332,
+   "chip_to_other_new": 9.245416666666676,
+   "ncm_to_other_new": 9.266666666666676,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Wuling_Rongguang_V",
+     "subclass": "Small_Bus",
+     "mass": 11.105833333333331
+    },
+    {
+     "base_type": "Chang'an_CS75_Plus",
+     "subclass": "Medium_SUV",
+     "mass": 9.947222222222225
+    },
+    {
+     "base_type": "Chery_qq3",
+     "subclass": "Mini_Car",
+     "mass": 7.175000000000001
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Wuling_Rongguang_V",
+     "subclass": "Small_Bus",
+     "mass": 11.70833333333333
+    },
+    {
+     "base_type": "Chang'an_Starlight_4500",
+     "subclass": "Small_Bus",
+     "mass": 10.166666666666666
+    },
+    {
+     "base_type": "Mitsubishi_Outlander_2003",
+     "subclass": "Compact_SUV",
+     "mass": 8.891666666666664
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9175936764022404,
+   "image_level_same_base_class": 50.68888888888888,
+   "image_level_same_base_class_if_independent_given_type": 4.815455659722222,
+   "both_to_base": 77.02541666666667,
+   "chip_vs_F_sw_same_base_class": 56.29652777777778
+  },
+  {
+   "fold": 2,
+   "type": "CNHTC_HOWO",
+   "subclass": "Mixer_Truck",
+   "shares_subclass_with_base": false,
+   "chip_F_new": 25.39583333333331,
+   "ncm_new": 27.69166666666666,
+   "F_sw_new": 26.36111111111109,
+   "diff_chip_minus_ncm": -2.2958333333333467,
+   "chip_to_base": 71.0097222222222,
+   "ncm_to_base": 70.90833333333335,
+   "chip_to_other_new": 3.5944444444444446,
+   "ncm_to_other_new": 1.4000000000000012,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "FAW_J6P",
+     "subclass": "Heavy_FT",
+     "mass": 19.8847222222222
+    },
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 16.76805555555556
+    },
+    {
+     "base_type": "Dongfeng_Duolika",
+     "subclass": "Medium_TT",
+     "mass": 12.215277777777771
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "FAW_J6P",
+     "subclass": "Heavy_FT",
+     "mass": 18.916666666666675
+    },
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 18.733333333333334
+    },
+    {
+     "base_type": "Dongfeng_Duolika",
+     "subclass": "Medium_TT",
+     "mass": 12.541666666666664
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9966789000092046,
+   "image_level_same_base_class": 53.68888888888888,
+   "image_level_same_base_class_if_independent_given_type": 9.143290046296295,
+   "both_to_base": 61.06944444444444,
+   "chip_vs_F_sw_same_base_class": 55.40069444444444
+  },
+  {
+   "fold": 2,
+   "type": "Dongfeng_Forthing_Lingzhi",
+   "subclass": "Small_Bus",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 6.712500000000008,
+   "ncm_new": 8.258333333333338,
+   "F_sw_new": 7.2368055555555655,
+   "diff_chip_minus_ncm": -1.5458333333333296,
+   "chip_to_base": 86.84027777777779,
+   "ncm_to_base": 85.49166666666666,
+   "chip_to_other_new": 6.447222222222222,
+   "ncm_to_other_new": 6.249999999999996,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Chang'an_CS75_Plus",
+     "subclass": "Medium_SUV",
+     "mass": 9.229166666666664
+    },
+    {
+     "base_type": "Wuling_Rongguang_V",
+     "subclass": "Small_Bus",
+     "mass": 8.35416666666667
+    },
+    {
+     "base_type": "Chevrolet_Blazer_1998",
+     "subclass": "Medium_SUV",
+     "mass": 7.051388888888893
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Changfeng_Cheetah_CFA6473C",
+     "subclass": "Medium_SUV",
+     "mass": 8.658333333333331
+    },
+    {
+     "base_type": "Wuling_Rongguang_V",
+     "subclass": "Small_Bus",
+     "mass": 7.924999999999997
+    },
+    {
+     "base_type": "Chang'an_CS75_Plus",
+     "subclass": "Medium_SUV",
+     "mass": 7.8666666666666645
+    }
+   ],
+   "top1_absorber_same": false,
+   "absorber_profile_cosine": 0.9481554483070815,
+   "image_level_same_base_class": 54.368055555555564,
+   "image_level_same_base_class_if_independent_given_type": 4.105585416666667,
+   "both_to_base": 77.90138888888889,
+   "chip_vs_F_sw_same_base_class": 61.578472222222224
+  },
+  {
+   "fold": 3,
+   "type": "Changlin_8228-5",
+   "subclass": "Road_Roller",
+   "shares_subclass_with_base": false,
+   "chip_F_new": 15.587499999999999,
+   "ncm_new": 15.925000000000002,
+   "F_sw_new": 16.07777777777779,
+   "diff_chip_minus_ncm": -0.33750000000000446,
+   "chip_to_base": 83.38333333333334,
+   "ncm_to_base": 83.29166666666664,
+   "chip_to_other_new": 1.0291666666666672,
+   "ncm_to_other_new": 0.7833333333333331,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 34.40416666666668
+    },
+    {
+     "base_type": "WAW_Aochi_Hongrui",
+     "subclass": "Medium_TT",
+     "mass": 11.316666666666665
+    },
+    {
+     "base_type": "Hyundai_HLF25_II",
+     "subclass": "Forklift",
+     "mass": 7.215277777777778
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 36.37499999999999
+    },
+    {
+     "base_type": "WAW_Aochi_Hongrui",
+     "subclass": "Medium_TT",
+     "mass": 9.808333333333332
+    },
+    {
+     "base_type": "JAC_Junling",
+     "subclass": "Light_PV",
+     "mass": 6.375
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9944967895135476,
+   "image_level_same_base_class": 62.78611111111111,
+   "image_level_same_base_class_if_independent_given_type": 15.160548495370374,
+   "both_to_base": 75.26388888888889,
+   "chip_vs_F_sw_same_base_class": 66.77847222222223
+  },
+  {
+   "fold": 3,
+   "type": "FAW_J6P",
+   "subclass": "Heavy_FT",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 8.330555555555568,
+   "ncm_new": 11.058333333333334,
+   "F_sw_new": 8.154861111111126,
+   "diff_chip_minus_ncm": -2.727777777777765,
+   "chip_to_base": 87.24305555555553,
+   "ncm_to_base": 84.23333333333333,
+   "chip_to_other_new": 4.426388888888885,
+   "ncm_to_other_new": 4.708333333333329,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "CNHTC_HOWO",
+     "subclass": "Mixer_Truck",
+     "mass": 32.10277777777776
+    },
+    {
+     "base_type": "Yutong_ZK6120HY1",
+     "subclass": "Large_Bus",
+     "mass": 12.208333333333329
+    },
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 9.7125
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "CNHTC_HOWO",
+     "subclass": "Mixer_Truck",
+     "mass": 31.21666666666667
+    },
+    {
+     "base_type": "Yutong_ZK6120HY1",
+     "subclass": "Large_Bus",
+     "mass": 11.775
+    },
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 10.808333333333335
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9976891402470199,
+   "image_level_same_base_class": 64.85416666666667,
+   "image_level_same_base_class_if_independent_given_type": 13.417517824074068,
+   "both_to_base": 78.65,
+   "chip_vs_F_sw_same_base_class": 67.37083333333334
+  },
+  {
+   "fold": 3,
+   "type": "Buick_GL8",
+   "subclass": "Small_Bus",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 8.075000000000012,
+   "ncm_new": 8.24166666666667,
+   "F_sw_new": 8.55555555555557,
+   "diff_chip_minus_ncm": -0.1666666666666594,
+   "chip_to_base": 87.08680555555557,
+   "ncm_to_base": 87.27499999999998,
+   "chip_to_other_new": 4.838194444444442,
+   "ncm_to_other_new": 4.4833333333333325,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Dongfeng_EQ6608LTV",
+     "subclass": "Medium_Bus",
+     "mass": 12.299305555555557
+    },
+    {
+     "base_type": "JINBEI_SY5033XJH",
+     "subclass": "Ambulance",
+     "mass": 9.995833333333337
+    },
+    {
+     "base_type": "Hongqi_CA7180A3E",
+     "subclass": "Large_Car",
+     "mass": 9.427777777777779
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "JINBEI_SY5033XJH",
+     "subclass": "Ambulance",
+     "mass": 11.53333333333333
+    },
+    {
+     "base_type": "Hongqi_CA7180A3E",
+     "subclass": "Large_Car",
+     "mass": 10.899999999999997
+    },
+    {
+     "base_type": "Dongfeng_EQ6608LTV",
+     "subclass": "Medium_Bus",
+     "mass": 8.941666666666663
+    }
+   ],
+   "top1_absorber_same": false,
+   "absorber_profile_cosine": 0.972415050059497,
+   "image_level_same_base_class": 59.25277777777778,
+   "image_level_same_base_class_if_independent_given_type": 5.932312731481482,
+   "both_to_base": 79.93680555555557,
+   "chip_vs_F_sw_same_base_class": 64.92013888888889
+  },
+  {
+   "fold": 3,
+   "type": "Dongfeng_Tianjin_DFH2200B",
+   "subclass": "Heavy_DT",
+   "shares_subclass_with_base": false,
+   "chip_F_new": 14.362499999999986,
+   "ncm_new": 19.950000000000003,
+   "F_sw_new": 14.527777777777787,
+   "diff_chip_minus_ncm": -5.587500000000017,
+   "chip_to_base": 81.80694444444444,
+   "ncm_to_base": 75.65833333333335,
+   "chip_to_other_new": 3.830555555555554,
+   "ncm_to_other_new": 4.391666666666666,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "WAW_Aochi_1800",
+     "subclass": "Light_DT",
+     "mass": 24.22638888888887
+    },
+    {
+     "base_type": "Yutong_ZK6120HY1",
+     "subclass": "Large_Bus",
+     "mass": 8.904166666666667
+    },
+    {
+     "base_type": "Dongfeng_Tianjin_KR230",
+     "subclass": "Heavy_ST",
+     "mass": 8.797222222222224
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "WAW_Aochi_1800",
+     "subclass": "Light_DT",
+     "mass": 20.283333333333346
+    },
+    {
+     "base_type": "Yutong_ZK6120HY1",
+     "subclass": "Large_Bus",
+     "mass": 9.808333333333332
+    },
+    {
+     "base_type": "Foton_BJ1045V9JB5-54",
+     "subclass": "Light_DT",
+     "mass": 8.408333333333333
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9918469311010858,
+   "image_level_same_base_class": 57.90972222222223,
+   "image_level_same_base_class_if_independent_given_type": 8.168917708333332,
+   "both_to_base": 69.64166666666665,
+   "chip_vs_F_sw_same_base_class": 64.52708333333334
+  },
+  {
+   "fold": 3,
+   "type": "Chang'an_Starlight_4500",
+   "subclass": "Small_Bus",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 5.616666666666673,
+   "ncm_new": 4.883333333333336,
+   "F_sw_new": 5.551388888888896,
+   "diff_chip_minus_ncm": 0.7333333333333365,
+   "chip_to_base": 91.59166666666665,
+   "ncm_to_base": 93.02499999999998,
+   "chip_to_other_new": 2.7916666666666665,
+   "ncm_to_other_new": 2.091666666666667,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Great_Wall_Voleex_C50",
+     "subclass": "Large_Car",
+     "mass": 22.701388888888893
+    },
+    {
+     "base_type": "Buick_Excelle_GT",
+     "subclass": "Medium_Car",
+     "mass": 7.01527777777778
+    },
+    {
+     "base_type": "Wuling_Rongguang_V",
+     "subclass": "Small_Bus",
+     "mass": 5.912500000000001
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Great_Wall_Voleex_C50",
+     "subclass": "Large_Car",
+     "mass": 21.516666666666666
+    },
+    {
+     "base_type": "Hongqi_CA7180A3E",
+     "subclass": "Large_Car",
+     "mass": 8.874999999999996
+    },
+    {
+     "base_type": "Mitsubishi_Outlander_2003",
+     "subclass": "Compact_SUV",
+     "mass": 7.891666666666665
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9759992558660331,
+   "image_level_same_base_class": 65.81805555555556,
+   "image_level_same_base_class_if_independent_given_type": 7.742044328703702,
+   "both_to_base": 87.49583333333334,
+   "chip_vs_F_sw_same_base_class": 69.0638888888889
+  },
+  {
+   "fold": 4,
+   "type": "Dongfeng_EQ6608LTV",
+   "subclass": "Medium_Bus",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 14.273611111111114,
+   "ncm_new": 16.07500000000001,
+   "F_sw_new": 14.690277777777776,
+   "diff_chip_minus_ncm": -1.801388888888894,
+   "chip_to_base": 76.21249999999998,
+   "ncm_to_base": 72.48333333333332,
+   "chip_to_other_new": 9.51388888888888,
+   "ncm_to_other_new": 11.441666666666665,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Lveco_Proud_2009",
+     "subclass": "ECV",
+     "mass": 16.913888888888888
+    },
+    {
+     "base_type": "MAXUS_V80",
+     "subclass": "Medium_Bus",
+     "mass": 10.943055555555556
+    },
+    {
+     "base_type": "FAW_Jiabao_T51",
+     "subclass": "Light_DT",
+     "mass": 8.784722222222218
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Lveco_Proud_2009",
+     "subclass": "ECV",
+     "mass": 19.68333333333333
+    },
+    {
+     "base_type": "FAW_Jiabao_T51",
+     "subclass": "Light_DT",
+     "mass": 7.949999999999998
+    },
+    {
+     "base_type": "MAXUS_V80",
+     "subclass": "Medium_Bus",
+     "mass": 7.291666666666667
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9357802676023672,
+   "image_level_same_base_class": 45.53055555555555,
+   "image_level_same_base_class_if_independent_given_type": 5.7476788194444435,
+   "both_to_base": 62.65277777777777,
+   "chip_vs_F_sw_same_base_class": 56.03564814814814
+  },
+  {
+   "fold": 4,
+   "type": "JINBEI_SY5033XJH",
+   "subclass": "Ambulance",
+   "shares_subclass_with_base": false,
+   "chip_F_new": 11.134722222222237,
+   "ncm_new": 13.633333333333333,
+   "F_sw_new": 11.507638888888891,
+   "diff_chip_minus_ncm": -2.498611111111096,
+   "chip_to_base": 81.46527777777779,
+   "ncm_to_base": 79.29166666666667,
+   "chip_to_other_new": 7.399999999999995,
+   "ncm_to_other_new": 7.075000000000001,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "MAXUS_V80",
+     "subclass": "Medium_Bus",
+     "mass": 21.92916666666667
+    },
+    {
+     "base_type": "Chang'an_Starlight_4500",
+     "subclass": "Small_Bus",
+     "mass": 7.92777777777778
+    },
+    {
+     "base_type": "Foton_BJ1045V9JB5-54",
+     "subclass": "Light_DT",
+     "mass": 5.949999999999998
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "MAXUS_V80",
+     "subclass": "Medium_Bus",
+     "mass": 18.425000000000008
+    },
+    {
+     "base_type": "Chang'an_Starlight_4500",
+     "subclass": "Small_Bus",
+     "mass": 10.724999999999998
+    },
+    {
+     "base_type": "JAC_Junling",
+     "subclass": "Light_PV",
+     "mass": 4.858333333333333
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9778681406396436,
+   "image_level_same_base_class": 53.665277777777774,
+   "image_level_same_base_class_if_independent_given_type": 6.491223032407412,
+   "both_to_base": 70.675,
+   "chip_vs_F_sw_same_base_class": 58.48125000000001
+  },
+  {
+   "fold": 4,
+   "type": "Yangzi_YZK6590XCA",
+   "subclass": "Medium_Bus",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 9.059722222222236,
+   "ncm_new": 8.033333333333344,
+   "F_sw_new": 8.975000000000012,
+   "diff_chip_minus_ncm": 1.026388888888892,
+   "chip_to_base": 79.3888888888889,
+   "ncm_to_base": 81.24166666666667,
+   "chip_to_other_new": 11.551388888888889,
+   "ncm_to_other_new": 10.725,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Lveco_Proud_2009",
+     "subclass": "ECV",
+     "mass": 24.390277777777793
+    },
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 6.809722222222224
+    },
+    {
+     "base_type": "JAC_Junling",
+     "subclass": "Light_PV",
+     "mass": 5.559722222222224
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Lveco_Proud_2009",
+     "subclass": "ECV",
+     "mass": 27.28333333333334
+    },
+    {
+     "base_type": "JAC_Junling",
+     "subclass": "Light_PV",
+     "mass": 7.033333333333331
+    },
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 5.499999999999999
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9928228295131449,
+   "image_level_same_base_class": 57.55694444444445,
+   "image_level_same_base_class_if_independent_given_type": 8.435235648148156,
+   "both_to_base": 70.76388888888889,
+   "chip_vs_F_sw_same_base_class": 59.84374999999999
+  },
+  {
+   "fold": 4,
+   "type": "Great_Wall_poer",
+   "subclass": "Pickup",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 4.034722222222218,
+   "ncm_new": 3.291666666666663,
+   "F_sw_new": 4.783333333333332,
+   "diff_chip_minus_ncm": 0.7430555555555551,
+   "chip_to_base": 81.62291666666667,
+   "ncm_to_base": 79.8583333333333,
+   "chip_to_other_new": 14.342361111111124,
+   "ncm_to_other_new": 16.850000000000005,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Foton_BJ1045V9JB5-54",
+     "subclass": "Light_DT",
+     "mass": 20.604166666666654
+    },
+    {
+     "base_type": "FAW_Jiabao_T51",
+     "subclass": "Light_DT",
+     "mass": 17.522222222222226
+    },
+    {
+     "base_type": "Chang'an_Starlight_4500",
+     "subclass": "Small_Bus",
+     "mass": 7.616666666666669
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "FAW_Jiabao_T51",
+     "subclass": "Light_DT",
+     "mass": 18.45833333333333
+    },
+    {
+     "base_type": "Foton_BJ1045V9JB5-54",
+     "subclass": "Light_DT",
+     "mass": 15.949999999999994
+    },
+    {
+     "base_type": "Chang'an_Starlight_4500",
+     "subclass": "Small_Bus",
+     "mass": 9.841666666666665
+    }
+   ],
+   "top1_absorber_same": false,
+   "absorber_profile_cosine": 0.9750056374955187,
+   "image_level_same_base_class": 55.06736111111111,
+   "image_level_same_base_class_if_independent_given_type": 8.34231759259259,
+   "both_to_base": 71.23263888888889,
+   "chip_vs_F_sw_same_base_class": 61.68055555555556
+  },
+  {
+   "fold": 4,
+   "type": "WAW_Aochi_Hongrui",
+   "subclass": "Medium_TT",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 7.886805555555565,
+   "ncm_new": 6.466666666666675,
+   "F_sw_new": 7.6611111111111185,
+   "diff_chip_minus_ncm": 1.4201388888888902,
+   "chip_to_base": 88.23125,
+   "ncm_to_base": 90.225,
+   "chip_to_other_new": 3.8819444444444433,
+   "ncm_to_other_new": 3.308333333333334,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Changlin_8228-5",
+     "subclass": "Road_Roller",
+     "mass": 16.46388888888889
+    },
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 13.248611111111105
+    },
+    {
+     "base_type": "JAC_Junling",
+     "subclass": "Light_PV",
+     "mass": 11.013888888888888
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Changlin_8228-5",
+     "subclass": "Road_Roller",
+     "mass": 18.166666666666664
+    },
+    {
+     "base_type": "JAC_Junling",
+     "subclass": "Light_PV",
+     "mass": 13.308333333333334
+    },
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 12.658333333333333
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9943131652191919,
+   "image_level_same_base_class": 68.97291666666666,
+   "image_level_same_base_class_if_independent_given_type": 8.75883153935185,
+   "both_to_base": 82.83819444444445,
+   "chip_vs_F_sw_same_base_class": 70.46736111111112
+  },
+  {
+   "fold": 5,
+   "type": "Mitsubishi_Outlander_2003",
+   "subclass": "Compact_SUV",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 4.488888888888889,
+   "ncm_new": 4.475,
+   "F_sw_new": 4.5694444444444455,
+   "diff_chip_minus_ncm": 0.013888888888888978,
+   "chip_to_base": 87.6625,
+   "ncm_to_base": 87.05833333333331,
+   "chip_to_other_new": 7.848611111111111,
+   "ncm_to_other_new": 8.466666666666665,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Great_Wall_Voleex_C50",
+     "subclass": "Large_Car",
+     "mass": 14.559722222222218
+    },
+    {
+     "base_type": "Chang'an_Starlight_4500",
+     "subclass": "Small_Bus",
+     "mass": 7.90277777777778
+    },
+    {
+     "base_type": "Chang'an_CS75_Plus",
+     "subclass": "Medium_SUV",
+     "mass": 5.270833333333333
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Great_Wall_Voleex_C50",
+     "subclass": "Large_Car",
+     "mass": 16.941666666666663
+    },
+    {
+     "base_type": "Chang'an_Starlight_4500",
+     "subclass": "Small_Bus",
+     "mass": 8.33333333333333
+    },
+    {
+     "base_type": "Dongfeng_EQ6608LTV",
+     "subclass": "Medium_Bus",
+     "mass": 7.041666666666665
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9835177296319801,
+   "image_level_same_base_class": 59.39861111111111,
+   "image_level_same_base_class_if_independent_given_type": 5.083911921296294,
+   "both_to_base": 80.91388888888889,
+   "chip_vs_F_sw_same_base_class": 61.90138888888889
+  },
+  {
+   "fold": 5,
+   "type": "Hyundai_HLF25_II",
+   "subclass": "Forklift",
+   "shares_subclass_with_base": false,
+   "chip_F_new": 43.78125000000002,
+   "ncm_new": 48.43333333333335,
+   "F_sw_new": 42.841666666666676,
+   "diff_chip_minus_ncm": -4.652083333333329,
+   "chip_to_base": 53.31875,
+   "ncm_to_base": 50.458333333333314,
+   "chip_to_other_new": 2.9000000000000026,
+   "ncm_to_other_new": 1.1083333333333278,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 11.49375
+    },
+    {
+     "base_type": "JAC_Junling",
+     "subclass": "Light_PV",
+     "mass": 4.684722222222224
+    },
+    {
+     "base_type": "Jeep_Patriot",
+     "subclass": "Compact_SUV",
+     "mass": 4.605555555555557
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 12.649999999999997
+    },
+    {
+     "base_type": "JAC_Junling",
+     "subclass": "Light_PV",
+     "mass": 8.758333333333331
+    },
+    {
+     "base_type": "WAW_Aochi_Hongrui",
+     "subclass": "Medium_TT",
+     "mass": 5.0249999999999995
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9499443945392821,
+   "image_level_same_base_class": 32.2125,
+   "image_level_same_base_class_if_independent_given_type": 2.702695775462962,
+   "both_to_base": 42.38194444444444,
+   "chip_vs_F_sw_same_base_class": 37.020138888888894
+  },
+  {
+   "fold": 5,
+   "type": "Hawtai_EV160B",
+   "subclass": "Mini_Car",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 5.245833333333338,
+   "ncm_new": 3.6333333333333306,
+   "F_sw_new": 5.290277777777782,
+   "diff_chip_minus_ncm": 1.612500000000007,
+   "chip_to_base": 88.07916666666668,
+   "ncm_to_base": 88.27499999999998,
+   "chip_to_other_new": 6.674999999999997,
+   "ncm_to_other_new": 8.091666666666663,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Chery_qq3",
+     "subclass": "Mini_Car",
+     "mass": 17.53194444444444
+    },
+    {
+     "base_type": "Wuling_Rongguang_V",
+     "subclass": "Small_Bus",
+     "mass": 8.222222222222221
+    },
+    {
+     "base_type": "Chang'an_Starlight_4500",
+     "subclass": "Small_Bus",
+     "mass": 6.6791666666666725
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Chery_qq3",
+     "subclass": "Mini_Car",
+     "mass": 17.833333333333332
+    },
+    {
+     "base_type": "JAC_Junling",
+     "subclass": "Light_PV",
+     "mass": 10.149999999999997
+    },
+    {
+     "base_type": "Foton_BJ1045V9JB5-54",
+     "subclass": "Light_DT",
+     "mass": 8.424999999999997
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9391034463820459,
+   "image_level_same_base_class": 56.99305555555556,
+   "image_level_same_base_class_if_independent_given_type": 6.165619560185183,
+   "both_to_base": 81.94583333333334,
+   "chip_vs_F_sw_same_base_class": 64.009375
+  },
+  {
+   "fold": 5,
+   "type": "WAW_Aochi_1800",
+   "subclass": "Light_DT",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 14.93194444444445,
+   "ncm_new": 17.11666666666666,
+   "F_sw_new": 14.600000000000007,
+   "diff_chip_minus_ncm": -2.1847222222222102,
+   "chip_to_base": 81.80416666666666,
+   "ncm_to_base": 78.41666666666666,
+   "chip_to_other_new": 3.2638888888888884,
+   "ncm_to_other_new": 4.466666666666663,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Foton_BJ1045V9JB5-54",
+     "subclass": "Light_DT",
+     "mass": 23.02083333333333
+    },
+    {
+     "base_type": "Dongfeng_Tianjin_DFH2200B",
+     "subclass": "Heavy_DT",
+     "mass": 17.969444444444445
+    },
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 7.2375
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Foton_BJ1045V9JB5-54",
+     "subclass": "Light_DT",
+     "mass": 21.116666666666667
+    },
+    {
+     "base_type": "Dongfeng_Tianjin_DFH2200B",
+     "subclass": "Heavy_DT",
+     "mass": 17.999999999999993
+    },
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 6.741666666666666
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9967665728457032,
+   "image_level_same_base_class": 59.4125,
+   "image_level_same_base_class_if_independent_given_type": 9.70073773148148,
+   "both_to_base": 71.2125,
+   "chip_vs_F_sw_same_base_class": 63.34027777777778
+  },
+  {
+   "fold": 5,
+   "type": "Dongfeng_Tianjin_KR230",
+   "subclass": "Heavy_ST",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 13.955555555555552,
+   "ncm_new": 23.541666666666647,
+   "F_sw_new": 15.326388888888898,
+   "diff_chip_minus_ncm": -9.586111111111094,
+   "chip_to_base": 81.25833333333334,
+   "ncm_to_base": 73.27499999999999,
+   "chip_to_other_new": 4.786111111111113,
+   "ncm_to_other_new": 3.1833333333333296,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "SHACMAN_DeLong_X3000",
+     "subclass": "Heavy_ST",
+     "mass": 27.24305555555556
+    },
+    {
+     "base_type": "Dongfeng_Tianjin_DFH2200B",
+     "subclass": "Heavy_DT",
+     "mass": 17.323611111111116
+    },
+    {
+     "base_type": "Foton_BJ1045V9JB5-54",
+     "subclass": "Light_DT",
+     "mass": 8.898611111111112
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "SHACMAN_DeLong_X3000",
+     "subclass": "Heavy_ST",
+     "mass": 19.208333333333332
+    },
+    {
+     "base_type": "Dongfeng_Tianjin_DFH2200B",
+     "subclass": "Heavy_DT",
+     "mass": 18.450000000000003
+    },
+    {
+     "base_type": "Foton_BJ1045V9JB5-54",
+     "subclass": "Light_DT",
+     "mass": 9.424999999999999
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9805670998301736,
+   "image_level_same_base_class": 59.0,
+   "image_level_same_base_class_if_independent_given_type": 10.39566377314815,
+   "both_to_base": 67.47777777777777,
+   "chip_vs_F_sw_same_base_class": 65.43125
+  },
+  {
+   "fold": 6,
+   "type": "Chery_qq3",
+   "subclass": "Mini_Car",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 13.549305555555563,
+   "ncm_new": 10.275000000000007,
+   "F_sw_new": 13.802777777777775,
+   "diff_chip_minus_ncm": 3.2743055555555554,
+   "chip_to_base": 82.58611111111111,
+   "ncm_to_base": 85.69166666666666,
+   "chip_to_other_new": 3.864583333333332,
+   "ncm_to_other_new": 4.033333333333331,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Hawtai_EV160B",
+     "subclass": "Mini_Car",
+     "mass": 36.02500000000001
+    },
+    {
+     "base_type": "Mitsubishi_Outlander_2003",
+     "subclass": "Compact_SUV",
+     "mass": 6.398611111111112
+    },
+    {
+     "base_type": "Dongfeng_EQ6608LTV",
+     "subclass": "Medium_Bus",
+     "mass": 4.874999999999999
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Hawtai_EV160B",
+     "subclass": "Mini_Car",
+     "mass": 41.85833333333334
+    },
+    {
+     "base_type": "Mitsubishi_Outlander_2003",
+     "subclass": "Compact_SUV",
+     "mass": 5.924999999999999
+    },
+    {
+     "base_type": "Dongfeng_EQ6608LTV",
+     "subclass": "Medium_Bus",
+     "mass": 5.049999999999999
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9965600829899223,
+   "image_level_same_base_class": 60.52569444444445,
+   "image_level_same_base_class_if_independent_given_type": 16.419056192129634,
+   "both_to_base": 75.63888888888889,
+   "chip_vs_F_sw_same_base_class": 64.08194444444445
+  },
+  {
+   "fold": 6,
+   "type": "SHACMAN_DeLong_M3000",
+   "subclass": "Heavy_FT",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 12.561111111111122,
+   "ncm_new": 13.833333333333343,
+   "F_sw_new": 12.963888888888917,
+   "diff_chip_minus_ncm": -1.272222222222219,
+   "chip_to_base": 85.62499999999997,
+   "ncm_to_base": 84.28333333333333,
+   "chip_to_other_new": 1.813888888888887,
+   "ncm_to_other_new": 1.8833333333333313,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "CNHTC_HOWO",
+     "subclass": "Mixer_Truck",
+     "mass": 29.9597222222222
+    },
+    {
+     "base_type": "FAW_J6P",
+     "subclass": "Heavy_FT",
+     "mass": 24.320833333333326
+    },
+    {
+     "base_type": "Yutong_ZK6120HY1",
+     "subclass": "Large_Bus",
+     "mass": 11.52083333333333
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "FAW_J6P",
+     "subclass": "Heavy_FT",
+     "mass": 28.48333333333335
+    },
+    {
+     "base_type": "CNHTC_HOWO",
+     "subclass": "Mixer_Truck",
+     "mass": 28.183333333333337
+    },
+    {
+     "base_type": "Yutong_ZK6120HY1",
+     "subclass": "Large_Bus",
+     "mass": 10.249999999999998
+    }
+   ],
+   "top1_absorber_same": false,
+   "absorber_profile_cosine": 0.9927050595047001,
+   "image_level_same_base_class": 64.89305555555556,
+   "image_level_same_base_class_if_independent_given_type": 16.917639814814812,
+   "both_to_base": 76.33472222222223,
+   "chip_vs_F_sw_same_base_class": 67.73888888888888
+  },
+  {
+   "fold": 6,
+   "type": "Changfeng_Cheetah_CFA6473C",
+   "subclass": "Medium_SUV",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 6.285416666666678,
+   "ncm_new": 5.733333333333335,
+   "F_sw_new": 6.305555555555566,
+   "diff_chip_minus_ncm": 0.5520833333333426,
+   "chip_to_base": 85.61944444444445,
+   "ncm_to_base": 87.00833333333333,
+   "chip_to_other_new": 8.095138888888885,
+   "ncm_to_other_new": 7.25833333333333,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Great_Wall_Voleex_C50",
+     "subclass": "Large_Car",
+     "mass": 7.206944444444445
+    },
+    {
+     "base_type": "Mitsubishi_Outlander_2003",
+     "subclass": "Compact_SUV",
+     "mass": 6.789583333333335
+    },
+    {
+     "base_type": "Chang'an_Starlight_4500",
+     "subclass": "Small_Bus",
+     "mass": 6.741666666666671
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Wuling_Rongguang_V",
+     "subclass": "Small_Bus",
+     "mass": 7.033333333333333
+    },
+    {
+     "base_type": "Great_Wall_Voleex_C50",
+     "subclass": "Large_Car",
+     "mass": 6.849999999999999
+    },
+    {
+     "base_type": "Chang'an_Starlight_4500",
+     "subclass": "Small_Bus",
+     "mass": 6.724999999999999
+    }
+   ],
+   "top1_absorber_same": false,
+   "absorber_profile_cosine": 0.9823521756749999,
+   "image_level_same_base_class": 58.985416666666666,
+   "image_level_same_base_class_if_independent_given_type": 3.654092997685185,
+   "both_to_base": 78.99027777777778,
+   "chip_vs_F_sw_same_base_class": 61.12361111111111
+  },
+  {
+   "fold": 6,
+   "type": "Chevrolet_Blazer_1998",
+   "subclass": "Medium_SUV",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 14.820833333333331,
+   "ncm_new": 14.441666666666682,
+   "F_sw_new": 14.726388888888897,
+   "diff_chip_minus_ncm": 0.3791666666666471,
+   "chip_to_base": 79.775,
+   "ncm_to_base": 80.80833333333332,
+   "chip_to_other_new": 5.404166666666665,
+   "ncm_to_other_new": 4.749999999999998,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Great_Wall_Voleex_C50",
+     "subclass": "Large_Car",
+     "mass": 12.801388888888892
+    },
+    {
+     "base_type": "Lincoln_MKC",
+     "subclass": "Compact_SUV",
+     "mass": 10.773611111111117
+    },
+    {
+     "base_type": "Mitsubishi_Outlander_2003",
+     "subclass": "Compact_SUV",
+     "mass": 9.995833333333335
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Great_Wall_Voleex_C50",
+     "subclass": "Large_Car",
+     "mass": 12.483333333333333
+    },
+    {
+     "base_type": "Mitsubishi_Outlander_2003",
+     "subclass": "Compact_SUV",
+     "mass": 11.083333333333334
+    },
+    {
+     "base_type": "Lincoln_MKC",
+     "subclass": "Compact_SUV",
+     "mass": 10.78333333333333
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9864365118484041,
+   "image_level_same_base_class": 50.88333333333333,
+   "image_level_same_base_class_if_independent_given_type": 5.765948726851852,
+   "both_to_base": 71.7486111111111,
+   "chip_vs_F_sw_same_base_class": 54.42777777777778
+  },
+  {
+   "fold": 6,
+   "type": "JAC_Junling",
+   "subclass": "Light_PV",
+   "shares_subclass_with_base": false,
+   "chip_F_new": 10.204166666666687,
+   "ncm_new": 14.733333333333343,
+   "F_sw_new": 9.63333333333335,
+   "diff_chip_minus_ncm": -4.529166666666656,
+   "chip_to_base": 86.01249999999999,
+   "ncm_to_base": 80.43333333333332,
+   "chip_to_other_new": 3.783333333333333,
+   "ncm_to_other_new": 4.833333333333334,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 17.855555555555547
+    },
+    {
+     "base_type": "WAW_Aochi_Hongrui",
+     "subclass": "Medium_TT",
+     "mass": 16.900000000000002
+    },
+    {
+     "base_type": "Changlin_8228-5",
+     "subclass": "Road_Roller",
+     "mass": 6.380555555555556
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 19.65
+    },
+    {
+     "base_type": "WAW_Aochi_Hongrui",
+     "subclass": "Medium_TT",
+     "mass": 13.066666666666665
+    },
+    {
+     "base_type": "Mitsubishi_Outlander_2003",
+     "subclass": "Compact_SUV",
+     "mass": 7.383333333333334
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9741471285454388,
+   "image_level_same_base_class": 54.19861111111112,
+   "image_level_same_base_class_if_independent_given_type": 7.391103240740739,
+   "both_to_base": 74.04444444444445,
+   "chip_vs_F_sw_same_base_class": 62.768055555555556
+  },
+  {
+   "fold": 7,
+   "type": "Chang'an_CS75_Plus",
+   "subclass": "Medium_SUV",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 6.619444444444454,
+   "ncm_new": 8.183333333333344,
+   "F_sw_new": 7.309027777777785,
+   "diff_chip_minus_ncm": -1.5638888888888896,
+   "chip_to_base": 88.06736111111111,
+   "ncm_to_base": 87.18333333333331,
+   "chip_to_other_new": 5.313194444444442,
+   "ncm_to_other_new": 4.633333333333332,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Great_Wall_Voleex_C50",
+     "subclass": "Large_Car",
+     "mass": 24.22013888888888
+    },
+    {
+     "base_type": "Dongfeng_Forthing_Lingzhi",
+     "subclass": "Small_Bus",
+     "mass": 7.918055555555554
+    },
+    {
+     "base_type": "Chevrolet_Blazer_1998",
+     "subclass": "Medium_SUV",
+     "mass": 7.801388888888891
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Great_Wall_Voleex_C50",
+     "subclass": "Large_Car",
+     "mass": 21.674999999999997
+    },
+    {
+     "base_type": "Dongfeng_Forthing_Lingzhi",
+     "subclass": "Small_Bus",
+     "mass": 8.474999999999998
+    },
+    {
+     "base_type": "Mitsubishi_Outlander_2003",
+     "subclass": "Compact_SUV",
+     "mass": 8.008333333333331
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9922950738494364,
+   "image_level_same_base_class": 64.59027777777777,
+   "image_level_same_base_class_if_independent_given_type": 8.340444965277772,
+   "both_to_base": 80.84236111111113,
+   "chip_vs_F_sw_same_base_class": 67.3375
+  },
+  {
+   "fold": 7,
+   "type": "FAW_Jiabao_T51",
+   "subclass": "Light_DT",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 14.936111111111117,
+   "ncm_new": 15.725,
+   "F_sw_new": 14.319444444444462,
+   "diff_chip_minus_ncm": -0.7888888888888834,
+   "chip_to_base": 81.91527777777779,
+   "ncm_to_base": 80.61666666666665,
+   "chip_to_other_new": 3.1486111111111104,
+   "ncm_to_other_new": 3.65833333333333,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Dongfeng_Tianjin_DFH2200B",
+     "subclass": "Heavy_DT",
+     "mass": 13.64027777777778
+    },
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 12.366666666666662
+    },
+    {
+     "base_type": "Changlin_8228-5",
+     "subclass": "Road_Roller",
+     "mass": 10.60416666666667
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "SDLG_ZL40F",
+     "subclass": "Shovel_Loader",
+     "mass": 11.883333333333328
+    },
+    {
+     "base_type": "Changlin_8228-5",
+     "subclass": "Road_Roller",
+     "mass": 11.691666666666668
+    },
+    {
+     "base_type": "Dongfeng_Tianjin_DFH2200B",
+     "subclass": "Heavy_DT",
+     "mass": 9.049999999999999
+    }
+   ],
+   "top1_absorber_same": false,
+   "absorber_profile_cosine": 0.9710897157615601,
+   "image_level_same_base_class": 58.84722222222223,
+   "image_level_same_base_class_if_independent_given_type": 5.902672453703702,
+   "both_to_base": 74.66944444444445,
+   "chip_vs_F_sw_same_base_class": 65.59097222222223
+  },
+  {
+   "fold": 7,
+   "type": "Foton_BJ1045V9JB5-54",
+   "subclass": "Light_DT",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 15.556944444444449,
+   "ncm_new": 16.966666666666665,
+   "F_sw_new": 14.763888888888896,
+   "diff_chip_minus_ncm": -1.4097222222222179,
+   "chip_to_base": 75.94791666666664,
+   "ncm_to_base": 75.63333333333333,
+   "chip_to_other_new": 8.495138888888897,
+   "ncm_to_other_new": 7.400000000000007,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "WAW_Aochi_1800",
+     "subclass": "Light_DT",
+     "mass": 26.103472222222212
+    },
+    {
+     "base_type": "Changlin_8228-5",
+     "subclass": "Road_Roller",
+     "mass": 13.718749999999993
+    },
+    {
+     "base_type": "WAW_Aochi_Hongrui",
+     "subclass": "Medium_TT",
+     "mass": 7.623611111111112
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "WAW_Aochi_1800",
+     "subclass": "Light_DT",
+     "mass": 24.01666666666667
+    },
+    {
+     "base_type": "Changlin_8228-5",
+     "subclass": "Road_Roller",
+     "mass": 13.43333333333333
+    },
+    {
+     "base_type": "WAW_Aochi_Hongrui",
+     "subclass": "Medium_TT",
+     "mass": 10.066666666666665
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9919258164302757,
+   "image_level_same_base_class": 57.36458333333333,
+   "image_level_same_base_class_if_independent_given_type": 9.6112349537037,
+   "both_to_base": 66.40347222222223,
+   "chip_vs_F_sw_same_base_class": 61.97986111111112
+  },
+  {
+   "fold": 7,
+   "type": "Hongqi_h5",
+   "subclass": "Large_Car",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 3.361111111111109,
+   "ncm_new": 3.6666666666666647,
+   "F_sw_new": 3.4180555555555525,
+   "diff_chip_minus_ncm": -0.30555555555555547,
+   "chip_to_base": 89.91527777777777,
+   "ncm_to_base": 88.49999999999999,
+   "chip_to_other_new": 6.723611111111108,
+   "ncm_to_other_new": 7.833333333333331,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Great_Wall_Voleex_C50",
+     "subclass": "Large_Car",
+     "mass": 18.615277777777777
+    },
+    {
+     "base_type": "Mitsubishi_Outlander_2003",
+     "subclass": "Compact_SUV",
+     "mass": 10.356944444444444
+    },
+    {
+     "base_type": "JAC_Junling",
+     "subclass": "Light_PV",
+     "mass": 9.106944444444443
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Great_Wall_Voleex_C50",
+     "subclass": "Large_Car",
+     "mass": 15.324999999999998
+    },
+    {
+     "base_type": "Mitsubishi_Outlander_2003",
+     "subclass": "Compact_SUV",
+     "mass": 13.600000000000001
+    },
+    {
+     "base_type": "JAC_Junling",
+     "subclass": "Light_PV",
+     "mass": 10.141666666666666
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.9787024996416505,
+   "image_level_same_base_class": 65.21527777777777,
+   "image_level_same_base_class_if_independent_given_type": 6.942387268518517,
+   "both_to_base": 83.1375,
+   "chip_vs_F_sw_same_base_class": 70.95
+  },
+  {
+   "fold": 7,
+   "type": "Lincoln_MKC",
+   "subclass": "Compact_SUV",
+   "shares_subclass_with_base": true,
+   "chip_F_new": 6.4791666666666785,
+   "ncm_new": 6.9750000000000085,
+   "F_sw_new": 6.575000000000007,
+   "diff_chip_minus_ncm": -0.4958333333333301,
+   "chip_to_base": 84.8486111111111,
+   "ncm_to_base": 83.25,
+   "chip_to_other_new": 8.672222222222224,
+   "ncm_to_other_new": 9.775,
+   "chip_top3_absorbers": [
+    {
+     "base_type": "Chevrolet_Blazer_1998",
+     "subclass": "Medium_SUV",
+     "mass": 28.430555555555536
+    },
+    {
+     "base_type": "Great_Wall_Voleex_C50",
+     "subclass": "Large_Car",
+     "mass": 14.223611111111111
+    },
+    {
+     "base_type": "Buick_Excelle_GT",
+     "subclass": "Medium_Car",
+     "mass": 8.18472222222222
+    }
+   ],
+   "ncm_top3_absorbers": [
+    {
+     "base_type": "Chevrolet_Blazer_1998",
+     "subclass": "Medium_SUV",
+     "mass": 28.25833333333335
+    },
+    {
+     "base_type": "Great_Wall_Voleex_C50",
+     "subclass": "Large_Car",
+     "mass": 12.108333333333338
+    },
+    {
+     "base_type": "Buick_Excelle_GT",
+     "subclass": "Medium_Car",
+     "mass": 8.783333333333331
+    }
+   ],
+   "top1_absorber_same": true,
+   "absorber_profile_cosine": 0.996852925236086,
+   "image_level_same_base_class": 62.38472222222222,
+   "image_level_same_base_class_if_independent_given_type": 11.502207175925925,
+   "both_to_base": 75.60277777777777,
+   "chip_vs_F_sw_same_base_class": 66.52847222222223
+  }
+ ],
+ "summary": {
+  "new": {
+   "chip": {
+    "mean": 11.761440972222228,
+    "lo": 8.410101895210875,
+    "hi": 15.112780049233582,
+    "se": 1.417281868251977,
+    "n": 8,
+    "n_neg": 0,
+    "n_pos": 8,
+    "per_fold": [
+     14.614722222222223,
+     9.253472222222225,
+     13.195555555555558,
+     10.39444444444445,
+     9.277916666666675,
+     16.48069444444445,
+     11.484166666666678,
+     9.390555555555562
+    ]
+   },
+   "ncm": {
+    "mean": 12.228333333333335,
+    "lo": 8.183935299686178,
+    "hi": 16.272731366980494,
+    "se": 1.7103766194239516,
+    "n": 8,
+    "n_neg": 0,
+    "n_pos": 8,
+    "per_fold": [
+     12.051666666666664,
+     8.958333333333336,
+     13.758333333333336,
+     12.01166666666667,
+     9.500000000000005,
+     19.439999999999998,
+     11.803333333333342,
+     10.303333333333338
+    ]
+   },
+   "diff": {
+    "mean": -0.4668923611111089,
+    "lo": -2.406676758558647,
+    "hi": 1.472892036336429,
+    "se": 0.8203351530971237,
+    "n": 8,
+    "n_neg": 6,
+    "n_pos": 2,
+    "per_fold": [
+     2.563055555555559,
+     0.2951388888888893,
+     -0.5627777777777787,
+     -1.617222222222221,
+     -0.2220833333333303,
+     -2.9593055555555488,
+     -0.31916666666666416,
+     -0.9127777777777766
+    ]
+   }
+  },
+  "to_base": {
+   "chip": {
+    "mean": 82.37757986111112,
+    "lo": 78.88829471116773,
+    "hi": 85.8668650110545,
+    "se": 1.4756192860633328,
+    "n": 8,
+    "n_neg": 0,
+    "n_pos": 8,
+    "per_fold": [
+     80.37722222222223,
+     85.10277777777779,
+     79.44702777777778,
+     86.2223611111111,
+     81.38416666666666,
+     78.42458333333333,
+     83.9236111111111,
+     84.13888888888889
+    ]
+   },
+   "ncm": {
+    "mean": 82.12479166666665,
+    "lo": 77.9812909483366,
+    "hi": 86.2682923849967,
+    "se": 1.7522871617082612,
+    "n": 8,
+    "n_neg": 0,
+    "n_pos": 8,
+    "per_fold": [
+     83.59,
+     86.17833333333331,
+     79.735,
+     84.69666666666666,
+     80.61999999999998,
+     75.49666666666664,
+     83.64500000000001,
+     83.03666666666666
+    ]
+   },
+   "diff": {
+    "mean": 0.25278819444445055,
+    "lo": -2.005102426790656,
+    "hi": 2.510678815679557,
+    "se": 0.9548623294860556,
+    "n": 8,
+    "n_neg": 3,
+    "n_pos": 5,
+    "per_fold": [
+     -3.2127777777777737,
+     -1.0755555555555247,
+     -0.28797222222222274,
+     1.52569444444444,
+     0.7641666666666822,
+     2.9279166666666896,
+     0.2786111111110898,
+     1.102222222222224
+    ]
+   }
+  },
+  "to_other_new": {
+   "chip": {
+    "mean": 5.860979166666667,
+    "lo": 3.6038657561178145,
+    "hi": 8.118092577215519,
+    "se": 0.9545336469540504,
+    "n": 8,
+    "n_neg": 0,
+    "n_pos": 8,
+    "per_fold": [
+     5.008055555555556,
+     5.643749999999999,
+     7.357416666666671,
+     3.383194444444443,
+     9.337916666666667,
+     5.094722222222222,
+     4.592222222222221,
+     6.470555555555558
+    ]
+   },
+   "ncm": {
+    "mean": 5.6468750000000005,
+    "lo": 3.153944785293956,
+    "hi": 8.139805214706044,
+    "se": 1.0542606137219623,
+    "n": 8,
+    "n_neg": 0,
+    "n_pos": 8,
+    "per_fold": [
+     4.358333333333336,
+     4.863333333333334,
+     6.5066666666666695,
+     3.2916666666666656,
+     9.88,
+     5.06333333333333,
+     4.551666666666665,
+     6.660000000000001
+    ]
+   },
+   "diff": {
+    "mean": 0.21410416666666676,
+    "lo": -0.39411637147717793,
+    "hi": 0.8223247048105115,
+    "se": 0.2572165694968891,
+    "n": 8,
+    "n_neg": 2,
+    "n_pos": 6,
+    "per_fold": [
+     0.6497222222222199,
+     0.7804166666666648,
+     0.8507500000000014,
+     0.09152777777777743,
+     -0.5420833333333341,
+     0.03138888888889202,
+     0.04055555555555568,
+     -0.18944444444444297
+    ]
+   }
+  },
+  "image_level_same_base_class": {
+   "chip_ncm": {
+    "mean": 56.649079861111105,
+    "lo": 51.22701391131831,
+    "hi": 62.0711458109039,
+    "se": 2.292992616539626,
+    "n": 8,
+    "n_neg": 0,
+    "n_pos": 8,
+    "per_fold": [
+     51.25430555555556,
+     59.65208333333332,
+     51.022499999999994,
+     62.12416666666668,
+     56.158611111111114,
+     53.40333333333333,
+     57.897222222222226,
+     61.68041666666666
+    ]
+   },
+   "independent_given_type_baseline": {
+    "mean": 8.15258884375,
+    "lo": 6.20217962053979,
+    "hi": 10.10299806696021,
+    "se": 0.8248283937274329,
+    "n": 8,
+    "n_neg": 0,
+    "n_pos": 8,
+    "per_fold": [
+     9.437450150462961,
+     6.984862835648147,
+     5.859988909722222,
+     10.08426821759259,
+     7.555057326388891,
+     6.809725752314814,
+     10.029568194444446,
+     8.459789363425923
+    ]
+   },
+   "excess": {
+    "mean": 48.496491017361116,
+    "lo": 43.60061998350249,
+    "hi": 53.39236205121974,
+    "se": 2.070464696689472,
+    "n": 8,
+    "n_neg": 0,
+    "n_pos": 8,
+    "per_fold": [
+     41.816855405092596,
+     52.66722049768518,
+     45.162511090277775,
+     52.03989844907409,
+     48.60355378472222,
+     46.59360758101852,
+     47.86765402777778,
+     53.22062730324073
+    ]
+   },
+   "both_to_base": {
+    "mean": 73.90546180555556,
+    "lo": 69.61377568462726,
+    "hi": 78.19714792648386,
+    "se": 1.8149547937848765,
+    "n": 8,
+    "n_neg": 0,
+    "n_pos": 8,
+    "per_fold": [
+     73.33083333333335,
+     77.70930555555556,
+     70.10452777777779,
+     78.19763888888889,
+     71.63250000000001,
+     68.78638888888888,
+     75.35138888888889,
+     76.13111111111111
+    ]
+   },
+   "chip_F_sw_reference": {
+    "mean": 61.284701967592596,
+    "lo": 56.25590427193434,
+    "hi": 66.31349966325085,
+    "se": 2.126679404675358,
+    "n": 8,
+    "n_neg": 0,
+    "n_pos": 8,
+    "per_fold": [
+     56.850833333333334,
+     63.082361111111105,
+     55.664722222222224,
+     66.53208333333335,
+     61.301712962962974,
+     58.34048611111111,
+     62.028055555555554,
+     66.47736111111112
+    ]
+   }
+  },
+  "conditional_same_base_given_both_to_base": 76.65073524627208,
+  "top1_absorber_same_types": 32,
+  "absorber_profile_cosine_median": 0.979634799735912,
+  "per_type_diff": {
+   "n_types": 40,
+   "n_chip_higher": 19,
+   "n_chip_lower": 21,
+   "median": -0.23611111111110744,
+   "min": -9.586111111111094,
+   "max": 9.14999999999997,
+   "note": "types share folds (5 per fold), so types are not independent units; no test"
+  },
+  "subclass_covariate": {
+   "n_flagged": 31,
+   "n_unflagged": 9,
+   "mean_flagged": -0.029301075268814356,
+   "mean_unflagged": -1.9741512345678984
+  }
+ },
+ "absorbers": {
+  "rows": [
+   {
+    "base_type": "SDLG_ZL40F",
+    "subclass": "Shovel_Loader",
+    "chip_mass_per_new_type": 5.321646825396826,
+    "ncm_mass_per_new_type": 5.660238095238095,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Great_Wall_Voleex_C50",
+    "subclass": "Large_Car",
+    "chip_mass_per_new_type": 5.163710317460318,
+    "ncm_mass_per_new_type": 4.946190476190476,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Changlin_8228-5",
+    "subclass": "Road_Roller",
+    "chip_mass_per_new_type": 4.26047619047619,
+    "ncm_mass_per_new_type": 4.374761904761904,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Hawtai_EV160B",
+    "subclass": "Mini_Car",
+    "chip_mass_per_new_type": 3.833412698412699,
+    "ncm_mass_per_new_type": 3.5345238095238094,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "JAC_Junling",
+    "subclass": "Light_PV",
+    "chip_mass_per_new_type": 3.7302579365079365,
+    "ncm_mass_per_new_type": 5.701666666666665,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Wuling_Rongguang_V",
+    "subclass": "Small_Bus",
+    "chip_mass_per_new_type": 3.4532023809523813,
+    "ncm_mass_per_new_type": 3.1076190476190466,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Mitsubishi_Outlander_2003",
+    "subclass": "Compact_SUV",
+    "chip_mass_per_new_type": 3.3806746031746044,
+    "ncm_mass_per_new_type": 4.534047619047619,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "CNHTC_HOWO",
+    "subclass": "Mixer_Truck",
+    "chip_mass_per_new_type": 3.3702182539682513,
+    "ncm_mass_per_new_type": 3.0861904761904757,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Chang'an_Starlight_4500",
+    "subclass": "Small_Bus",
+    "chip_mass_per_new_type": 3.3685198412698427,
+    "ncm_mass_per_new_type": 4.461428571428571,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "WAW_Aochi_Hongrui",
+    "subclass": "Medium_TT",
+    "chip_mass_per_new_type": 3.1568253968253974,
+    "ncm_mass_per_new_type": 2.5930952380952377,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Lveco_Proud_2009",
+    "subclass": "ECV",
+    "chip_mass_per_new_type": 3.1353571428571425,
+    "ncm_mass_per_new_type": 2.9769047619047617,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Foton_BJ1045V9JB5-54",
+    "subclass": "Light_DT",
+    "chip_mass_per_new_type": 2.8209523809523804,
+    "ncm_mass_per_new_type": 2.5649999999999995,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "FAW_Jiabao_T51",
+    "subclass": "Light_DT",
+    "chip_mass_per_new_type": 2.7770833333333345,
+    "ncm_mass_per_new_type": 2.777619047619048,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "JINBEI_SY5033XJH",
+    "subclass": "Ambulance",
+    "chip_mass_per_new_type": 2.722916666666666,
+    "ncm_mass_per_new_type": 2.421428571428571,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Dongfeng_Tianjin_DFH2200B",
+    "subclass": "Heavy_DT",
+    "chip_mass_per_new_type": 2.6546825396825398,
+    "ncm_mass_per_new_type": 2.0647619047619044,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "FAW_J6P",
+    "subclass": "Heavy_FT",
+    "chip_mass_per_new_type": 2.480932539682539,
+    "ncm_mass_per_new_type": 2.3357142857142863,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Chevrolet_Blazer_1998",
+    "subclass": "Medium_SUV",
+    "chip_mass_per_new_type": 2.4369246031746026,
+    "ncm_mass_per_new_type": 2.448571428571429,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Dongfeng_EQ6608LTV",
+    "subclass": "Medium_Bus",
+    "chip_mass_per_new_type": 2.403353174603175,
+    "ncm_mass_per_new_type": 2.4090476190476187,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Dongfeng_Forthing_Lingzhi",
+    "subclass": "Small_Bus",
+    "chip_mass_per_new_type": 2.2983134920634924,
+    "ncm_mass_per_new_type": 2.8952380952380956,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Dongfeng_Duolika",
+    "subclass": "Medium_TT",
+    "chip_mass_per_new_type": 2.1215873015873012,
+    "ncm_mass_per_new_type": 1.8671428571428565,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "WAW_Aochi_1800",
+    "subclass": "Light_DT",
+    "chip_mass_per_new_type": 1.9786111111111098,
+    "ncm_mass_per_new_type": 1.7083333333333337,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Chang'an_CS75_Plus",
+    "subclass": "Medium_SUV",
+    "chip_mass_per_new_type": 1.8902380952380953,
+    "ncm_mass_per_new_type": 1.5735714285714288,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Yutong_ZK6120HY1",
+    "subclass": "Large_Bus",
+    "chip_mass_per_new_type": 1.8323809523809522,
+    "ncm_mass_per_new_type": 1.689047619047619,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Buick_Excelle_GT",
+    "subclass": "Medium_Car",
+    "chip_mass_per_new_type": 1.8165079365079362,
+    "ncm_mass_per_new_type": 1.5504761904761903,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Dongfeng_Tianjin_KR230",
+    "subclass": "Heavy_ST",
+    "chip_mass_per_new_type": 1.7975793650793643,
+    "ncm_mass_per_new_type": 1.550238095238096,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Chery_qq3",
+    "subclass": "Mini_Car",
+    "chip_mass_per_new_type": 1.66531746031746,
+    "ncm_mass_per_new_type": 1.6209523809523805,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "MAXUS_V80",
+    "subclass": "Medium_Bus",
+    "chip_mass_per_new_type": 1.661595238095238,
+    "ncm_mass_per_new_type": 1.276428571428572,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Great_Wall_poer",
+    "subclass": "Pickup",
+    "chip_mass_per_new_type": 1.6515476190476184,
+    "ncm_mass_per_new_type": 1.2466666666666666,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Jeep_Patriot",
+    "subclass": "Compact_SUV",
+    "chip_mass_per_new_type": 1.6194642857142858,
+    "ncm_mass_per_new_type": 1.946190476190476,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Changfeng_Cheetah_CFA6473C",
+    "subclass": "Medium_SUV",
+    "chip_mass_per_new_type": 1.600238095238095,
+    "ncm_mass_per_new_type": 1.5728571428571427,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "SHACMAN_DeLong_X3000",
+    "subclass": "Heavy_ST",
+    "chip_mass_per_new_type": 1.4524603174603177,
+    "ncm_mass_per_new_type": 1.0647619047619048,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Hyundai_HLF25_II",
+    "subclass": "Forklift",
+    "chip_mass_per_new_type": 1.4474404761904758,
+    "ncm_mass_per_new_type": 1.1207142857142858,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Lincoln_MKC",
+    "subclass": "Compact_SUV",
+    "chip_mass_per_new_type": 1.3951984126984125,
+    "ncm_mass_per_new_type": 1.4307142857142858,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Yangzi_YZK6590XCA",
+    "subclass": "Medium_Bus",
+    "chip_mass_per_new_type": 1.2120238095238094,
+    "ncm_mass_per_new_type": 1.1888095238095235,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Buick_GL8",
+    "subclass": "Small_Bus",
+    "chip_mass_per_new_type": 1.1984126984126982,
+    "ncm_mass_per_new_type": 1.0480952380952375,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Huanghai_N1",
+    "subclass": "Pickup",
+    "chip_mass_per_new_type": 1.1631746031746026,
+    "ncm_mass_per_new_type": 1.2299999999999998,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Hongqi_CA7180A3E",
+    "subclass": "Large_Car",
+    "chip_mass_per_new_type": 1.1452658730158731,
+    "ncm_mass_per_new_type": 1.5611904761904758,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Chery_Arrizo 5",
+    "subclass": "Medium_Car",
+    "chip_mass_per_new_type": 1.1049999999999998,
+    "ncm_mass_per_new_type": 1.2238095238095237,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "Hongqi_h5",
+    "subclass": "Large_Car",
+    "chip_mass_per_new_type": 0.8593253968253969,
+    "ncm_mass_per_new_type": 0.6761904761904761,
+    "n_new_types_exposed": 35
+   },
+   {
+    "base_type": "SHACMAN_DeLong_M3000",
+    "subclass": "Heavy_FT",
+    "chip_mass_per_new_type": 0.7629761904761904,
+    "ncm_mass_per_new_type": 0.8166666666666669,
+    "n_new_types_exposed": 35
+   }
+  ],
+  "spearman_chip_vs_ncm": 0.9485928705440902,
+  "share_top5_chip": 23.696758274683944,
+  "share_top5_ncm": 26.959733535600037,
+  "note": "mass = average fraction of a new type's test images (tie credit) assigned to this base type, over the 35 new types it faced as a base type (7 folds x 5)"
+ },
+ "checks": {
+  "max_abs_dev_vs_registered_per_type": 3.552713678800501e-14,
+  "chip_new_mean": 11.761440972222228,
+  "ncm_new_mean": 12.228333333333337
+ },
+ "agreement_definition": "image_level_same_base_class = mean over images and repeats of sum_b p_chip(b) p_ncm(b) over base classes b (p = tie-credit distribution); baseline = sum_b m_chip(b|type) m_ncm(b|type) with m the per-type mean distribution, i.e. agreement expected if the two learners erred independently given the type"
+}

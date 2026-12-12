@@ -1,0 +1,18 @@
+{
+ "check": "P0: software backend vs saved V7 AKD1500 features, 15-degree rows only",
+ "n_per_fold": 200,
+ "folds": {
+  "0": {
+   "ceil": 0.5,
+   "n_train": 160,
+   "n_val": 40,
+   "n_rows_differing": 0,
+   "n_bits_differing": 0,
+   "PASS": true,
+   "ms_per_img_sw": 7.32,
+   "wall_s": 6.9,
+   "model_sha256": "ce9322f5987d899d1feb9714560abfd9dec9f712ba05cf0667e836baae3a2f0a"
+  }
+ },
+ "PASS": true
+}

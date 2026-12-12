@@ -1,0 +1,198 @@
+{
+ "akida": "2.19.3",
+ "device": "BC.A1.003.009",
+ "device_ip": "IpVersion.v1",
+ "DIM": 2048,
+ "NC": 40,
+ "n_train": 400,
+ "n_query": 400,
+ "W": 240,
+ "LC": 0.1,
+ "data_sha": "aae2e328d80e87c4",
+ "cases": {
+  "npc1": {
+   "init": {
+    "shape": [
+     1,
+     1,
+     2048,
+     40
+    ],
+    "dtype": "int8",
+    "values": [
+     0,
+     1
+    ],
+    "ones_per_neuron_min_max": [
+     240,
+     240
+    ],
+    "sw_vs_sw_same_process_identical": false,
+    "sw_vs_sw_identical_after_np_seed": false,
+    "hw_fresh_vs_sw_identical": false,
+    "frac_bits_equal_sw_sw": 0.79326171875,
+    "sha_sw1": "34ea11b14bc9e144",
+    "sha_hw_fresh": "de6f804a8612e228",
+    "threshold_learning_init_unique": [
+     0
+    ],
+    "backend_unmapped": [
+     "Software"
+    ],
+    "backend_mapped": [
+     "Hardware"
+    ]
+   },
+   "forward_pre_fit": {
+    "shape": [
+     4,
+     1,
+     1,
+     40
+    ],
+    "dtype": "int32"
+   },
+   "hw_init_preserved_after_set_and_map": true,
+   "sw_vs_hw_same_init": {
+    "weights_identical": false,
+    "weights_bit_agreement": 0.9483642578125,
+    "neurons_with_identical_weights": 0,
+    "n_neurons": 40,
+    "threshold_learning_identical": false,
+    "neurons_changed_by_fit_sw": 40,
+    "neurons_threshold_learning_gt0_sw": 40,
+    "potentials_identical": false,
+    "potential_max_abs_diff": 17,
+    "argmax_neuron_agreement": 0.695,
+    "argmax_groupmax_agreement": 0.695,
+    "potential_dtype_shape_hw": [
+     "int64",
+     [
+      400,
+      40
+     ]
+    ],
+    "potential_range_hw": [
+     7,
+     165
+    ],
+    "t_fit_400_sw_s": 0.030296859913505614,
+    "t_fit_400_hw_s": 0.02446782903280109,
+    "t_fwd_400_sw_s": 0.005470326985232532,
+    "t_fwd_400_hw_s": 0.027678471989929676
+   },
+   "sw_potential_equals_binary_dot": true,
+   "sw_potential_vs_dot_max_abs_diff": 0,
+   "sw_vs_hw_independent_init": {
+    "weights_identical": false,
+    "argmax_groupmax_agreement": 0.655
+   },
+   "sw_batch_vs_per_sample_weights_identical": true,
+   "sw_learn_copy_to_hw_potentials_identical": true,
+   "predict_hw": {
+    "ok": true,
+    "shape": [
+     4,
+     1,
+     1,
+     40
+    ],
+    "dtype": "float32"
+   }
+  },
+  "npc2": {
+   "init": {
+    "shape": [
+     1,
+     1,
+     2048,
+     80
+    ],
+    "dtype": "int8",
+    "values": [
+     0,
+     1
+    ],
+    "ones_per_neuron_min_max": [
+     240,
+     240
+    ],
+    "sw_vs_sw_same_process_identical": false,
+    "sw_vs_sw_identical_after_np_seed": false,
+    "hw_fresh_vs_sw_identical": false,
+    "frac_bits_equal_sw_sw": 0.79295654296875,
+    "sha_sw1": "f31a97e97a5ff1e4",
+    "sha_hw_fresh": "725cc2e02c924945",
+    "threshold_learning_init_unique": [
+     0
+    ],
+    "backend_unmapped": [
+     "Software"
+    ],
+    "backend_mapped": [
+     "Hardware"
+    ]
+   },
+   "forward_pre_fit": {
+    "shape": [
+     4,
+     1,
+     1,
+     80
+    ],
+    "dtype": "int32"
+   },
+   "hw_init_preserved_after_set_and_map": true,
+   "sw_vs_hw_same_init": {
+    "weights_identical": false,
+    "weights_bit_agreement": 0.94346923828125,
+    "neurons_with_identical_weights": 0,
+    "n_neurons": 80,
+    "threshold_learning_identical": false,
+    "neurons_changed_by_fit_sw": 80,
+    "neurons_threshold_learning_gt0_sw": 80,
+    "potentials_identical": false,
+    "potential_max_abs_diff": 17,
+    "argmax_neuron_agreement": 0.4025,
+    "argmax_groupmax_agreement": 0.6825,
+    "potential_dtype_shape_hw": [
+     "int64",
+     [
+      400,
+      80
+     ]
+    ],
+    "potential_range_hw": [
+     7,
+     169
+    ],
+    "t_fit_400_sw_s": 0.04396405001170933,
+    "t_fit_400_hw_s": 0.029132918105460703,
+    "t_fwd_400_sw_s": 0.0017653040122240782,
+    "t_fwd_400_hw_s": 0.030464648036286235
+   },
+   "sw_potential_equals_binary_dot": true,
+   "sw_potential_vs_dot_max_abs_diff": 0,
+   "sw_vs_hw_independent_init": {
+    "weights_identical": false,
+    "argmax_groupmax_agreement": 0.715
+   },
+   "sw_batch_vs_per_sample_weights_identical": true,
+   "sw_learn_copy_to_hw_potentials_identical": true,
+   "predict_hw": {
+    "ok": true,
+    "shape": [
+     4,
+     1,
+     1,
+     80
+    ],
+    "dtype": "float32"
+   }
+  }
+ },
+ "scale_fit7000_sw_s": 0.11025686701759696,
+ "scale_fwd7000_sw_s": 0.023027679068036377,
+ "scale_fit7000_hw_s": 0.36429829406552017,
+ "scale_fwd7000_hw_s": 0.34067898406647146
+}

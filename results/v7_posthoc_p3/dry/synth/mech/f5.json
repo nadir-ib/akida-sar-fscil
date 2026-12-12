@@ -1,0 +1,11 @@
+{
+ "checks": [
+  {
+   "final_weights": true,
+   "final_TL": true,
+   "base_weights": true
+  }
+ ],
+ "n_items_new_per_rep": 125,
+ "n_items_base_rep0": 5600
+}

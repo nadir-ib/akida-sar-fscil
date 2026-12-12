@@ -1,0 +1,274 @@
+{
+ "0": {
+  "n_pb": 30,
+  "n_pn": 5,
+  "n_reps": 5,
+  "shots_per_class": [
+   5
+  ],
+  "shot_rows_are_train_rows_of_class": true,
+  "min_shot_az_gap_deg": 10.0,
+  "n_queries": 1400,
+  "query_classes": 35,
+  "n_pseudo_base_rows": 4800,
+  "ytr_max": 34,
+  "yva_max": 34,
+  "eq_rule_core": true,
+  "eq_host_tuning": true,
+  "devices": [
+   "None"
+  ],
+  "plasticity": [
+   1.0,
+   0.10000000149011612,
+   0.25
+  ],
+  "keys_read": [
+   "Ctr",
+   "Cva",
+   "Ftr",
+   "Fva",
+   "tr_az",
+   "ytr",
+   "yva"
+  ]
+ },
+ "1": {
+  "n_pb": 30,
+  "n_pn": 5,
+  "n_reps": 5,
+  "shots_per_class": [
+   5
+  ],
+  "shot_rows_are_train_rows_of_class": true,
+  "min_shot_az_gap_deg": 10.0,
+  "n_queries": 1400,
+  "query_classes": 35,
+  "n_pseudo_base_rows": 4800,
+  "ytr_max": 34,
+  "yva_max": 34,
+  "eq_rule_core": true,
+  "eq_host_tuning": true,
+  "devices": [
+   "None"
+  ],
+  "plasticity": [
+   1.0,
+   0.10000000149011612,
+   0.25
+  ],
+  "keys_read": [
+   "Ctr",
+   "Cva",
+   "Ftr",
+   "Fva",
+   "tr_az",
+   "ytr",
+   "yva"
+  ]
+ },
+ "2": {
+  "n_pb": 30,
+  "n_pn": 5,
+  "n_reps": 5,
+  "shots_per_class": [
+   5
+  ],
+  "shot_rows_are_train_rows_of_class": true,
+  "min_shot_az_gap_deg": 10.0,
+  "n_queries": 1400,
+  "query_classes": 35,
+  "n_pseudo_base_rows": 4800,
+  "ytr_max": 34,
+  "yva_max": 34,
+  "eq_rule_core": true,
+  "eq_host_tuning": true,
+  "devices": [
+   "None"
+  ],
+  "plasticity": [
+   1.0,
+   0.10000000149011612,
+   0.25
+  ],
+  "keys_read": [
+   "Ctr",
+   "Cva",
+   "Ftr",
+   "Fva",
+   "tr_az",
+   "ytr",
+   "yva"
+  ]
+ },
+ "3": {
+  "n_pb": 30,
+  "n_pn": 5,
+  "n_reps": 5,
+  "shots_per_class": [
+   5
+  ],
+  "shot_rows_are_train_rows_of_class": true,
+  "min_shot_az_gap_deg": 10.0,
+  "n_queries": 1400,
+  "query_classes": 35,
+  "n_pseudo_base_rows": 4800,
+  "ytr_max": 34,
+  "yva_max": 34,
+  "eq_rule_core": true,
+  "eq_host_tuning": true,
+  "devices": [
+   "None"
+  ],
+  "plasticity": [
+   1.0,
+   0.10000000149011612,
+   0.25
+  ],
+  "keys_read": [
+   "Ctr",
+   "Cva",
+   "Ftr",
+   "Fva",
+   "tr_az",
+   "ytr",
+   "yva"
+  ]
+ },
+ "4": {
+  "n_pb": 30,
+  "n_pn": 5,
+  "n_reps": 5,
+  "shots_per_class": [
+   5
+  ],
+  "shot_rows_are_train_rows_of_class": true,
+  "min_shot_az_gap_deg": 10.0,
+  "n_queries": 1400,
+  "query_classes": 35,
+  "n_pseudo_base_rows": 4800,
+  "ytr_max": 34,
+  "yva_max": 34,
+  "eq_rule_core": true,
+  "eq_host_tuning": true,
+  "devices": [
+   "None"
+  ],
+  "plasticity": [
+   1.0,
+   0.10000000149011612,
+   0.25
+  ],
+  "keys_read": [
+   "Ctr",
+   "Cva",
+   "Ftr",
+   "Fva",
+   "tr_az",
+   "ytr",
+   "yva"
+  ]
+ },
+ "5": {
+  "n_pb": 30,
+  "n_pn": 5,
+  "n_reps": 5,
+  "shots_per_class": [
+   5
+  ],
+  "shot_rows_are_train_rows_of_class": true,
+  "min_shot_az_gap_deg": 10.0,
+  "n_queries": 1400,
+  "query_classes": 35,
+  "n_pseudo_base_rows": 4800,
+  "ytr_max": 34,
+  "yva_max": 34,
+  "eq_rule_core": true,
+  "eq_host_tuning": true,
+  "devices": [
+   "None"
+  ],
+  "plasticity": [
+   1.0,
+   0.10000000149011612,
+   0.25
+  ],
+  "keys_read": [
+   "Ctr",
+   "Cva",
+   "Ftr",
+   "Fva",
+   "tr_az",
+   "ytr",
+   "yva"
+  ]
+ },
+ "6": {
+  "n_pb": 30,
+  "n_pn": 5,
+  "n_reps": 5,
+  "shots_per_class": [
+   5
+  ],
+  "shot_rows_are_train_rows_of_class": true,
+  "min_shot_az_gap_deg": 10.0,
+  "n_queries": 1400,
+  "query_classes": 35,
+  "n_pseudo_base_rows": 4800,
+  "ytr_max": 34,
+  "yva_max": 34,
+  "eq_rule_core": true,
+  "eq_host_tuning": true,
+  "devices": [
+   "None"
+  ],
+  "plasticity": [
+   1.0,
+   0.10000000149011612,
+   0.25
+  ],
+  "keys_read": [
+   "Ctr",
+   "Cva",
+   "Ftr",
+   "Fva",
+   "tr_az",
+   "ytr",
+   "yva"
+  ]
+ },
+ "7": {
+  "n_pb": 30,
+  "n_pn": 5,
+  "n_reps": 5,
+  "shots_per_class": [
+   5
+  ],
+  "shot_rows_are_train_rows_of_class": true,
+  "min_shot_az_gap_deg": 10.0,
+  "n_queries": 1400,
+  "query_classes": 35,
+  "n_pseudo_base_rows": 4800,
+  "ytr_max": 34,
+  "yva_max": 34,
+  "eq_rule_core": true,
+  "eq_host_tuning": true,
+  "devices": [
+   "None"
+  ],
+  "plasticity": [
+   1.0,
+   0.10000000149011612,
+   0.25
+  ],
+  "keys_read": [
+   "Ctr",
+   "Cva",
+   "Ftr",
+   "Fva",
+   "tr_az",
+   "ytr",
+   "yva"
+  ]
+ }
+}

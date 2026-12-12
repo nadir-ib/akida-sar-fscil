@@ -1,0 +1,22 @@
+{
+ "status": "completed",
+ "n_folds_done": 8,
+ "folds_failed": [],
+ "region": "NL",
+ "primary": {
+  "est": 0.952006952772543,
+  "LB": 0.7859520535803355,
+  "UB": 1.2115477496940819,
+  "kind": "bounded",
+  "half_width": 0.21279784805687318
+ },
+ "imprecise": false,
+ "robust_label": "robust",
+ "mechanism_clause": null,
+ "key_secondary_sentence": null,
+ "S5a": false,
+ "S5b": true,
+ "assay_sensitivity": true,
+ "title_row": "New radar target classes stay near chance for on-chip and host learners alike",
+ "synthetic": false
+}

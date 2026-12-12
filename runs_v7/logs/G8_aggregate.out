@@ -1,0 +1,8 @@
+/home/umut/DEV/Radar-Classification/exp/v7_aggregate.py:418: RuntimeWarning: Mean of empty slice
+  cur_c.append(100 * np.nanmean(np.array(c1_, float), 0)); cur_h.append(100 * np.nanmean(np.array(c2_, float), 0))
+/home/umut/DEV/Radar-Classification/exp/v7_aggregate.py:426: RuntimeWarning: Mean of empty slice
+  base_grid=grid.tolist(), curve_chip_F=np.nanmean(np.array(cur_c), 0).tolist(),
+/home/umut/DEV/Radar-Classification/exp/v7_aggregate.py:427: RuntimeWarning: Mean of empty slice
+  curve_host_ncm_aug=np.nanmean(np.array(cur_h), 0).tolist(), n_beta=n_beta,
+/home/umut/DEV/Radar-Classification/docs/paper/evidence/v7/summary_EOC.json
+/home/umut/DEV/Radar-Classification/docs/paper/evidence/v7/decision.json

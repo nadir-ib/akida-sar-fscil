@@ -1,0 +1,103 @@
+{
+ "question": "Where do the counts 1345, 1345, 21 and 1366 in Section 3.2 come from?",
+ "method": "Counted directly from the working copy of the public SAMPLE release, the same tree exp/data_sample.py reads.",
+ "base": "/home/umut/DEV/Radar-Classification/data_sample/png_images",
+ "reps": {
+  "qpm": {
+   "real": {
+    "total": 1345,
+    "per_class": {
+     "2s1": 174,
+     "bmp2": 107,
+     "btr70": 92,
+     "m1": 129,
+     "m2": 128,
+     "m35": 129,
+     "m548": 128,
+     "m60": 176,
+     "t72": 108,
+     "zsu23": 174
+    },
+    "per_elevation": {
+     "014": 96,
+     "015": 197,
+     "016": 513,
+     "017": 539
+    }
+   },
+   "synth": {
+    "total": 1345,
+    "per_class": {
+     "2s1": 174,
+     "bmp2": 107,
+     "btr70": 92,
+     "m1": 129,
+     "m2": 128,
+     "m35": 129,
+     "m548": 128,
+     "m60": 176,
+     "t72": 108,
+     "zsu23": 174
+    },
+    "per_elevation": {
+     "014": 96,
+     "015": 197,
+     "016": 513,
+     "017": 539
+    }
+   }
+  },
+  "decibel": {
+   "real": {
+    "total": 1345,
+    "per_class": {
+     "2s1": 174,
+     "bmp2": 107,
+     "btr70": 92,
+     "m1": 129,
+     "m2": 128,
+     "m35": 129,
+     "m548": 128,
+     "m60": 176,
+     "t72": 108,
+     "zsu23": 174
+    },
+    "per_elevation": {
+     "014": 96,
+     "015": 197,
+     "016": 513,
+     "017": 539
+    }
+   },
+   "synth": {
+    "total": 1345,
+    "per_class": {
+     "2s1": 174,
+     "bmp2": 107,
+     "btr70": 92,
+     "m1": 129,
+     "m2": 128,
+     "m35": 129,
+     "m548": 128,
+     "m60": 176,
+     "t72": 108,
+     "zsu23": 174
+    },
+    "per_elevation": {
+     "014": 96,
+     "015": 197,
+     "016": 513,
+     "017": 539
+    }
+   }
+  }
+ },
+ "headline": {
+  "measured_images": 1345,
+  "synthetic_images": 1345,
+  "dataset_paper_total": 1366,
+  "source_of_1366": "Lewis et al., Proc. SPIE 10987, 109870H (2019), Table 5, \"Distribution of publicly available SAMPLE data for each class\"",
+  "shortfall": 21
+ },
+ "note": "The shortfall is recorded and does not affect the partitioning rule, which is defined by elevation and class, not by absolute counts."
+}

@@ -1,0 +1,11 @@
+
+### 2026-10-15 15:36:29 joint try 1: taskset -c 0-3,6-31 timeout 259200 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/v7_joint_reference.py --require-freeze
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1792079316.665720 3141725 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1792079316.668316 3141725 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1792079316.674822 3141725 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792079316.674833 3141725 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792079316.674834 3141725 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792079316.674835 3141725 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+joint reference written: /home/umut/DEV/Radar-Classification/runs_v7/JOINT/joint_reference.json

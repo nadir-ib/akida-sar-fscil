@@ -1,0 +1,1139 @@
+{
+ "label": "ADDENDUM V7-P3 (DEV-010): POST HOC with respect to FROZEN_PROTOCOL_V7; descriptive; host-only; akida software backend; not confirmatory | P3-3 binary prototype as learning-layer weights",
+ "constraint": {
+  "n_columns": 9600,
+  "n_violations": 0,
+  "violations": []
+ },
+ "software_fold0": {
+  "queries": "test_30",
+  "W": 445,
+  "reps": [
+   {
+    "rep": 0,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 1,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 2,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 3,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 4,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 5,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 6,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 7,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 8,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 9,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 10,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 11,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 12,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 13,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 14,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 15,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 16,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 17,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 18,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 19,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 20,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 21,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 22,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 23,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 24,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 25,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 26,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 27,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 28,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   },
+   {
+    "rep": 29,
+    "learning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "learning_npc10": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    },
+    "nonlearning_npc1": {
+     "accepted": true,
+     "readback_equal": true,
+     "ones_per_unit": [
+      445
+     ],
+     "potentials_diff_entries": 0,
+     "n_rows": 16000,
+     "scores_diff_entries": 0,
+     "argmax_set_diff_rows": 0
+    }
+   }
+  ]
+ },
+ "software_fold0_totals": {
+  "learning_npc1": {
+   "potentials_diff_entries": 0,
+   "scores_diff_entries": 0,
+   "argmax_set_diff_rows": 0,
+   "all_accepted": true,
+   "all_readback_equal": true
+  },
+  "learning_npc10": {
+   "potentials_diff_entries": 0,
+   "scores_diff_entries": 0,
+   "argmax_set_diff_rows": 0,
+   "all_accepted": true,
+   "all_readback_equal": true
+  },
+  "nonlearning_npc1": {
+   "potentials_diff_entries": 0,
+   "scores_diff_entries": 0,
+   "argmax_set_diff_rows": 0,
+   "all_accepted": true,
+   "all_readback_equal": true
+  }
+ },
+ "wording": "In the software backend, the host-computed binary prototype could be written into the learning layer, and into a non-learning layer, and reproduced the host's prototype scores exactly.",
+ "constraint_wording": "every prototype column had exactly W ones",
+ "env": {
+  "python": "3.12.3",
+  "akida": "2.19.3",
+  "numpy": "2.1.3",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.0",
+  "gate": "verify_freeze(docs/paper/evidence/v7_posthoc_p3/FREEZE_P3.sha256, v7_posthoc_p3_proto.py)",
+  "sha256": {
+   "docs/paper/evidence/v7_posthoc_p3/ADDENDUM_V7_P3.md": "e08f37819b49f2eca0c4fdb45fa9395a30701fa3f046593c1ed08a662b7278aa",
+   "exp/v7_posthoc_p3_analyze.py": "cf4d5b16ef41378819f6ed2fb2b484d28966d7980103e5c40d7f2f95cc5ddbda",
+   "exp/v7_posthoc_p3_common.py": "23bc16277b0e958d9bf3ed188d14405d1c9a54854c60f345ae01569730fb60c1",
+   "exp/v7_posthoc_p3_mech.py": "e7cd6fec7b973ba3c42f57f5f5ca80ae9ac3564677dba931bc5c234688d02b4b",
+   "exp/v7_posthoc_p3_proto.py": "29463ee8b76f8c176ba5e130584a6e1df952aea01732d5017a9b7f81a30cc19d",
+   "exp/v7_posthoc_p3_synthcheck.py": "9b9cf4ec570c0752d7e65d578605c29575ca71b1f851c273f6e6262521cbac56",
+   "exp/v7_posthoc_p3_test.py": "84e5d7860a2dc8109f3e7ed67a1dbc07386622fcf0ff20e532b3dad5306e54bf",
+   "exp/v7_posthoc_p3_tune_host.py": "0ad61b438e952dfd045250e293ea3b4b3d499fd44f0a8e4cbe348355cc1d0bd9",
+   "exp/v7_posthoc_p3_tune_rule.py": "8f130d840d1052eef5e0296d4fbdd0154902f9f79859cedbcc2fea560133c806"
+  }
+ },
+ "wall_s": 35.633862560847774
+}

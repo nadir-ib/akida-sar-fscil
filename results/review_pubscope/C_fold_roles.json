@@ -1,0 +1,412 @@
+{
+ "folds": {
+  "0": {
+   "n_base": 35,
+   "n_new": 5,
+   "base_new_disjoint": true,
+   "new_is_group_f": true,
+   "roles_of_base_types": [
+    [
+     "train",
+     "val",
+     "test30",
+     "test45"
+    ]
+   ],
+   "roles_of_new_types": [
+    [
+     "pool",
+     "test30",
+     "test45"
+    ]
+   ],
+   "new_types_have_train_or_val": false,
+   "n_file_entries": 40000,
+   "n_distinct_files": 40000,
+   "files_in_two_roles": 0,
+   "arrays_meta_pixel_dups_within_role": {
+    "train": 0,
+    "val": 0,
+    "pool": 0,
+    "test30": 0,
+    "test45": 0
+   },
+   "arrays_npz_sha256": "f04f0aade29bc227519e020008c7e1aab98c9a34dbee96dedd5d8f85baacfe48",
+   "arrays_npz_sha_eq_meta": true,
+   "backbone_arrays_sha256_eq_npz": true,
+   "backbone_n_base": 35,
+   "backbone_n_train_aug": 16800,
+   "backbone_n_val": 1400,
+   "ytr_range": [
+    0,
+    34
+   ],
+   "ytr_n": 5600,
+   "ytr_classes": 35,
+   "yva_range": [
+    0,
+    34
+   ],
+   "yva_n": 1400,
+   "base_labels_are_ids_0_34": true
+  },
+  "1": {
+   "n_base": 35,
+   "n_new": 5,
+   "base_new_disjoint": true,
+   "new_is_group_f": true,
+   "roles_of_base_types": [
+    [
+     "train",
+     "val",
+     "test30",
+     "test45"
+    ]
+   ],
+   "roles_of_new_types": [
+    [
+     "pool",
+     "test30",
+     "test45"
+    ]
+   ],
+   "new_types_have_train_or_val": false,
+   "n_file_entries": 40000,
+   "n_distinct_files": 40000,
+   "files_in_two_roles": 0,
+   "arrays_meta_pixel_dups_within_role": {
+    "train": 0,
+    "val": 0,
+    "pool": 0,
+    "test30": 0,
+    "test45": 0
+   },
+   "arrays_npz_sha256": "170810fba15ec005a13082c94febc657ce9a7d4471f0824666fc38fcf7bd13fd",
+   "arrays_npz_sha_eq_meta": true,
+   "backbone_arrays_sha256_eq_npz": true,
+   "backbone_n_base": 35,
+   "backbone_n_train_aug": 16800,
+   "backbone_n_val": 1400,
+   "ytr_range": [
+    0,
+    34
+   ],
+   "ytr_n": 5600,
+   "ytr_classes": 35,
+   "yva_range": [
+    0,
+    34
+   ],
+   "yva_n": 1400,
+   "base_labels_are_ids_0_34": true
+  },
+  "2": {
+   "n_base": 35,
+   "n_new": 5,
+   "base_new_disjoint": true,
+   "new_is_group_f": true,
+   "roles_of_base_types": [
+    [
+     "train",
+     "val",
+     "test30",
+     "test45"
+    ]
+   ],
+   "roles_of_new_types": [
+    [
+     "pool",
+     "test30",
+     "test45"
+    ]
+   ],
+   "new_types_have_train_or_val": false,
+   "n_file_entries": 40000,
+   "n_distinct_files": 40000,
+   "files_in_two_roles": 0,
+   "arrays_meta_pixel_dups_within_role": {
+    "train": 0,
+    "val": 0,
+    "pool": 0,
+    "test30": 0,
+    "test45": 0
+   },
+   "arrays_npz_sha256": "97a9db3ba7ad6b1a25402eb5d06435491f4fc78a89af3a0438701ee4c10cd8a3",
+   "arrays_npz_sha_eq_meta": true,
+   "backbone_arrays_sha256_eq_npz": true,
+   "backbone_n_base": 35,
+   "backbone_n_train_aug": 16800,
+   "backbone_n_val": 1400,
+   "ytr_range": [
+    0,
+    34
+   ],
+   "ytr_n": 5600,
+   "ytr_classes": 35,
+   "yva_range": [
+    0,
+    34
+   ],
+   "yva_n": 1400,
+   "base_labels_are_ids_0_34": true
+  },
+  "3": {
+   "n_base": 35,
+   "n_new": 5,
+   "base_new_disjoint": true,
+   "new_is_group_f": true,
+   "roles_of_base_types": [
+    [
+     "train",
+     "val",
+     "test30",
+     "test45"
+    ]
+   ],
+   "roles_of_new_types": [
+    [
+     "pool",
+     "test30",
+     "test45"
+    ]
+   ],
+   "new_types_have_train_or_val": false,
+   "n_file_entries": 40000,
+   "n_distinct_files": 40000,
+   "files_in_two_roles": 0,
+   "arrays_meta_pixel_dups_within_role": {
+    "train": 0,
+    "val": 0,
+    "pool": 0,
+    "test30": 0,
+    "test45": 0
+   },
+   "arrays_npz_sha256": "8f2f192e699c0007e03171c1a3333d32785526cdde8e7a91fb20fd19d5d4487d",
+   "arrays_npz_sha_eq_meta": true,
+   "backbone_arrays_sha256_eq_npz": true,
+   "backbone_n_base": 35,
+   "backbone_n_train_aug": 16800,
+   "backbone_n_val": 1400,
+   "ytr_range": [
+    0,
+    34
+   ],
+   "ytr_n": 5600,
+   "ytr_classes": 35,
+   "yva_range": [
+    0,
+    34
+   ],
+   "yva_n": 1400,
+   "base_labels_are_ids_0_34": true
+  },
+  "4": {
+   "n_base": 35,
+   "n_new": 5,
+   "base_new_disjoint": true,
+   "new_is_group_f": true,
+   "roles_of_base_types": [
+    [
+     "train",
+     "val",
+     "test30",
+     "test45"
+    ]
+   ],
+   "roles_of_new_types": [
+    [
+     "pool",
+     "test30",
+     "test45"
+    ]
+   ],
+   "new_types_have_train_or_val": false,
+   "n_file_entries": 40000,
+   "n_distinct_files": 40000,
+   "files_in_two_roles": 0,
+   "arrays_meta_pixel_dups_within_role": {
+    "train": 0,
+    "val": 0,
+    "pool": 0,
+    "test30": 0,
+    "test45": 0
+   },
+   "arrays_npz_sha256": "48a3ea3cb3b64597ef6bd0d2edc38b4ce56d7a66db2f87474168e112d1826a7d",
+   "arrays_npz_sha_eq_meta": true,
+   "backbone_arrays_sha256_eq_npz": true,
+   "backbone_n_base": 35,
+   "backbone_n_train_aug": 16800,
+   "backbone_n_val": 1400,
+   "ytr_range": [
+    0,
+    34
+   ],
+   "ytr_n": 5600,
+   "ytr_classes": 35,
+   "yva_range": [
+    0,
+    34
+   ],
+   "yva_n": 1400,
+   "base_labels_are_ids_0_34": true
+  },
+  "5": {
+   "n_base": 35,
+   "n_new": 5,
+   "base_new_disjoint": true,
+   "new_is_group_f": true,
+   "roles_of_base_types": [
+    [
+     "train",
+     "val",
+     "test30",
+     "test45"
+    ]
+   ],
+   "roles_of_new_types": [
+    [
+     "pool",
+     "test30",
+     "test45"
+    ]
+   ],
+   "new_types_have_train_or_val": false,
+   "n_file_entries": 40000,
+   "n_distinct_files": 40000,
+   "files_in_two_roles": 0,
+   "arrays_meta_pixel_dups_within_role": {
+    "train": 0,
+    "val": 0,
+    "pool": 0,
+    "test30": 0,
+    "test45": 0
+   },
+   "arrays_npz_sha256": "1eb204f0fe255fbe3a254043432a4b8f31fa1af1d378348520f9e892f1872e7b",
+   "arrays_npz_sha_eq_meta": true,
+   "backbone_arrays_sha256_eq_npz": true,
+   "backbone_n_base": 35,
+   "backbone_n_train_aug": 16800,
+   "backbone_n_val": 1400,
+   "ytr_range": [
+    0,
+    34
+   ],
+   "ytr_n": 5600,
+   "ytr_classes": 35,
+   "yva_range": [
+    0,
+    34
+   ],
+   "yva_n": 1400,
+   "base_labels_are_ids_0_34": true
+  },
+  "6": {
+   "n_base": 35,
+   "n_new": 5,
+   "base_new_disjoint": true,
+   "new_is_group_f": true,
+   "roles_of_base_types": [
+    [
+     "train",
+     "val",
+     "test30",
+     "test45"
+    ]
+   ],
+   "roles_of_new_types": [
+    [
+     "pool",
+     "test30",
+     "test45"
+    ]
+   ],
+   "new_types_have_train_or_val": false,
+   "n_file_entries": 40000,
+   "n_distinct_files": 40000,
+   "files_in_two_roles": 0,
+   "arrays_meta_pixel_dups_within_role": {
+    "train": 0,
+    "val": 0,
+    "pool": 0,
+    "test30": 0,
+    "test45": 0
+   },
+   "arrays_npz_sha256": "a0cc5405b2ed1dfd0d982ca725c66eba99d759692fd525196bd67d2548291229",
+   "arrays_npz_sha_eq_meta": true,
+   "backbone_arrays_sha256_eq_npz": true,
+   "backbone_n_base": 35,
+   "backbone_n_train_aug": 16800,
+   "backbone_n_val": 1400,
+   "ytr_range": [
+    0,
+    34
+   ],
+   "ytr_n": 5600,
+   "ytr_classes": 35,
+   "yva_range": [
+    0,
+    34
+   ],
+   "yva_n": 1400,
+   "base_labels_are_ids_0_34": true
+  },
+  "7": {
+   "n_base": 35,
+   "n_new": 5,
+   "base_new_disjoint": true,
+   "new_is_group_f": true,
+   "roles_of_base_types": [
+    [
+     "train",
+     "val",
+     "test30",
+     "test45"
+    ]
+   ],
+   "roles_of_new_types": [
+    [
+     "pool",
+     "test30",
+     "test45"
+    ]
+   ],
+   "new_types_have_train_or_val": false,
+   "n_file_entries": 40000,
+   "n_distinct_files": 40000,
+   "files_in_two_roles": 0,
+   "arrays_meta_pixel_dups_within_role": {
+    "train": 0,
+    "val": 0,
+    "pool": 0,
+    "test30": 0,
+    "test45": 0
+   },
+   "arrays_npz_sha256": "5ced29a9d7155e734731c29aafac0c8c3bb379da374976df3150a488af9cb603",
+   "arrays_npz_sha_eq_meta": true,
+   "backbone_arrays_sha256_eq_npz": true,
+   "backbone_n_base": 35,
+   "backbone_n_train_aug": 16800,
+   "backbone_n_val": 1400,
+   "ytr_range": [
+    0,
+    34
+   ],
+   "ytr_n": 5600,
+   "ytr_classes": 35,
+   "yva_range": [
+    0,
+    34
+   ],
+   "yva_n": 1400,
+   "base_labels_are_ids_0_34": true
+  }
+ },
+ "cross_fold": {
+  "pool_files_shared_with_own_train_val_in_other_folds": 3012,
+  "n_pool_files": 8000,
+  "base_train_lists_identical_across_folds": true,
+  "per_type_min": 46,
+  "per_type_max": 121
+ },
+ "all_folds_ok": true
+}

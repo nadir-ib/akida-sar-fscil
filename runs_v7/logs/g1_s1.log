@@ -1,0 +1,2 @@
+PASS  S-1 pipeline on a synthetic tree: counts/order equal the manifest; a 1-byte manifest change aborts; pixel twin aborts  (30.2s)
+1/1 passed

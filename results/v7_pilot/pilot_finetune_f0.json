@@ -1,0 +1,43 @@
+{
+ "s_per_epoch": [
+  77.22,
+  75.12,
+  75.35,
+  75.32,
+  74.99,
+  74.47,
+  74.6,
+  74.57,
+  74.55,
+  74.63,
+  74.82,
+  85.05,
+  93.03,
+  82.51,
+  76.16,
+  78.54,
+  78.96
+ ],
+ "epochs": 17,
+ "peak_rss_GB": 10.95,
+ "context": {
+  "arrays_sha256": "dcf71362fb84093df33b83a9c1f3c74277c13fd502abf56545db75c6a16908ba",
+  "fold": 0,
+  "max_epochs": 100,
+  "n_train_aug": 16800,
+  "n_val": 1400,
+  "t_prep_s": 7.2,
+  "threads": {
+   "cpu_count": 32,
+   "intra_op": 0,
+   "inter_op": 0,
+   "OMP_NUM_THREADS": null,
+   "TF_DETERMINISTIC_OPS": "1"
+  },
+  "loadavg": [
+   27.021484375,
+   28.2509765625,
+   23.0419921875
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1791480261.742431 1805099 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1791480261.745216 1805099 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1791480261.751732 1805099 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791480261.751742 1805099 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791480261.751743 1805099 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791480261.751743 1805099 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+epoch 1 77s
+epoch 2 75s
+epoch 3 75s
+epoch 4 75s
+epoch 5 75s
+epoch 6 74s
+epoch 7 75s
+epoch 8 75s
+epoch 9 75s
+epoch 10 75s
+epoch 11 75s
+epoch 12 85s
+epoch 13 93s
+epoch 14 83s
+epoch 15 76s
+epoch 16 79s
+epoch 17 79s
+	Command being timed: "taskset -c 0-3,6-31 /home/umut/DEV/neuromorphic/venv/bin/python exp/pt_finetune_v7.py --pilot-out docs/paper/evidence/v7_pilot --pilot-arrays runs_v7/tmp/pilot/arrays.npz"
+	User time (seconds): 30204.87
+	System time (seconds): 754.65
+	Percent of CPU this job got: 2324%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 22:11.85
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 11483432
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2338274
+	Voluntary context switches: 93068245
+	Involuntary context switches: 1905725
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 440
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

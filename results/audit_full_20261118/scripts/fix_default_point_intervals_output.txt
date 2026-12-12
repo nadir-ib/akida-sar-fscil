@@ -1,0 +1,10 @@
+rho0 = 0.125, t crit (0.975, 7 df) = 2.3646
+
+K= 5 base  F  41.02  NCM  42.31  F-NCM -1.2945 [-1.6939, -0.8952]  folds negative 8/8  repeats/fold F {30} NCM {30}
+K= 5 new   F  11.76  NCM  12.23  F-NCM -0.4669 [-2.4067, +1.4729]  folds negative 6/8  repeats/fold F {30} NCM {30}
+K= 5 all   F  37.36  NCM  38.55  F-NCM -1.1911 [-1.3918, -0.9904]  folds negative 8/8  repeats/fold F {30} NCM {30}
+K=10 base  F  40.43  NCM  41.67  F-NCM -1.2385 [-1.7288, -0.7483]  folds negative 8/8  repeats/fold F {30} NCM {30}
+K=10 new   F  17.13  NCM  18.74  F-NCM -1.6138 [-4.6568, +1.4292]  folds negative 7/8  repeats/fold F {30} NCM {30}
+K=10 all   F  37.52  NCM  38.81  F-NCM -1.2854 [-1.5167, -1.0542]  folds negative 8/8  repeats/fold F {30} NCM {30}
+
+K=5 seq session 0 (35-way, all = base)  F  42.20  NCM  43.32  F-NCM -1.1208 [-1.4917, -0.7498]  folds negative 8/8

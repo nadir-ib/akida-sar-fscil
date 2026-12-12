@@ -1,0 +1,431 @@
+
+### 2026-10-15 21:17:48 occ_0.125 try 1: taskset -c 0-3,6-31 timeout 7200 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/extract_features_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2 --train-only --ceil 0.125 --out /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/occ/occ_0.125.json --require-freeze
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1792088269.023538 3351184 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1792088269.026359 3351184 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1792088269.033025 3351184 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792088269.033034 3351184 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792088269.033035 3351184 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792088269.033035 3351184 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+[train-only] ceiling 0.125: occupancy written to /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/occ/occ_0.125.json
+
+### 2026-10-15 21:21:33 occ_0.25 try 1: taskset -c 0-3,6-31 timeout 7200 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/extract_features_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2 --train-only --ceil 0.25 --out /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/occ/occ_0.25.json --require-freeze
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1792088493.856482 3353466 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1792088493.859035 3353466 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1792088493.865516 3353466 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792088493.865525 3353466 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792088493.865526 3353466 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792088493.865527 3353466 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+[train-only] ceiling 0.25: occupancy written to /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/occ/occ_0.25.json
+
+### 2026-10-15 21:25:18 occ_0.5 try 1: taskset -c 0-3,6-31 timeout 7200 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/extract_features_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2 --train-only --ceil 0.5 --out /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/occ/occ_0.5.json --require-freeze
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1792088718.574522 3355985 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1792088718.577288 3355985 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1792088718.583739 3355985 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792088718.583749 3355985 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792088718.583750 3355985 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792088718.583750 3355985 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+[train-only] ceiling 0.5: occupancy written to /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/occ/occ_0.5.json
+
+### 2026-10-15 21:29:03 occ_0.75 try 1: taskset -c 0-3,6-31 timeout 7200 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/extract_features_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2 --train-only --ceil 0.75 --out /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/occ/occ_0.75.json --require-freeze
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1792088943.295626 3358261 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1792088943.298452 3358261 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1792088943.305079 3358261 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792088943.305088 3358261 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792088943.305089 3358261 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792088943.305090 3358261 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+[train-only] ceiling 0.75: occupancy written to /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/occ/occ_0.75.json
+
+### 2026-10-15 21:32:48 occ_1.0 try 1: taskset -c 0-3,6-31 timeout 7200 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/extract_features_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2 --train-only --ceil 1.0 --out /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/occ/occ_1.0.json --require-freeze
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1792089168.230131 3361162 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1792089168.232941 3361162 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1792089168.239492 3361162 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792089168.239501 3361162 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792089168.239502 3361162 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792089168.239508 3361162 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+[train-only] ceiling 1.0: occupancy written to /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/occ/occ_1.0.json
+
+### 2026-10-15 21:36:32 choose try 1: taskset -c 0-3,6-31 timeout 600 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/extract_features_v7.py --choose /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/occ --require-freeze
+C-lite choice written: /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/occ/clite_choice.json
+
+### 2026-10-15 21:36:32 features try 1: taskset -c 0-3,6-31 timeout 7200 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/extract_features_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2 --clite /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/occ/clite_choice.json --out /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/f_clite.npz --require-freeze
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1792089393.091845 3364077 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1792089393.094380 3364077 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1792089393.100839 3364077 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792089393.100849 3364077 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792089393.100850 3364077 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792089393.100851 3364077 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+Ftr 5600
+Fva 1400
+Fnp 1000
+Fte 16000
+Fte45 16000
+features written: /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/f_clite.npz
+
+### 2026-10-15 22:28:26 continuous try 1: taskset -c 0-3,6-31 timeout 14400 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/extract_continuous_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2 --out /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/c_cont.npz --require-freeze
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1792092506.259849 3394362 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1792092506.262432 3394362 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1792092506.268993 3394362 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792092506.269003 3394362 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792092506.269004 3394362 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792092506.269005 3394362 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+continuous features written: /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/c_cont.npz
+
+### 2026-10-15 22:30:17 host_tune try 1: taskset -c 0-3,6-31 timeout 14400 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/host_baselines_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/f_clite.npz --out-dir /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/host --tune --require-freeze
+[host] tuning written /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/host/host_tuning.json
+
+### 2026-10-15 22:31:14 F_sw try 1: taskset -c 0-3,6-31 timeout 14400 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/fscil_chip_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/f_clite.npz --arm F_sw --out-dir /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms --require-freeze
+[F_sw] rep 1/30 done
+[F_sw] rep 2/30 done
+[F_sw] rep 3/30 done
+[F_sw] rep 4/30 done
+[F_sw] rep 5/30 done
+[F_sw] rep 6/30 done
+[F_sw] rep 7/30 done
+[F_sw] rep 8/30 done
+[F_sw] rep 9/30 done
+[F_sw] rep 10/30 done
+[F_sw] rep 11/30 done
+[F_sw] rep 12/30 done
+[F_sw] rep 13/30 done
+[F_sw] rep 14/30 done
+[F_sw] rep 15/30 done
+[F_sw] rep 16/30 done
+[F_sw] rep 17/30 done
+[F_sw] rep 18/30 done
+[F_sw] rep 19/30 done
+[F_sw] rep 20/30 done
+[F_sw] rep 21/30 done
+[F_sw] rep 22/30 done
+[F_sw] rep 23/30 done
+[F_sw] rep 24/30 done
+[F_sw] rep 25/30 done
+[F_sw] rep 26/30 done
+[F_sw] rep 27/30 done
+[F_sw] rep 28/30 done
+[F_sw] rep 29/30 done
+[F_sw] rep 30/30 done
+[F_sw] written /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms/F_sw.json
+
+### 2026-10-15 22:34:04 F_sw_alt try 1: taskset -c 0-3,6-31 timeout 14400 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/fscil_chip_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/f_clite.npz --arm F_sw_alt --out-dir /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms --require-freeze
+[F_sw_alt] rep 1/30 done
+[F_sw_alt] rep 2/30 done
+[F_sw_alt] rep 3/30 done
+[F_sw_alt] rep 4/30 done
+[F_sw_alt] rep 5/30 done
+[F_sw_alt] rep 6/30 done
+[F_sw_alt] rep 7/30 done
+[F_sw_alt] rep 8/30 done
+[F_sw_alt] rep 9/30 done
+[F_sw_alt] rep 10/30 done
+[F_sw_alt] rep 11/30 done
+[F_sw_alt] rep 12/30 done
+[F_sw_alt] rep 13/30 done
+[F_sw_alt] rep 14/30 done
+[F_sw_alt] rep 15/30 done
+[F_sw_alt] rep 16/30 done
+[F_sw_alt] rep 17/30 done
+[F_sw_alt] rep 18/30 done
+[F_sw_alt] rep 19/30 done
+[F_sw_alt] rep 20/30 done
+[F_sw_alt] rep 21/30 done
+[F_sw_alt] rep 22/30 done
+[F_sw_alt] rep 23/30 done
+[F_sw_alt] rep 24/30 done
+[F_sw_alt] rep 25/30 done
+[F_sw_alt] rep 26/30 done
+[F_sw_alt] rep 27/30 done
+[F_sw_alt] rep 28/30 done
+[F_sw_alt] rep 29/30 done
+[F_sw_alt] rep 30/30 done
+[F_sw_alt] written /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms/F_sw_alt.json
+
+### 2026-10-15 22:36:53 F_sw_eps try 1: taskset -c 0-3,6-31 timeout 14400 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/fscil_chip_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/f_clite.npz --arm F_sw_eps --out-dir /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms --require-freeze
+[F_sw_eps] rep 1/30 done
+[F_sw_eps] rep 2/30 done
+[F_sw_eps] rep 3/30 done
+[F_sw_eps] rep 4/30 done
+[F_sw_eps] rep 5/30 done
+[F_sw_eps] rep 6/30 done
+[F_sw_eps] rep 7/30 done
+[F_sw_eps] rep 8/30 done
+[F_sw_eps] rep 9/30 done
+[F_sw_eps] rep 10/30 done
+[F_sw_eps] rep 11/30 done
+[F_sw_eps] rep 12/30 done
+[F_sw_eps] rep 13/30 done
+[F_sw_eps] rep 14/30 done
+[F_sw_eps] rep 15/30 done
+[F_sw_eps] rep 16/30 done
+[F_sw_eps] rep 17/30 done
+[F_sw_eps] rep 18/30 done
+[F_sw_eps] rep 19/30 done
+[F_sw_eps] rep 20/30 done
+[F_sw_eps] rep 21/30 done
+[F_sw_eps] rep 22/30 done
+[F_sw_eps] rep 23/30 done
+[F_sw_eps] rep 24/30 done
+[F_sw_eps] rep 25/30 done
+[F_sw_eps] rep 26/30 done
+[F_sw_eps] rep 27/30 done
+[F_sw_eps] rep 28/30 done
+[F_sw_eps] rep 29/30 done
+[F_sw_eps] rep 30/30 done
+[F_sw_eps] written /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms/F_sw_eps.json
+
+### 2026-10-15 22:39:42 F1_sw try 1: taskset -c 0-3,6-31 timeout 14400 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/fscil_chip_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/f_clite.npz --arm F1_sw --out-dir /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms --require-freeze
+[F1_sw] rep 1/30 done
+[F1_sw] rep 2/30 done
+[F1_sw] rep 3/30 done
+[F1_sw] rep 4/30 done
+[F1_sw] rep 5/30 done
+[F1_sw] rep 6/30 done
+[F1_sw] rep 7/30 done
+[F1_sw] rep 8/30 done
+[F1_sw] rep 9/30 done
+[F1_sw] rep 10/30 done
+[F1_sw] rep 11/30 done
+[F1_sw] rep 12/30 done
+[F1_sw] rep 13/30 done
+[F1_sw] rep 14/30 done
+[F1_sw] rep 15/30 done
+[F1_sw] rep 16/30 done
+[F1_sw] rep 17/30 done
+[F1_sw] rep 18/30 done
+[F1_sw] rep 19/30 done
+[F1_sw] rep 20/30 done
+[F1_sw] rep 21/30 done
+[F1_sw] rep 22/30 done
+[F1_sw] rep 23/30 done
+[F1_sw] rep 24/30 done
+[F1_sw] rep 25/30 done
+[F1_sw] rep 26/30 done
+[F1_sw] rep 27/30 done
+[F1_sw] rep 28/30 done
+[F1_sw] rep 29/30 done
+[F1_sw] rep 30/30 done
+[F1_sw] written /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms/F1_sw.json
+
+### 2026-10-15 22:40:46 C10_sw try 1: taskset -c 0-3,6-31 timeout 14400 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/fscil_chip_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/f_clite.npz --arm C10_sw --out-dir /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms --require-freeze
+[C10_sw] rep 1/10 done
+[C10_sw] rep 2/10 done
+[C10_sw] rep 3/10 done
+[C10_sw] rep 4/10 done
+[C10_sw] rep 5/10 done
+[C10_sw] rep 6/10 done
+[C10_sw] rep 7/10 done
+[C10_sw] rep 8/10 done
+[C10_sw] rep 9/10 done
+[C10_sw] rep 10/10 done
+[C10_sw] written /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms/C10_sw.json
+
+### 2026-10-15 22:41:39 F try 1: taskset -c 0-3,6-31 timeout 7200 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/fscil_chip_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/f_clite.npz --arm F --out-dir /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms --require-freeze
+[F] rep 1/30 done
+[F] rep 2/30 done
+[F] rep 3/30 done
+[F] rep 4/30 done
+[F] rep 5/30 done
+[F] rep 6/30 done
+[F] rep 7/30 done
+[F] rep 8/30 done
+[F] rep 9/30 done
+[F] rep 10/30 done
+[F] rep 11/30 done
+[F] rep 12/30 done
+[F] rep 13/30 done
+[F] rep 14/30 done
+[F] rep 15/30 done
+[F] rep 16/30 done
+[F] rep 17/30 done
+[F] rep 18/30 done
+[F] rep 19/30 done
+[F] rep 20/30 done
+[F] rep 21/30 done
+[F] rep 22/30 done
+[F] rep 23/30 done
+[F] rep 24/30 done
+[F] rep 25/30 done
+[F] rep 26/30 done
+[F] rep 27/30 done
+[F] rep 28/30 done
+[F] rep 29/30 done
+[F] rep 30/30 done
+[F] written /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms/F.json
+
+### 2026-10-15 23:10:04 F1 try 1: taskset -c 0-3,6-31 timeout 7200 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/fscil_chip_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/f_clite.npz --arm F1 --out-dir /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms --require-freeze
+[F1] rep 1/30 done
+[F1] rep 2/30 done
+[F1] rep 3/30 done
+[F1] rep 4/30 done
+[F1] rep 5/30 done
+[F1] rep 6/30 done
+[F1] rep 7/30 done
+[F1] rep 8/30 done
+[F1] rep 9/30 done
+[F1] rep 10/30 done
+[F1] rep 11/30 done
+[F1] rep 12/30 done
+[F1] rep 13/30 done
+[F1] rep 14/30 done
+[F1] rep 15/30 done
+[F1] rep 16/30 done
+[F1] rep 17/30 done
+[F1] rep 18/30 done
+[F1] rep 19/30 done
+[F1] rep 20/30 done
+[F1] rep 21/30 done
+[F1] rep 22/30 done
+[F1] rep 23/30 done
+[F1] rep 24/30 done
+[F1] rep 25/30 done
+[F1] rep 26/30 done
+[F1] rep 27/30 done
+[F1] rep 28/30 done
+[F1] rep 29/30 done
+[F1] rep 30/30 done
+[F1] written /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms/F1.json
+
+### 2026-10-15 23:11:47 C10 try 1: taskset -c 0-3,6-31 timeout 7200 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/fscil_chip_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/f_clite.npz --arm C10 --out-dir /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms --require-freeze
+[C10] rep 1/10 done
+[C10] rep 2/10 done
+[C10] rep 3/10 done
+[C10] rep 4/10 done
+[C10] rep 5/10 done
+[C10] rep 6/10 done
+[C10] rep 7/10 done
+[C10] rep 8/10 done
+[C10] rep 9/10 done
+[C10] rep 10/10 done
+[C10] written /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms/C10.json
+
+### 2026-10-15 23:21:04 CR try 1: taskset -c 0-3,6-31 timeout 7200 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/fscil_chip_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/f_clite.npz --arm CR --out-dir /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms --require-freeze
+[CR] rep 1/10 done
+[CR] rep 2/10 done
+[CR] rep 3/10 done
+[CR] rep 4/10 done
+[CR] rep 5/10 done
+[CR] rep 6/10 done
+[CR] rep 7/10 done
+[CR] rep 8/10 done
+[CR] rep 9/10 done
+[CR] rep 10/10 done
+[CR] written /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms/CR.json
+
+### 2026-10-15 23:22:40 F_file try 1: taskset -c 0-3,6-31 timeout 7200 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/fscil_chip_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/f_clite.npz --arm F_file --out-dir /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms --require-freeze
+[F_file] rep 1/10 done
+[F_file] rep 2/10 done
+[F_file] rep 3/10 done
+[F_file] rep 4/10 done
+[F_file] rep 5/10 done
+[F_file] rep 6/10 done
+[F_file] rep 7/10 done
+[F_file] rep 8/10 done
+[F_file] rep 9/10 done
+[F_file] rep 10/10 done
+[F_file] written /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/arms/F_file.json
+
+### 2026-10-15 23:32:09 host_plain try 1: taskset -c 0-3,6-31 timeout 28800 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/host_baselines_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/f_clite.npz --out-dir /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/host --require-freeze
+[host_plain] rep 1/30 done
+[host_plain] rep 2/30 done
+[host_plain] rep 3/30 done
+[host_plain] rep 4/30 done
+[host_plain] rep 5/30 done
+[host_plain] rep 6/30 done
+[host_plain] rep 7/30 done
+[host_plain] rep 8/30 done
+[host_plain] rep 9/30 done
+[host_plain] rep 10/30 done
+[host_plain] rep 11/30 done
+[host_plain] rep 12/30 done
+[host_plain] rep 13/30 done
+[host_plain] rep 14/30 done
+[host_plain] rep 15/30 done
+[host_plain] rep 16/30 done
+[host_plain] rep 17/30 done
+[host_plain] rep 18/30 done
+[host_plain] rep 19/30 done
+[host_plain] rep 20/30 done
+[host_plain] rep 21/30 done
+[host_plain] rep 22/30 done
+[host_plain] rep 23/30 done
+[host_plain] rep 24/30 done
+[host_plain] rep 25/30 done
+[host_plain] rep 26/30 done
+[host_plain] rep 27/30 done
+[host_plain] rep 28/30 done
+[host_plain] rep 29/30 done
+[host_plain] rep 30/30 done
+[host_plain] written /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/host/host_plain.json
+
+### 2026-10-16 00:05:34 host_aug try 1: taskset -c 0-3,6-31 timeout 28800 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/host_baselines_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/f_clite.npz --out-dir /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/host --aug-shots --require-freeze
+[host_aug] rep 1/30 done
+[host_aug] rep 2/30 done
+[host_aug] rep 3/30 done
+[host_aug] rep 4/30 done
+[host_aug] rep 5/30 done
+[host_aug] rep 6/30 done
+[host_aug] rep 7/30 done
+[host_aug] rep 8/30 done
+[host_aug] rep 9/30 done
+[host_aug] rep 10/30 done
+[host_aug] rep 11/30 done
+[host_aug] rep 12/30 done
+[host_aug] rep 13/30 done
+[host_aug] rep 14/30 done
+[host_aug] rep 15/30 done
+[host_aug] rep 16/30 done
+[host_aug] rep 17/30 done
+[host_aug] rep 18/30 done
+[host_aug] rep 19/30 done
+[host_aug] rep 20/30 done
+[host_aug] rep 21/30 done
+[host_aug] rep 22/30 done
+[host_aug] rep 23/30 done
+[host_aug] rep 24/30 done
+[host_aug] rep 25/30 done
+[host_aug] rep 26/30 done
+[host_aug] rep 27/30 done
+[host_aug] rep 28/30 done
+[host_aug] rep 29/30 done
+[host_aug] rep 30/30 done
+[host_aug] written /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/host/host_aug.json
+
+### 2026-10-16 00:43:46 host_plain_file try 1: taskset -c 0-3,6-31 timeout 28800 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/host_baselines_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/f_clite.npz --out-dir /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/host --shot-mode file --require-freeze
+[host_plain_file] rep 1/10 done
+[host_plain_file] rep 2/10 done
+[host_plain_file] rep 3/10 done
+[host_plain_file] rep 4/10 done
+[host_plain_file] rep 5/10 done
+[host_plain_file] rep 6/10 done
+[host_plain_file] rep 7/10 done
+[host_plain_file] rep 8/10 done
+[host_plain_file] rep 9/10 done
+[host_plain_file] rep 10/10 done
+[host_plain_file] written /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/host/host_plain_file.json
+
+### 2026-10-16 00:56:28 host_aug_file try 1: taskset -c 0-3,6-31 timeout 28800 /home/umut/DEV/neuromorphic/venv/bin/python /home/umut/DEV/Radar-Classification/exp/host_baselines_v7.py /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/feat/f_clite.npz --out-dir /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/host --aug-shots --shot-mode file --require-freeze
+[host_aug_file] rep 1/10 done
+[host_aug_file] rep 2/10 done
+[host_aug_file] rep 3/10 done
+[host_aug_file] rep 4/10 done
+[host_aug_file] rep 5/10 done
+[host_aug_file] rep 6/10 done
+[host_aug_file] rep 7/10 done
+[host_aug_file] rep 8/10 done
+[host_aug_file] rep 9/10 done
+[host_aug_file] rep 10/10 done
+[host_aug_file] written /home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/host/host_aug_file.json
+/home/umut/DEV/Radar-Classification/runs_v7/EOC_f2/DONE

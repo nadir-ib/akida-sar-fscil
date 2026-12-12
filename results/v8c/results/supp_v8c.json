@@ -1,0 +1,401 @@
+{
+ "label": "V8-C descriptive supplement tables (2 Dec 2026, after the analysis; no new test)",
+ "per_seed": {
+  "seed0": {
+   "H6": {
+    "mean_over_folds": -7.758247354422624,
+    "n_neg": 8
+   },
+   "H1": {
+    "mean_over_folds": -1.9673749693694123,
+    "n_neg": 8
+   },
+   "H3": {
+    "mean_over_folds": -3.8760458889749634,
+    "n_neg": 8
+   },
+   "H7_ausuc": {
+    "mean_over_folds": -1.1414441117558942,
+    "n_neg": 8
+   }
+  },
+  "seed1": {
+   "H6": {
+    "mean_over_folds": -8.581403290437065,
+    "n_neg": 8
+   },
+   "H1": {
+    "mean_over_folds": -2.0154675230058627,
+    "n_neg": 8
+   },
+   "H3": {
+    "mean_over_folds": -4.209067868423764,
+    "n_neg": 8
+   },
+   "H7_ausuc": {
+    "mean_over_folds": -1.1858183798694064,
+    "n_neg": 8
+   }
+  }
+ },
+ "fsep": [
+  {
+   "backbone": "EOC_f0_s0",
+   "chosen": {
+    "lc": 0.4,
+    "npc": 20,
+    "wf": 0.5,
+    "ip": 1.0,
+    "mp": 0.001,
+    "pd": 0.5
+   },
+   "W": 230,
+   "W_vendor": 460,
+   "edges_remaining": {
+    "npc": 20,
+    "wf": 0.5,
+    "pd": 0.5
+   },
+   "hard_edges": {
+    "ip": 1.0
+   },
+   "n_configs": 154
+  },
+  {
+   "backbone": "EOC_f0_s1",
+   "chosen": {
+    "lc": 0.05,
+    "npc": 10,
+    "wf": 0.5,
+    "ip": 1.0,
+    "mp": 0.1,
+    "pd": 0.5
+   },
+   "W": 190,
+   "W_vendor": 380,
+   "edges_remaining": {
+    "wf": 0.5,
+    "pd": 0.5
+   },
+   "hard_edges": {
+    "ip": 1.0
+   },
+   "n_configs": 153
+  },
+  {
+   "backbone": "EOC_f1_s0",
+   "chosen": {
+    "lc": 0.1,
+    "npc": 10,
+    "wf": 1.5,
+    "ip": 1.0,
+    "mp": 0.1,
+    "pd": 0.5
+   },
+   "W": 576,
+   "W_vendor": 384,
+   "edges_remaining": {
+    "wf": 1.5,
+    "pd": 0.5
+   },
+   "hard_edges": {
+    "ip": 1.0
+   },
+   "n_configs": 153
+  },
+  {
+   "backbone": "EOC_f1_s1",
+   "chosen": {
+    "lc": 0.4,
+    "npc": 20,
+    "wf": 1.0,
+    "ip": 1.0,
+    "mp": 0.1,
+    "pd": 0.25
+   },
+   "W": 415,
+   "W_vendor": 415,
+   "edges_remaining": {
+    "npc": 20
+   },
+   "hard_edges": {
+    "ip": 1.0
+   },
+   "n_configs": 152
+  },
+  {
+   "backbone": "EOC_f2_s0",
+   "chosen": {
+    "lc": 0.4,
+    "npc": 20,
+    "wf": 1.0,
+    "ip": 1.0,
+    "mp": 0.1,
+    "pd": 0.25
+   },
+   "W": 439,
+   "W_vendor": 439,
+   "edges_remaining": {
+    "npc": 20
+   },
+   "hard_edges": {
+    "ip": 1.0
+   },
+   "n_configs": 152
+  },
+  {
+   "backbone": "EOC_f2_s1",
+   "chosen": {
+    "lc": 0.2,
+    "npc": 20,
+    "wf": 0.5,
+    "ip": 1.0,
+    "mp": 0.01,
+    "pd": 0.05
+   },
+   "W": 195,
+   "W_vendor": 390,
+   "edges_remaining": {
+    "npc": 20,
+    "wf": 0.5,
+    "pd": 0.05
+   },
+   "hard_edges": {
+    "ip": 1.0
+   },
+   "n_configs": 154
+  },
+  {
+   "backbone": "EOC_f3_s0",
+   "chosen": {
+    "lc": 0.2,
+    "npc": 20,
+    "wf": 0.5,
+    "ip": 0.5,
+    "mp": 0.1,
+    "pd": 0.1
+   },
+   "W": 197,
+   "W_vendor": 394,
+   "edges_remaining": {
+    "npc": 20,
+    "wf": 0.5
+   },
+   "hard_edges": {},
+   "n_configs": 153
+  },
+  {
+   "backbone": "EOC_f3_s1",
+   "chosen": {
+    "lc": 0.1,
+    "npc": 40,
+    "wf": 1.0,
+    "ip": 0.25,
+    "mp": 0.01,
+    "pd": 0.1
+   },
+   "W": 456,
+   "W_vendor": 456,
+   "edges_remaining": {
+    "ip": 0.25
+   },
+   "hard_edges": {},
+   "n_configs": 153
+  },
+  {
+   "backbone": "EOC_f4_s0",
+   "chosen": {
+    "lc": 0.4,
+    "npc": 20,
+    "wf": 1.0,
+    "ip": 0.5,
+    "mp": 0.1,
+    "pd": 0.5
+   },
+   "W": 398,
+   "W_vendor": 398,
+   "edges_remaining": {
+    "npc": 20,
+    "pd": 0.5
+   },
+   "hard_edges": {},
+   "n_configs": 153
+  },
+  {
+   "backbone": "EOC_f4_s1",
+   "chosen": {
+    "lc": 0.4,
+    "npc": 20,
+    "wf": 2.0,
+    "ip": 1.0,
+    "mp": 0.01,
+    "pd": 0.25
+   },
+   "W": 824,
+   "W_vendor": 412,
+   "edges_remaining": {
+    "npc": 20
+   },
+   "hard_edges": {
+    "ip": 1.0
+   },
+   "n_configs": 153
+  },
+  {
+   "backbone": "EOC_f5_s0",
+   "chosen": {
+    "lc": 0.4,
+    "npc": 20,
+    "wf": 1.0,
+    "ip": 0.5,
+    "mp": 0.01,
+    "pd": 0.25
+   },
+   "W": 399,
+   "W_vendor": 399,
+   "edges_remaining": {
+    "npc": 20
+   },
+   "hard_edges": {},
+   "n_configs": 152
+  },
+  {
+   "backbone": "EOC_f5_s1",
+   "chosen": {
+    "lc": 0.7,
+    "npc": 10,
+    "wf": 1.5,
+    "ip": 1.0,
+    "mp": 0.01,
+    "pd": 0.1
+   },
+   "W": 612,
+   "W_vendor": 408,
+   "edges_remaining": {
+    "wf": 1.5
+   },
+   "hard_edges": {
+    "ip": 1.0
+   },
+   "n_configs": 152
+  },
+  {
+   "backbone": "EOC_f6_s0",
+   "chosen": {
+    "lc": 0.1,
+    "npc": 40,
+    "wf": 1.0,
+    "ip": 0.5,
+    "mp": 0.1,
+    "pd": 0.5
+   },
+   "W": 422,
+   "W_vendor": 422,
+   "edges_remaining": {
+    "pd": 0.5
+   },
+   "hard_edges": {},
+   "n_configs": 153
+  },
+  {
+   "backbone": "EOC_f6_s1",
+   "chosen": {
+    "lc": 0.1,
+    "npc": 20,
+    "wf": 1.5,
+    "ip": 1.0,
+    "mp": 0.1,
+    "pd": 0.25
+   },
+   "W": 590,
+   "W_vendor": 393,
+   "edges_remaining": {
+    "npc": 20,
+    "wf": 1.5
+   },
+   "hard_edges": {
+    "ip": 1.0
+   },
+   "n_configs": 153
+  },
+  {
+   "backbone": "EOC_f7_s0",
+   "chosen": {
+    "lc": 0.4,
+    "npc": 20,
+    "wf": 0.5,
+    "ip": 1.0,
+    "mp": 0.1,
+    "pd": 0.5
+   },
+   "W": 209,
+   "W_vendor": 418,
+   "edges_remaining": {
+    "npc": 20,
+    "wf": 0.5,
+    "pd": 0.5
+   },
+   "hard_edges": {
+    "ip": 1.0
+   },
+   "n_configs": 154
+  },
+  {
+   "backbone": "EOC_f7_s1",
+   "chosen": {
+    "lc": 0.4,
+    "npc": 20,
+    "wf": 1.5,
+    "ip": 0.25,
+    "mp": 0.001,
+    "pd": 0.25
+   },
+   "W": 615,
+   "W_vendor": 410,
+   "edges_remaining": {
+    "npc": 20,
+    "wf": 1.5,
+    "ip": 0.25
+   },
+   "hard_edges": {},
+   "n_configs": 154
+  }
+ ],
+ "fsep_ranges": {
+  "lc": [
+   0.05,
+   0.1,
+   0.2,
+   0.4,
+   0.7
+  ],
+  "npc": [
+   10,
+   20,
+   40
+  ],
+  "wf": [
+   0.5,
+   1.0,
+   1.5,
+   2.0
+  ],
+  "ip": [
+   0.25,
+   0.5,
+   1.0
+  ],
+  "mp": [
+   0.001,
+   0.01,
+   0.1
+  ],
+  "pd": [
+   0.05,
+   0.1,
+   0.25,
+   0.5
+  ]
+ },
+ "n_with_edge": 16
+}

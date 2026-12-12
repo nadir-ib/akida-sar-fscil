@@ -1,0 +1,10 @@
+{
+ "n_files_hashed": 12988,
+ "n_types": 40,
+ "n_duplicate_groups": 0,
+ "n_cross_type_groups": 0,
+ "n_train_val_groups": 0,
+ "duplicate_groups": [],
+ "ok": true,
+ "note": "identical pixels in two different 15-degree files of the drawn train/val/pool sets; pool overlaps train/val by name by design and is hashed once per file"
+}

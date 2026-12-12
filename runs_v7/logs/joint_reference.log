@@ -1,0 +1,184 @@
+[JOINT] arrays written: Xtr 6400 Xva 1600 Xte 16000
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1791473315.548716 1733584 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1791473315.551253 1733584 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1791473315.557398 1733584 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473315.557407 1733584 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473315.557408 1733584 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473315.557409 1733584 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+epoch 1 88s
+/home/umut/DEV/neuromorphic/venv/lib/python3.12/site-packages/tf_keras/src/engine/training.py:3098: UserWarning: You are saving your model as an HDF5 file via `model.save()`. This file format is considered legacy. We recommend using instead the native TF-Keras format, e.g. `model.save('my_model.keras')`.
+  saving_api.save_model(
+WARNING:tensorflow:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+[JOINT] B1ft saved: 1 epochs
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1791473416.000950 1734719 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1791473416.003573 1734719 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1791473416.009711 1734719 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473416.009720 1734719 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473416.009721 1734719 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473416.009722 1734719 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+[train-only] ceiling 0.125: occupancy written to /home/umut/DEV/Radar-Classification/runs_v7/tmp/s6/JOINT/occ/occ_0.125.json
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1791473542.097366 1736057 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1791473542.100020 1736057 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1791473542.106339 1736057 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473542.106348 1736057 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473542.106349 1736057 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473542.106356 1736057 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+[train-only] ceiling 0.25: occupancy written to /home/umut/DEV/Radar-Classification/runs_v7/tmp/s6/JOINT/occ/occ_0.25.json
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1791473668.172377 1737392 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1791473668.174938 1737392 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1791473668.181411 1737392 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473668.181421 1737392 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473668.181422 1737392 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473668.181424 1737392 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+[train-only] ceiling 0.5: occupancy written to /home/umut/DEV/Radar-Classification/runs_v7/tmp/s6/JOINT/occ/occ_0.5.json
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1791473794.234645 1738785 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1791473794.237175 1738785 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1791473794.243578 1738785 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473794.243592 1738785 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473794.243593 1738785 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473794.243594 1738785 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+[train-only] ceiling 0.75: occupancy written to /home/umut/DEV/Radar-Classification/runs_v7/tmp/s6/JOINT/occ/occ_0.75.json
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1791473920.309735 1740126 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1791473920.312496 1740126 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1791473920.318604 1740126 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473920.318618 1740126 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473920.318619 1740126 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791473920.318626 1740126 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+[train-only] ceiling 1.0: occupancy written to /home/umut/DEV/Radar-Classification/runs_v7/tmp/s6/JOINT/occ/occ_1.0.json
+C-lite choice written: /home/umut/DEV/Radar-Classification/runs_v7/tmp/s6/JOINT/occ/clite_choice.json
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1791474046.430429 1741505 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1791474046.433309 1741505 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1791474046.439499 1741505 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791474046.439509 1741505 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791474046.439510 1741505 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1791474046.439511 1741505 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+Ftr 6400
+Fva 1600
+Fte 16000
+features written: /home/umut/DEV/Radar-Classification/runs_v7/tmp/s6/JOINT/feat/f_clite.npz
+[JOINT] arrays written: Xtr 6400 Xva 1600 Xte 16000
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1792067809.076499 3141984 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1792067809.079636 3141984 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1792067809.087863 3141984 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792067809.087917 3141984 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792067809.087918 3141984 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792067809.087919 3141984 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+epoch 1 119s
+epoch 2 115s
+epoch 3 112s
+epoch 4 115s
+epoch 5 114s
+epoch 6 117s
+epoch 7 91s
+epoch 8 87s
+epoch 9 101s
+epoch 10 115s
+epoch 11 112s
+epoch 12 115s
+epoch 13 115s
+epoch 14 114s
+epoch 15 112s
+epoch 16 113s
+epoch 17 113s
+epoch 18 114s
+epoch 19 116s
+epoch 20 109s
+epoch 21 110s
+epoch 22 113s
+epoch 23 109s
+epoch 24 94s
+epoch 25 111s
+epoch 26 114s
+epoch 27 115s
+epoch 28 114s
+epoch 29 115s
+epoch 30 118s
+epoch 31 118s
+epoch 32 111s
+epoch 33 115s
+epoch 34 115s
+epoch 35 116s
+epoch 36 112s
+epoch 37 116s
+epoch 38 117s
+epoch 39 116s
+epoch 40 90s
+epoch 41 87s
+/home/umut/DEV/neuromorphic/venv/lib/python3.12/site-packages/tf_keras/src/engine/training.py:3098: UserWarning: You are saving your model as an HDF5 file via `model.save()`. This file format is considered legacy. We recommend using instead the native TF-Keras format, e.g. `model.save('my_model.keras')`.
+  saving_api.save_model(
+WARNING:tensorflow:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+[JOINT] B1ft saved: 41 epochs
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1792076473.275128 3186912 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1792076473.277797 3186912 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1792076473.284447 3186912 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792076473.284458 3186912 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792076473.284459 3186912 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792076473.284460 3186912 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+[train-only] ceiling 0.125: occupancy written to /home/umut/DEV/Radar-Classification/runs_v7/JOINT/occ/occ_0.125.json
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1792076726.360634 3237040 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1792076726.363350 3237040 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1792076726.370085 3237040 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792076726.370096 3237040 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792076726.370097 3237040 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792076726.370098 3237040 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+[train-only] ceiling 0.25: occupancy written to /home/umut/DEV/Radar-Classification/runs_v7/JOINT/occ/occ_0.25.json
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1792076973.428093 3239566 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1792076973.437326 3239566 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1792076973.448598 3239566 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792076973.448639 3239566 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792076973.448643 3239566 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792076973.448656 3239566 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+[train-only] ceiling 0.5: occupancy written to /home/umut/DEV/Radar-Classification/runs_v7/JOINT/occ/occ_0.5.json
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1792077220.189715 3242112 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1792077220.194972 3242112 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1792077220.206764 3242112 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792077220.206780 3242112 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792077220.206782 3242112 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792077220.206783 3242112 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+[train-only] ceiling 0.75: occupancy written to /home/umut/DEV/Radar-Classification/runs_v7/JOINT/occ/occ_0.75.json
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1792077466.226808 3244674 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1792077466.229639 3244674 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1792077466.236273 3244674 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792077466.236281 3244674 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792077466.236282 3244674 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792077466.236283 3244674 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+[train-only] ceiling 1.0: occupancy written to /home/umut/DEV/Radar-Classification/runs_v7/JOINT/occ/occ_1.0.json
+C-lite choice written: /home/umut/DEV/Radar-Classification/runs_v7/JOINT/occ/clite_choice.json
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1792077709.722192 3247155 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1792077709.724828 3247155 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1792077709.731450 3247155 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792077709.731462 3247155 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792077709.731463 3247155 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1792077709.731469 3247155 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+Ftr 6400
+Fva 1600
+Fte 16000
+features written: /home/umut/DEV/Radar-Classification/runs_v7/JOINT/feat/f_clite.npz

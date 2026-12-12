@@ -1,0 +1,41 @@
+{
+ "N": 256,
+ "model": "/home/umut/DEV/Radar-Classification/runs_v6/atr/SOC_f0/B1ft/model_quant_trunk.h5",
+ "akida": "2.19.3",
+ "loadavg_start": [
+  2.203125,
+  1.2109375,
+  0.517578125
+ ],
+ "t_load_convert_map_s": 2.3256813610205427,
+ "passes": [
+  2
+ ],
+ "backends": [
+  "Hardware"
+ ],
+ "pass0": {
+  "t_total_s": 17.559139899909496,
+  "t_prep_s": 0.12463101407047361,
+  "ms_per_img_total": 68.59039023402147,
+  "ms_per_img_chip": 68.10355033530868,
+  "dim": 2048,
+  "binary": true,
+  "occupancy": 0.13774490356445312
+ },
+ "pass1": {
+  "t_total_s": 17.517936802003533,
+  "t_prep_s": 0.10243329603690654,
+  "ms_per_img_total": 68.4294406328263,
+  "ms_per_img_chip": 68.02931057018213,
+  "dim": 2048,
+  "binary": true,
+  "occupancy": 0.13774490356445312
+ },
+ "rss_peak_GB": 1.0486640930175781,
+ "loadavg_end": [
+  1.67822265625,
+  1.19873046875,
+  0.54638671875
+ ]
+}

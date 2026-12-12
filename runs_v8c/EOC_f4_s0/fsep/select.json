@@ -1,0 +1,80 @@
+{
+ "label": "V8-C F_sep: P3-1 selection by pseudo-AUSUC (criterion sep) on this backbone's base data only",
+ "backbone": "EOC_f4_s0",
+ "fold": 4,
+ "chosen": {
+  "lc": 0.4,
+  "npc": 20,
+  "wf": 1.0,
+  "ip": 0.5,
+  "mp": 0.1,
+  "pd": 0.5
+ },
+ "chosen_W": 398,
+ "W_vendor": 398,
+ "chosen_metrics": {
+  "ausuc": 25.049770833333337,
+  "wn": 58.7,
+  "HA": 12.979760371427068,
+  "base": 47.794444444444444,
+  "new": 7.533333333333333
+ },
+ "registered_metrics": {
+  "ausuc": 23.206468750000006,
+  "wn": 55.3,
+  "HA": 21.802428752365206,
+  "base": 46.31666666666666,
+  "new": 14.333333333333332
+ },
+ "s1_best": {
+  "lc": 0.4,
+  "npc": 20,
+  "wf": 1.0,
+  "ip": 1.0,
+  "mp": 0.1,
+  "pd": 0.25
+ },
+ "s2_best": {
+  "lc": 0.4,
+  "npc": 20,
+  "wf": 1.0,
+  "ip": 0.5,
+  "mp": 0.1,
+  "pd": 0.5
+ },
+ "s3_tried": [
+  {
+   "lc": 0.4,
+   "npc": 40,
+   "wf": 1.0,
+   "ip": 0.5,
+   "mp": 0.1,
+   "pd": 0.5
+  },
+  {
+   "lc": 0.4,
+   "npc": 20,
+   "wf": 1.0,
+   "ip": 0.5,
+   "mp": 0.1,
+   "pd": 0.75
+  }
+ ],
+ "n_tied": 1,
+ "edges_remaining": {
+  "npc": 20,
+  "pd": 0.5
+ },
+ "hard_edges": {},
+ "keys_read": [
+  "Ftr",
+  "Fva",
+  "tr_az",
+  "ytr",
+  "yva"
+ ],
+ "errors": [],
+ "n_configs": 153,
+ "features_sha256": "4d238911bd5a434f3a6d84dcdeb41b0ce4793868d53a39bcf139f08bdea15156",
+ "wall_s": 128.2
+}

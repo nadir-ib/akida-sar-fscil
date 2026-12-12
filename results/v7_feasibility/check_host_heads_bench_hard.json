@@ -1,0 +1,100 @@
+{
+ "NQ": 16000,
+ "noise_drop_add": [
+  0.75,
+  0.13
+ ],
+ "occupancy": 0.17436698079109192,
+ "DIM": 2048,
+ "versions": {
+  "numpy": "2.1.3",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.0"
+ },
+ "blas_threads": [
+  32,
+  32,
+  32
+ ],
+ "loadavg_start": [
+  22.10888671875,
+  7.59814453125,
+  3.06689453125
+ ],
+ "heads": {
+  "slda": {
+   "plain_per_session_s": 0.21866994409356266,
+   "base_cache_s": 0.11755114409606904,
+   "plain_synthetic_acc": 0.8744375,
+   "rss_peak_GB_so_far": 0.8370361328125,
+   "aug_per_session_s": 0.20699060102924705,
+   "aug_synthetic_acc": 0.967375
+  },
+  "fecam": {
+   "plain_per_session_s": 3.803101949975826,
+   "base_prec_cache_s": 15.660078550921753,
+   "base_dist_cache_s": 16.80240610195324,
+   "cache_GB": 1.09375,
+   "plain_synthetic_acc": 0.8746875,
+   "rss_peak_GB_so_far": 2.0688858032226562,
+   "aug_per_session_s": 6.363601692020893,
+   "aug_synthetic_acc": 0.951375
+  },
+  "ridge": {
+   "plain_per_session_s": 0.5586835410213098,
+   "lambda_selection_s": 1.5007281129946932,
+   "lambda": 100,
+   "plain_synthetic_acc": 0.8803125,
+   "rss_peak_GB_so_far": 2.0688858032226562,
+   "aug_per_session_s": 0.3357351829763502,
+   "aug_synthetic_acc": 0.9931875
+  },
+  "logreg": {
+   "plain_per_session_s": 8.974633975070901,
+   "plain_fit_s": 8.916272038011812,
+   "plain_n_iter": 39,
+   "plain_convergence_warning": false,
+   "C_selection_s": 18.589982333942316,
+   "C": 0.01,
+   "C_grid_iters_and_warn": {
+    "0.01": [
+     34,
+     false
+    ],
+    "0.1": [
+     19,
+     false
+    ],
+    "1": [
+     10,
+     false
+    ],
+    "10": [
+     10,
+     false
+    ]
+   },
+   "max_iter": 2000,
+   "plain_synthetic_acc": 0.8749375,
+   "rss_peak_GB_so_far": 2.0688858032226562,
+   "aug_per_session_s": 3.8315026439959183,
+   "aug_fit_s": 3.755639409995638,
+   "aug_n_iter": 18,
+   "aug_convergence_warning": false,
+   "aug_synthetic_acc": 0.98825
+  },
+  "knn1": {
+   "plain_per_session_s": 0.7885276949964464,
+   "plain_synthetic_acc": 0.68975,
+   "rss_peak_GB_so_far": 2.0688858032226562,
+   "aug_per_session_s": 0.6748296660371125,
+   "aug_synthetic_acc": 0.7256875
+  }
+ },
+ "rss_peak_GB": 2.0688858032226562,
+ "loadavg_end": [
+  38.6396484375,
+  15.5517578125,
+  6.193359375
+ ]
+}

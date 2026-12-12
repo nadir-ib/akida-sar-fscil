@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+runs_v7/EOC_*/
+runs_v7/JOINT/
+# runs_v8c: per-run outputs stay out, except the small per-run check records cited by the claims inventory
+runs_v8c/EOC_*/*
+!runs_v8c/EOC_*/bitcheck_result.json
+!runs_v8c/EOC_*/fsep/
+runs_v8c/EOC_*/fsep/*
+!runs_v8c/EOC_*/fsep/select.json
+data_*/

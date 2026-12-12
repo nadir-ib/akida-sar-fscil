@@ -1,0 +1,4 @@
+max rel. deviation vs stored rho_grid: 2.0593972588228113e-15
+H1 Holm level 0.008333333333333333 break-even 0.45 | at 0.025 0.604
+H6 Holm level 0.0125 break-even 0.394 | at 0.025 0.499
+H3 Holm level 0.025 break-even 0.349 | at 0.025 0.349

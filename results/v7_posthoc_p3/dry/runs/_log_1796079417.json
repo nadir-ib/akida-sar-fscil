@@ -1,0 +1,299 @@
+{
+ "jobs": [
+  {
+   "task": "ref_fecam",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 0.9332929889205843
+  },
+  {
+   "task": "ref_multiproto10",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.3507403139956295
+  },
+  {
+   "task": "ref_ncm",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.3951416572090238
+  },
+  {
+   "task": "ref_slda",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.3977563250809908
+  },
+  {
+   "task": "ref_binproto",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.5002325880341232
+  },
+  {
+   "task": "ref_teen",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.7112345579080284
+  },
+  {
+   "task": "ref_ncm_cont",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.7293198220431805
+  },
+  {
+   "task": "F_sw_npc5",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 2.254393430892378
+  },
+  {
+   "task": "ref_ridge",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.279004393145442
+  },
+  {
+   "task": "F_sw_ep2",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 2.4620531760156155
+  },
+  {
+   "task": "ref_teen_default",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.0277102410327643
+  },
+  {
+   "task": "ref_slda_default",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 0.9300271840766072
+  },
+  {
+   "task": "ref_logreg",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.2079026270657778
+  },
+  {
+   "task": "ref_fecam_default",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 0.9855195540003479
+  },
+  {
+   "task": "ref_ridge_default",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.1949499461334199
+  },
+  {
+   "task": "ref_fecam_cont",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.5983345231506974
+  },
+  {
+   "task": "ref_logreg_default",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 0.9169695088639855
+  },
+  {
+   "task": "ref_F",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 0.8293721540831029
+  },
+  {
+   "task": "F_sw_ep3",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 3.4044025759212673
+  },
+  {
+   "task": "ref_F1_sw",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.1192219988442957
+  },
+  {
+   "task": "F_sw_ep5",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 3.6593193041626364
+  },
+  {
+   "task": "ref_F_sw",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.2377309598959982
+  },
+  {
+   "task": "F_sw_ep10",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 3.838463374879211
+  },
+  {
+   "task": "ref_fecam_cont_default",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.6994196390733123
+  },
+  {
+   "task": "teen_sep",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.0804465361870825
+  },
+  {
+   "task": "binproto_Wwn",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.4127986060921103
+  },
+  {
+   "task": "binproto_Wsep",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.54682558006607
+  },
+  {
+   "task": "ap_hi",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 5.109270508168265
+  },
+  {
+   "task": "ap_c",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 5.152156765805557
+  },
+  {
+   "task": "ap_lo",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 5.25783042400144
+  },
+  {
+   "task": "ap_chip",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 1.7696267070714384
+  },
+  {
+   "task": "F_sw_npc25",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 5.908433316042647
+  },
+  {
+   "task": "F_sw_sep",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 3.6706583411432803
+  },
+  {
+   "task": "F_sw_wn",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 3.7027455160859972
+  },
+  {
+   "task": "ridge_sep",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 3.34572425018996
+  },
+  {
+   "task": "ridge_ext_ha",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 3.3133503329008818
+  },
+  {
+   "task": "ridge_ext_au",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 3.317695833975449
+  },
+  {
+   "task": "fecam_cont_ext_au",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 4.853710487950593
+  },
+  {
+   "task": "fecam_cont_sep",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 6.835989400045946
+  },
+  {
+   "task": "fecam_cont_ext_ha",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 6.388867591973394
+  },
+  {
+   "task": "fecam_sep",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 7.669881284004077
+  },
+  {
+   "task": "fecam_ext_ha",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 7.497929928125814
+  },
+  {
+   "task": "fecam_ext_au",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 8.10521575412713
+  },
+  {
+   "task": "logreg_sep",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 11.533725259825587
+  },
+  {
+   "task": "logreg_ext_ha",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 9.642677144845948
+  },
+  {
+   "task": "logreg_ext_au",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 9.895180186955258
+  },
+  {
+   "task": "slda_sep",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 17.373244005953893
+  },
+  {
+   "task": "slda_ext_ha",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 17.14670527796261
+  },
+  {
+   "task": "slda_ext_au",
+   "fold": 0,
+   "status": "ok",
+   "wall_s": 17.130716864950955
+  }
+ ],
+ "total_s": 22.43103187996894
+}

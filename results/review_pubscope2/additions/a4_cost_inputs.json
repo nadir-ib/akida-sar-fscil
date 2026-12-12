@@ -1,0 +1,661 @@
+{
+ "label": "Cost-table inputs; learning times registered descriptive (\u00a711.10); memory arithmetic and energy bounds post hoc; RAPL numbers exploratory pre-V7",
+ "learning_times_s": {
+  "F": {
+   "K1_step": {
+    "base_s": 7.75244977298186,
+    "incremental_s": [
+     0.037299839541863854
+    ]
+   },
+   "K5_step": {
+    "base_s": 7.756680666070521,
+    "incremental_s": [
+     0.1798634332554381
+    ]
+   },
+   "K10_step": {
+    "base_s": 7.753986755298168,
+    "incremental_s": [
+     0.3564266729719293
+    ]
+   },
+   "K5_seq": {
+    "base_s": 7.749556499393815,
+    "incremental_s": [
+     0.037185281774941355,
+     0.037193743276967936,
+     0.03716019917914461,
+     0.03715309070744297,
+     0.03714863914206035
+    ]
+   }
+  },
+  "F_sw": {
+   "K1_step": {
+    "base_s": 0.48723142727911484,
+    "incremental_s": [
+     0.005147739835842913
+    ]
+   },
+   "K5_step": {
+    "base_s": 0.4902597697451028,
+    "incremental_s": [
+     0.023757930679554798
+    ]
+   },
+   "K10_step": {
+    "base_s": 0.490898900920259,
+    "incremental_s": [
+     0.041152849195532325
+    ]
+   },
+   "K5_seq": {
+    "base_s": 0.48830529108159526,
+    "incremental_s": [
+     0.005703755797442984,
+     0.005386271759440812,
+     0.005213449536434685,
+     0.005228308921618918,
+     0.005174891325752166
+    ]
+   }
+  },
+  "F1": {
+   "K1_step": {
+    "base_s": 0.2560247603284779,
+    "incremental_s": [
+     0.0017599350945450472
+    ]
+   },
+   "K5_step": {
+    "base_s": 0.25961166492721377,
+    "incremental_s": [
+     0.006222659827714476
+    ]
+   },
+   "K10_step": {
+    "base_s": 0.2590910850455884,
+    "incremental_s": [
+     0.011902044181041068
+    ]
+   },
+   "K5_seq": {
+    "base_s": 0.2590460532908386,
+    "incremental_s": [
+     0.0015862527319086437,
+     0.0015797609828193042,
+     0.0015582353646929428,
+     0.0016105260040982707,
+     0.0015966264115680434
+    ]
+   }
+  },
+  "F1_sw": {
+   "K1_step": {
+    "base_s": 0.13289087311349398,
+    "incremental_s": [
+     0.0034954325382765697
+    ]
+   },
+   "K5_step": {
+    "base_s": 0.1475920844063542,
+    "incremental_s": [
+     0.007781008655410914
+    ]
+   },
+   "K10_step": {
+    "base_s": 0.1508667938909639,
+    "incremental_s": [
+     0.011182439879894444
+    ]
+   },
+   "K5_seq": {
+    "base_s": 0.14818189249837513,
+    "incremental_s": [
+     0.0016066693615205923,
+     0.0017322792273641123,
+     0.001667574728890031,
+     0.0016295535927611125,
+     0.0015702469534592941
+    ]
+   }
+  },
+  "C10": {
+   "K1_step": {
+    "base_s": 7.66272921149002,
+    "incremental_s": [
+     0.009080549322523978
+    ]
+   },
+   "K5_step": {
+    "base_s": 7.664854546434381,
+    "incremental_s": [
+     0.0361097420739398
+    ]
+   },
+   "K10_step": {
+    "base_s": 7.662697886125,
+    "incremental_s": [
+     0.07046488538986254
+    ]
+   },
+   "K5_seq": {
+    "base_s": 7.66361681308795,
+    "incremental_s": [
+     0.009153653508851535,
+     0.00907326945890574,
+     0.008975731894894779,
+     0.009125993440932944,
+     0.00902571394428051
+    ]
+   }
+  },
+  "C10_sw": {
+   "K1_step": {
+    "base_s": 0.4673402740265146,
+    "incremental_s": [
+     0.0011088364019315121
+    ]
+   },
+   "K5_step": {
+    "base_s": 0.46634137411363097,
+    "incremental_s": [
+     0.004947051377916977
+    ]
+   },
+   "K10_step": {
+    "base_s": 0.4697251969377021,
+    "incremental_s": [
+     0.009828632067956278
+    ]
+   },
+   "K5_seq": {
+    "base_s": 0.46910456915118176,
+    "incremental_s": [
+     0.0011903119183443776,
+     0.0011995406567166355,
+     0.0012537509176581807,
+     0.0011185492290451294,
+     0.001106213510820453
+    ]
+   }
+  }
+ },
+ "F_K5_step_per_fold": {
+  "base_s": [
+   8.432029733271339,
+   7.685669340461027,
+   7.642040051112417,
+   7.655558379215654,
+   7.646003220032435,
+   7.657908715241744,
+   7.655677157395985,
+   7.678558731833558
+  ],
+  "incremental_s": [
+   0.19601358655296888,
+   0.17866322577465327,
+   0.1766524886401991,
+   0.17750200136797503,
+   0.17681039160039896,
+   0.17726551038989177,
+   0.17780640885078658,
+   0.17819385286663117
+  ]
+ },
+ "fit_timing_fold0": {
+  "mean_s_by_n": {
+   "25": 0.05742972569229702,
+   "125": 0.21159266598988324,
+   "400": 0.6306989769994592,
+   "800": 1.2212631553411484
+  },
+  "slope_s_per_sample": 0.0015011235067065637,
+  "intercept_s": 0.02361694749223203,
+  "n_points": 12
+ },
+ "host_heads": {
+  "host_aug": {
+   "ncm": {
+    "constructor_s_mean": 3.7965039609844098e-06,
+    "constructor_s_range": [
+     2.0740553736686707e-06,
+     1.1326977983117104e-05
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 0.570175104397481
+   },
+   "binproto": {
+    "constructor_s_mean": 2.6893685003415158e-06,
+    "constructor_s_range": [
+     2.0560109987854958e-06,
+     4.2869942262768745e-06
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 0.5590151595321875
+   },
+   "cl2n": {
+    "constructor_s_mean": 0.3590478058753206,
+    "constructor_s_range": [
+     0.30684021300021413,
+     0.7106124489801005
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 2.201098815152911
+   },
+   "teen": {
+    "constructor_s_mean": 0.00027620762938340704,
+    "constructor_s_range": [
+     0.0002370959846302867,
+     0.0004049530252814293
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 0.5755731917228161
+   },
+   "teen_default": {
+    "constructor_s_mean": 6.99248699902455e-05,
+    "constructor_s_range": [
+     1.235000127053354e-06,
+     0.00018043001182377338
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 0.32215233131767795
+   },
+   "logreg": {
+    "constructor_s_mean": 5.608866274542379e-06,
+    "constructor_s_range": [
+     5.385023541748524e-06,
+     5.976999091217294e-06
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 10.027427271375588
+   },
+   "logreg_default": {
+    "constructor_s_mean": 2.254616958907718e-06,
+    "constructor_s_range": [
+     9.650830179452896e-07,
+     3.012999968632357e-06
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 7.0719687426296005
+   },
+   "nn1": {
+    "constructor_s_mean": 3.3523624714819675,
+    "constructor_s_range": [
+     2.9316913379589096,
+     5.7523082359693944
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 1.7427904068955304
+   },
+   "ncm_cont": {
+    "constructor_s_mean": 4.349876348896942e-06,
+    "constructor_s_range": [
+     3.3390242606401443e-06,
+     8.626026101410389e-06
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 0.5690025930806863
+   },
+   "fecam_cont": {
+    "constructor_s_mean": 16.787479673235225,
+    "constructor_s_range": [
+     14.236971430997073,
+     29.94678453193046
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 5.305717242381299
+   },
+   "slda": {
+    "constructor_s_mean": 6.129255034873438,
+    "constructor_s_range": [
+     4.55654035997577,
+     15.560533176059835
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 1.360322715271828
+   }
+  },
+  "host_plain": {
+   "ncm": {
+    "constructor_s_mean": 3.1881237703146326e-06,
+    "constructor_s_range": [
+     2.5189947336912155e-06,
+     4.4300686568021774e-06
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 0.5664169014579945
+   },
+   "binproto": {
+    "constructor_s_mean": 4.1992477690655505e-06,
+    "constructor_s_range": [
+     2.2819731384515762e-06,
+     1.5171011909842491e-05
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 0.5558220541061909
+   },
+   "cl2n": {
+    "constructor_s_mean": 0.42841412088111497,
+    "constructor_s_range": [
+     0.3043135200859979,
+     1.2791971859987825
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 2.198863318102485
+   },
+   "teen": {
+    "constructor_s_mean": 0.00033789398776207236,
+    "constructor_s_range": [
+     0.0002332839649170637,
+     0.0009650789434090257
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 0.571540876536711
+   },
+   "teen_default": {
+    "constructor_s_mean": 0.00012970523070521267,
+    "constructor_s_range": [
+     1.1849915608763695e-06,
+     0.0006470689550042152
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 0.3206435040308861
+   },
+   "logreg": {
+    "constructor_s_mean": 5.601760051376914e-06,
+    "constructor_s_range": [
+     4.844972863793373e-06,
+     7.226015441119671e-06
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 9.44132007165112
+   },
+   "logreg_default": {
+    "constructor_s_mean": 2.125998548763164e-06,
+    "constructor_s_range": [
+     9.450595825910568e-07,
+     2.6030465960502625e-06
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 6.643599545255125
+   },
+   "nn1": {
+    "constructor_s_mean": 3.3187285235144373,
+    "constructor_s_range": [
+     2.95075518602971,
+     5.647558634984307
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 1.3340711216451342
+   },
+   "ncm_cont": {
+    "constructor_s_mean": 4.529519458174036e-06,
+    "constructor_s_range": [
+     3.296000159025425e-06,
+     7.899012416601181e-06
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 0.5678886176085551
+   },
+   "fecam_cont": {
+    "constructor_s_mean": 16.984795108880093,
+    "constructor_s_range": [
+     14.110524173011072,
+     29.99152061296627
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 4.373931637111571
+   },
+   "slda": {
+    "constructor_s_mean": 6.125943573743143,
+    "constructor_s_range": [
+     4.565932031022385,
+     15.776972715975717
+    ],
+    "cumulative_update_plus_scoring_s_per_repeat": 1.2952351740474994
+   }
+  },
+  "note": "constructor_s = time of the head constructor only (once per fold). It is NOT a base-learning time: the base class means of NCM/binary prototype/TEEN are computed in the shared Ctx object before timing starts, and logistic regression fits at scoring time, so e.g. NCM shows ~4 microseconds. cumulative = incremental updates + scoring test_30 and test_45 (32,000 images) for every session of K1, K5, K10 step and the 5q sequence (8 sessions per repeat); a \"_default\" head that shares the tuned instance shows ~0. Not a learning time."
+ },
+ "ncm_incremental_microbenchmark": {
+  "base_session_median_s": 0.015917829936370254,
+  "base_n": 20,
+  "median_s": 6.620044587180018e-05,
+  "p90_s": 6.917021237313747e-05,
+  "n": 300,
+  "loadavg": [
+   "3.88",
+   "5.83",
+   "4.51"
+  ],
+  "label": "POST HOC micro-benchmark, this session, shared host under load (another session active); base: class means of the 5,600 fold-0 base vectors (35 classes); incremental: numpy float64 class means of 5 x 25 vectors (2048-d) + L2 normalisation; order of magnitude only"
+ },
+ "weight_memory": {
+  "DIM_bits": 2048,
+  "classes": 40,
+  "W_vendor_per_fold": [
+   445,
+   441,
+   385,
+   446,
+   408,
+   451,
+   440,
+   415
+  ],
+  "rule_F_NPC10_bits": 819200,
+  "rule_F1_NPC1_bits": 81920,
+  "rule_F_NPC10_KiB": 100.0,
+  "rule_F1_KiB": 10.0,
+  "rule_F_sparse_index_bits": {
+   "per_fold": [
+    1958000,
+    1940400,
+    1694000,
+    1962400,
+    1795200,
+    1984400,
+    1936000,
+    1826000
+   ],
+   "note": "if only the W active positions were stored as 11-bit indices; the device storage format is not documented here"
+  },
+  "ncm_float32_bits": 2621440,
+  "ncm_float32_KiB": 320.0,
+  "ncm_sum_uint16_plus_count_bits": 1312000,
+  "binary_prototype_bits": 81920,
+  "binary_prototype_KiB": 10.0,
+  "note": "dense weight storage only; excludes threshold_learning and plasticity state of the rule (per unit) and the backbone; NCM needs per-class counts (or sums) to add classes incrementally. The AKD1500 M.2 datasheet lists 1 MB on-chip memory."
+ },
+ "energy_chip_bounds": {
+  "P_max_W": 2.528422,
+  "P_max_W_VPTX_counted_once": 2.499354,
+  "rails_max": {
+   "VDD08 core": [
+    0.84,
+    2.0
+   ],
+   "VDE18 1.8V IO": [
+    1.89,
+    0.31
+   ],
+   "VP08": [
+    0.86,
+    0.0763
+   ],
+   "VPTX008": [
+    0.86,
+    0.0338
+   ],
+   "VPTX108": [
+    0.86,
+    0.0338
+   ],
+   "VPH33 (x2 lane)": [
+    3.56,
+    0.0378
+   ],
+   "PLL VDDAVDPLL": [
+    0.84,
+    0.005
+   ]
+  },
+  "P_typical_W": 0.25,
+  "source_max": "brainchip2026akd1500ds: AKD1500 PCIe datasheet V1.4, Table 25 (pp. 43-44), maximum current x maximum voltage per rail, summed (chip package only; no card regulators, no host). Local copy sources/BrainChip_AKD1500_PCIe_datasheet_V1.4.{pdf,txt}",
+  "source_typ": "brainchip2026m2ds: AKD1500 M.2 Development Card datasheet V0.1 (preliminary), sec. 3.1: \"AKD1500 chip power is 250mW typical at 400MHz\" (local copy sources/brainchip_m2/)",
+  "F_K5_step_base": {
+   "time_s": 7.756680666070521,
+   "upper_bound_J": 19.612162043067357,
+   "typical_J_not_a_bound": 1.9391701665176302
+  },
+  "F_K5_step_incremental": {
+   "time_s": 0.1798634332554381,
+   "upper_bound_J": 0.4547706616385813,
+   "typical_J_not_a_bound": 0.044965858313859526
+  },
+  "F_K1_step_incremental": {
+   "time_s": 0.037299839541863854,
+   "upper_bound_J": 0.09430973489411848,
+   "typical_J_not_a_bound": 0.009324959885465963
+  },
+  "F_K10_step_incremental": {
+   "time_s": 0.3564266729719293,
+   "upper_bound_J": 0.9011970413290314,
+   "typical_J_not_a_bound": 0.08910666824298233
+  },
+  "F_K5_seq_per_session": {
+   "time_s": 0.037168190816111446,
+   "upper_bound_J": 0.09397687135965413,
+   "typical_J_not_a_bound": 0.009292047704027862
+  },
+  "caveats": [
+   "Bound assumes the chip draws at most its datasheet maximum during the whole measured fit wall time; the wall time includes host driver and PCIe transfer, so the chip-side bound is loose (conservative).",
+   "Excludes host CPU energy spent driving the fit, card-level regulator losses and the backbone forward pass.",
+   "No V7 power or energy was measured (chip power unreadable on this host; protocol \u00a711.10)."
+  ]
+ },
+ "energy_host_rapl_preV7": {
+  "label": "EXPLORATORY, PRE-V7 measurement (not V7 protocol): SAMPLE dataset, V2 confirmatory splits s5..s9, from-scratch B0-type backbone, edge layer NPC = 10, W = 30, learning competition 0.1, 10 repeats per phase; the card model is not recorded in the energy files",
+  "scope": "Intel RAPL package-0 (CPU core + uncore) only; card, DRAM, chipset and PSU excluded",
+  "path_A": "on-chip learning (fit on the card)",
+  "path_B": "on-chip forward pass to features + host NCM",
+  "full_training_set": {
+   "host_dJ": [
+    31.2068,
+    28.1665,
+    34.247
+   ],
+   "host_dJ_idle": [
+    26.9708,
+    24.2241,
+    29.7174
+   ],
+   "dT_s": [
+    0.8906,
+    0.8234,
+    0.9578
+   ],
+   "dW": [
+    0.0899,
+    -0.5081,
+    0.6879
+   ],
+   "T_B": [
+    1.1972,
+    1.1042,
+    1.2901
+   ],
+   "bound_pkg": [
+    28.178,
+    25.3652,
+    30.9907
+   ],
+   "bound_pkg_once": [
+    28.2151,
+    25.3996,
+    31.0306
+   ],
+   "bound_slot": [
+    1.278,
+    0.3095,
+    2.2465
+   ],
+   "n_pos_host_dJ": 5,
+   "n_pos_bound_slot": 5,
+   "n_pos_bound_pkg_once": 5
+  },
+  "five_shot": {
+   "host_dJ": [
+    2.3183,
+    2.1791,
+    2.4575
+   ],
+   "host_dJ_idle": [
+    1.9974,
+    1.8792,
+    2.1156
+   ],
+   "dT_s": [
+    0.0675,
+    0.0636,
+    0.0713
+   ],
+   "dW": [
+    0.6769,
+    0.3845,
+    0.9694
+   ],
+   "T_B": [
+    0.105,
+    0.101,
+    0.109
+   ],
+   "bound_pkg": [
+    2.0527,
+    1.9222,
+    2.1831
+   ],
+   "bound_pkg_once": [
+    2.0559,
+    1.9254,
+    2.1865
+   ],
+   "bound_slot": [
+    -0.3065,
+    -0.3776,
+    -0.2355
+   ],
+   "n_pos_host_dJ": 5,
+   "n_pos_bound_slot": 0,
+   "n_pos_bound_pkg_once": 5
+  },
+  "reading": "host_dJ = CPU-package J(A) - J(B), [mean, t(4) 95% CI], n = 5 splits: positive means the on-chip-learning path used more host CPU energy. bound_pkg/bound_pkg_once subtract 2.53/2.50 W x T_B (card at datasheet maximum during B, >= 0 during A): a lower bound on the (host + chip) difference A - B. bound_slot uses the 25 W slot limit.",
+  "earlier_summary_v1": {
+   "bos_bekleme_2s": {
+    "joules_mean": 38.76795906666667,
+    "seconds_mean": 2.000655556534184,
+    "watts_mean": 19.37820797508835
+   },
+   "cip_ileri_gecis": {
+    "joules_mean": 51.02647584,
+    "seconds_mean": 1.1885207784431986,
+    "watts_mean": 43.11248949425243
+   },
+   "YOL_A_cip_ustu_ogrenme": {
+    "joules_mean": 96.62703536,
+    "seconds_mean": 2.102960781878792,
+    "watts_mean": 45.9763500987599
+   },
+   "YOL_B_host_NCM_sadece": {
+    "joules_mean": 0.003463431,
+    "seconds_mean": 5.8431628101971005e-05,
+    "watts_mean": 60.224519474001376
+   },
+   "YOL_B_tam_ileri+NCM": {
+    "joules_mean": 58.62099004,
+    "seconds_mean": 1.1865969564812258,
+    "watts_mean": 49.30505553617255
+   },
+   "YOL_A_5atis_cip_ustu": {
+    "joules_mean": 7.92757248,
+    "seconds_mean": 0.1875305587227922,
+    "watts_mean": 42.3910357015956
+   },
+   "YOL_B_5atis_ileri+NCM": {
+    "joules_mean": 3.7923218800000003,
+    "seconds_mean": 0.0979449525999371,
+    "watts_mean": 38.743454125475616
+   }
+  },
+  "sources": [
+   "docs/paper/evidence/energy_v2/s5..s9.json, summary.json",
+   "docs/paper/evidence/methods_v2/energy_v2_bounds.json (exp/energy_v2_bounds.py)",
+   "docs/paper/evidence/energy/summary.json (first, uncorrected protocol; superseded by energy_v2)"
+  ]
+ },
+ "inputs": {
+  "summary_EOC.json_sha256": "6589c595106ae099fc24f93df5f6dd2ba7db9f862dd987c76dbbf3a295eb6d15",
+  "datasheet_txt_sha256": "04677be99fc928070356062b9bba4d0eecd7b424a1fe0af64f5bd50d3d647461"
+ }
+}

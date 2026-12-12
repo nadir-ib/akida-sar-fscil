@@ -1,0 +1,5 @@
+V7 name lists read: 1360 V7 (type,name) pairs: 44988
+REAL {"identical_across_folds": true, "n_test": 6347, "overlap_with_v7_names": 0, "not_in_tier": 0, "near_dup_chosen": 0, "test_without_sha1": 0, "v7_names_with_sha1": 44988, "pixel_overlap_with_v7": 0, "pixel_dups_within_test": 0}
+counts == manifest_check (chosen): True min 15 max 176 shortest/longest type: Changfeng_Cheetah_CFA6473C Chang'an_Starlight_4500
+yte counts == manifest for 16 backbones; bad: []
+INJECTED {"identical_across_folds": false, "n_test": 6349, "overlap_with_v7_names": 1, "not_in_tier": 1, "near_dup_chosen": 1, "test_without_sha1": 0, "v7_names_with_sha1": 44988, "pixel_overlap_with_v7": 1, "pixel_dups_within_test": 0}

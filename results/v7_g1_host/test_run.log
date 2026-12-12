@@ -1,0 +1,37 @@
+PASS  X1 FeCAM push-through distance equals the dense Eq. 7-10 computation (binary, continuous, Tukey on/off, K1)  (0.3s)
+PASS  X2 RanPAC dual (block Schur) equals the primal (G + lam I)^-1 C of the paper, all sessions  (2.1s)
+PASS  X3 SLDA streaming equals the official per-sample fit() loop; frozen keeps the base covariance  (1.1s)
+PASS  X4 TEEN equals the official soft_calibration; CL2N equals SimpleShot (Euclidean on centred-L2N centroids)  (0.0s)
+PASS  X5 choose(): first maximum, ties -> first (default)  (0.0s)
+PASS  U17 5q: session 1 scores only BASE + the one seen class (every head); differs from the V6 [:max(seen)+1] slice  (33.0s)
+PASS  U18 every head recovers labels on a separable 40-class set (> 0.99, internal); FeCAM constant bit no NaN; slda_frozen == slda without shots  (51.0s)
+PASS  U19 tuning reads only base Ftr/Fva (key guard + index sets); independent of new-class/test arrays; deterministic; default chosen on ties  (20.1s)
+PASS  U2(ii) host shots and 5q orders == chip shots for the same seed/rep/K/shot_mode (incl. fscil_chip_v7 sw run)  (16.3s)
+PASS  R resume: kill -9 after checkpoint r3, restart -> JSON byte-identical to an uninterrupted run; scores equal  (35.6s)
+PASS  U16 no accuracy print: host_baselines_v7.py prints progress lines only  (0.0s)
+PASS  T-time real-size synthetic fold (5,600 / 1,400 / 1,000 pool / 16,000 + 16,000 test, D 2048, occupancy ~0.17): projected host time per fold <= 2.7 h at 8 threads  (440.1s)
+12/12 passed
+rc=0
+PASS  U1 parse_name / circ on real training names (40 types)  (0.0s)
+PASS  U1b groups() equal V6 manifests  (0.0s)
+PASS  U2 shots: file mode equals novel_data.shots; seq_order equals V6; acq rules on real pools; adversarial pool raises  (0.5s)
+PASS  U3 potentials: float32 BLAS equals int64 matmul; dtype guard; speed  (0.8s)
+PASS  U4 seeded_init: W ones per column, deterministic, bit agreement  (0.0s)
+PASS  U5 group_scores: hand example, unseen never wins, masked class with no trained unit never wins  (0.0s)
+PASS  U6 streams: evaluation consumes no randomness; streams independent of each other  (0.0s)
+PASS  U7 evaluate: exact tie credit = Monte Carlo; all-tied row; device argmax; per-class weighting; HA  (0.6s)
+PASS  U8 fieller: constant-b known answer; equals grid root search; size at theta = r0  (15.5s)
+PASS  A2 S5a implies a bounded Fieller set (1e5 studies); the implication fails with an uncorrected SE  (14.3s)
+PASS  U9 region map: one case per region, HA edge cases, partition on a grid  (0.0s)
+PASS  U10 atomic writes: kill -9 during write leaves either nothing or a complete file (200 trials)  (66.4s)
+PASS  U11 verify_freeze: passes on matching tree; fails on 1-byte change, unlisted script, unknown deviation  (0.0s)
+chip lock held: /home/umut/DEV/Radar-Classification/runs_v7/tmp/tmpfaejqt7l/chip.lock
+PASS  U12 chip_lock: a second process exits 75 while the first holds the lock  (5.2s)
+PASS  U13 packbits round trip  (0.2s)
+PASS  U-draw draw_class on real names: all 40 types pass, deterministic, roles disjoint, guard = adjacent 5-deg step  (0.3s)
+PASS  U-holm Holm step-down textbook example; NaN treated as 1  (0.0s)
+PASS  U7b evaluate: cand = all classes (unrestricted readout) lets unseen classes win; within-new; confusion shape  (0.0s)
+18/18 passed
+rc_common=0
+8653c2f0d09f50e80c9e0b84cc6b39b7232b586cd613b804b203069c8a466a21  /home/umut/DEV/Radar-Classification/exp/host_baselines_v7.py
+8ddb35c8adbdf96d6ec08636a98fff49ed1eabee2db7bb320785aec0b009672e  /home/umut/DEV/Radar-Classification/exp/v7_tests/test_host.py

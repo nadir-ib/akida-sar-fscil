@@ -1,0 +1,184 @@
+{
+ "W": 240,
+ "REP": 4,
+ "cases": {
+  "npc1": {
+   "sw": {
+    "repeats_weights_identical": [
+     true,
+     true,
+     true
+    ],
+    "repeats_potentials_identical": [
+     true,
+     true,
+     true
+    ],
+    "repeats_threshold_learning_identical": [
+     true,
+     true,
+     true
+    ],
+    "mean_frac_learned_weights_in_class_prototype": [
+     0.7415625,
+     0.7415625,
+     0.7415625,
+     0.7415625
+    ],
+    "hw_potential_equals_binary_dot": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "hw": {
+    "repeats_weights_identical": [
+     true,
+     true,
+     true
+    ],
+    "repeats_potentials_identical": [
+     true,
+     true,
+     true
+    ],
+    "repeats_threshold_learning_identical": [
+     true,
+     true,
+     true
+    ],
+    "mean_frac_learned_weights_in_class_prototype": [
+     0.7440625,
+     0.7440625,
+     0.7440625,
+     0.7440625
+    ],
+    "hw_potential_equals_binary_dot": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "sw_vs_hw": {
+    "weights_identical_rep0": false,
+    "weights_bit_agreement_rep0": 0.9515380859375,
+    "threshold_learning_identical_rep0": false,
+    "groupmax_argmax_agreement_rep0": 0.6975,
+    "groupmax_argmax_agreement_rep0_classnoisy_queries": 1.0,
+    "groupmax_argmax_agreement_rep0_random_queries": 0.395,
+    "neuron_potential_pearson_rep0": 0.9773979112375364,
+    "threshold_learning_sw_rep0_first8": [
+     145,
+     146,
+     144,
+     145,
+     144,
+     142,
+     145,
+     155
+    ],
+    "threshold_learning_hw_rep0_first8": [
+     157,
+     145,
+     142,
+     147,
+     147,
+     139,
+     145,
+     156
+    ]
+   }
+  },
+  "npc2": {
+   "sw": {
+    "repeats_weights_identical": [
+     true,
+     true,
+     true
+    ],
+    "repeats_potentials_identical": [
+     true,
+     true,
+     true
+    ],
+    "repeats_threshold_learning_identical": [
+     true,
+     true,
+     true
+    ],
+    "mean_frac_learned_weights_in_class_prototype": [
+     0.7375520833333333,
+     0.7375520833333333,
+     0.7375520833333333,
+     0.7375520833333333
+    ],
+    "hw_potential_equals_binary_dot": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "hw": {
+    "repeats_weights_identical": [
+     true,
+     true,
+     true
+    ],
+    "repeats_potentials_identical": [
+     true,
+     true,
+     true
+    ],
+    "repeats_threshold_learning_identical": [
+     true,
+     true,
+     true
+    ],
+    "mean_frac_learned_weights_in_class_prototype": [
+     0.7403645833333334,
+     0.7403645833333334,
+     0.7403645833333334,
+     0.7403645833333334
+    ],
+    "hw_potential_equals_binary_dot": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "sw_vs_hw": {
+    "weights_identical_rep0": false,
+    "weights_bit_agreement_rep0": 0.94644775390625,
+    "threshold_learning_identical_rep0": false,
+    "groupmax_argmax_agreement_rep0": 0.68,
+    "groupmax_argmax_agreement_rep0_classnoisy_queries": 1.0,
+    "groupmax_argmax_agreement_rep0_random_queries": 0.36,
+    "neuron_potential_pearson_rep0": 0.9748451549796409,
+    "threshold_learning_sw_rep0_first8": [
+     153,
+     156,
+     144,
+     140,
+     141,
+     142,
+     136,
+     147
+    ],
+    "threshold_learning_hw_rep0_first8": [
+     157,
+     152,
+     145,
+     135,
+     129,
+     142,
+     139,
+     148
+    ]
+   }
+  }
+ }
+}
